@@ -23,6 +23,23 @@ Snapshot measured directly from live public platform job boards on **2026-12-19*
 
 Full interactive breakdowns and methodology: [AITraining.jobs Pay Data](https://aitraining.jobs/pay) | [Methodology](https://aitraining.jobs/methodology)
 
+## Domain Specialist Pay & Hiring Platforms (USD, 2026-12-19)
+
+Live advertised hourly pay, open role counts (total and US-eligible), and top hiring platforms across the 10 core credentialed specialist tracks ([all 50+ professions](https://aitraining.jobs/ai-training-jobs-by-profession)):
+
+| Specialist Profession | Median Pay | Typical Band | Open Roles (US) | Leading Hiring Platforms |
+| --- | ---: | ---: | ---: | --- |
+| [Physicians (MD/DO)](https://aitraining.jobs/ai-training-jobs-for-physicians) | $125/hr | $90-$200/hr | 238 (220 US) | Prolific, Weekday, micro1 |
+| [Lawyers & Attorneys (JD)](https://aitraining.jobs/ai-training-jobs-for-lawyers) | $110/hr | $80-$200/hr | 201 (166 US) | micro1, Weekday, IXO |
+| [Software Engineers](https://aitraining.jobs/ai-training-jobs-for-software-engineers) | $75/hr | $50-$150/hr | 443 (379 US) | Weekday, Alignerr, AfterQuery |
+| [Finance Professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals) | $85/hr | $70-$150/hr | 373 (324 US) | Weekday, Alignerr, IXO |
+| [Accountants & CPAs](https://aitraining.jobs/ai-training-jobs-for-accountants) | $85/hr | $60-$125/hr | 105 (77 US) | AfterQuery, Weekday, IXO |
+| [Registered Nurses (RN/NP)](https://aitraining.jobs/ai-training-jobs-for-nurses) | $75/hr | $65-$130/hr | 27 (22 US) | Weekday, micro1, IXO |
+| [Data Scientists & ML](https://aitraining.jobs/ai-training-jobs-for-data-scientists) | $90/hr | $75-$155/hr | 82 (74 US) | IXO, Weekday, AfterQuery |
+| [Chemists (PhD/MS)](https://aitraining.jobs/ai-training-jobs-for-chemists) | $40/hr | $40-$125/hr | 85 (53 US) | Alignerr, AfterQuery, Handshake AI |
+| [Mathematicians](https://aitraining.jobs/ai-training-jobs-for-mathematicians) | $50/hr | $35-$150/hr | 128 (82 US) | Alignerr, Weekday, SuperAnnotate (SME) |
+| [Biologists & Life Sciences](https://aitraining.jobs/ai-training-jobs-for-biologists) | $45/hr | $40-$125/hr | 92 (65 US) | AfterQuery, Alignerr, Turing |
+
 ## Open Remote AI Training Roles by Country (US, UK, Canada & Europe)
 
 | Code | Country Hub | Open Roles | Platforms Hiring | New in Last 7 Days |
@@ -63,6 +80,7 @@ Connect any MCP-compatible client directly to the Streamable HTTP endpoint:
 ```
 
 Available read tools:
+- `get_specialist_ai_training_guide` - Live open roles, hourly pay band, top hiring platforms with screening formats, and clickable hub links for any credentialed profession (lawyer, physician, software engineer, CPA, finance, chemist, biologist, mathematician, PhD)
 - `search_ai_training_jobs` - Search open roles by keyword, work kind, platform, ISO country code, and minimum hourly USD rate
 - `get_ai_training_pay` - Live hourly pay medians and typical ranges by work kind
 - `get_ai_training_market` - Live open role counts by country, platform, and work kind
