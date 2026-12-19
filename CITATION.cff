@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "AI Training Jobs Pay & Expert Demand Dataset (December 2026)"
+message: "If you use this dataset in research, journalism, or benchmarks, please cite AITraining.jobs."
+type: dataset
+authors:
+  - name: "AITraining.jobs"
+    website: "https://aitraining.jobs"
+date-released: "2026-12-19"
+version: "2026-12-19"
+license: "CC-BY-4.0"
+url: "https://aitraining.jobs/pay"
+repository-code: "https://github.com/founden-bot/ai-training-jobs-pay-data"
+keywords:
+  - ai-training-jobs
+  - rlhf
+  - human-data
+  - compensation
+  - labor-market
+  - mcp
