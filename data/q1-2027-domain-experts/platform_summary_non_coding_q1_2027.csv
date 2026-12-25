@@ -1,0 +1,48 @@
+platform_slug,platform_name,open_non_coding_roles,median_hourly_high_usd,max_hourly_high_usd,tracks_covered,platform_url
+invisible-technologies,Invisible,317,65,120,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/invisible-technologies?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+superannotate,SuperAnnotate (SME),290,40,150,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/superannotate?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+weekday,Weekday,257,120,470,finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/weekday?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+afterquery,AfterQuery,196,83,300,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/afterquery?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+volga-partners,Volga Partners,193,14,120,bilingual-tier1|finance-accounting|law-legal|medicine-clinical,https://aitraining.jobs/platforms/volga-partners?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+micro1,micro1,183,120,300,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/micro1?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+prolific,Prolific,174,30,200,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/prolific?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+ixo,IXO,158,119,420,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/ixo?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+handshake-ai,Handshake AI,121,80,300,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/handshake-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+turing,Turing,120,100,100,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/turing?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+dataannotation,DataAnnotation,114,125,125,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/dataannotation?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+anyone-ai,Anyone AI,108,40,150,bilingual-tier1|finance-accounting|law-legal|stem-phd,https://aitraining.jobs/platforms/anyone-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+mercor,Mercor,99,105,470,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/mercor?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+welo-data,Welo Data,92,12,80,bilingual-tier1|finance-accounting|stem-phd,https://aitraining.jobs/platforms/welo-data?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+rise-data-labs,Rise Data Labs,75,45,150,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/rise-data-labs?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+rws-trainai,RWS TrainAI Community,60,16.5,36.45,bilingual-tier1|law-legal,https://aitraining.jobs/platforms/rws-trainai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+braintrust,Braintrust,45,90,150,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/braintrust?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+pasiflora-ai,Pasiflora AI,36,,,bilingual-tier1,https://aitraining.jobs/platforms/pasiflora-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+sovrano-ai,Sovrano AI,30,125,125,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/sovrano-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+opentrain-ai,OpenTrain AI,21,25,100,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/opentrain-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+remoexperts,RemoExperts,18,125,150,finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/remoexperts?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+transperfect-dataforce,TransPerfect DataForce,18,50,50,bilingual-tier1|finance-accounting|law-legal,https://aitraining.jobs/platforms/transperfect-dataforce?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+innodata,Innodata,17,20,30,bilingual-tier1|stem-phd,https://aitraining.jobs/platforms/innodata?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+sigma-ai,Sigma AI,16,,,bilingual-tier1,https://aitraining.jobs/platforms/sigma-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+oneforma,OneForma,15,150,150,bilingual-tier1|medicine-clinical,https://aitraining.jobs/platforms/oneforma?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+aligned-labs,Aligned Labs,14,100,150,finance-accounting|stem-phd,https://aitraining.jobs/platforms/aligned-labs?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+lifted,Lifted (Upwork),14,110,110,bilingual-tier1|stem-phd,https://aitraining.jobs/platforms/lifted?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+appliedwork,Applied Work,13,,,bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/appliedwork?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+mindrift,Mindrift,11,60,100,bilingual-tier1|finance-accounting|law-legal,https://aitraining.jobs/platforms/mindrift?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+outlier-scale-ai,Outlier (Scale AI),11,15,80,bilingual-tier1|finance-accounting,https://aitraining.jobs/platforms/outlier-scale-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+alignerr,Alignerr,10,95,150,finance-accounting|law-legal|medicine-clinical|stem-phd,https://aitraining.jobs/platforms/alignerr?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+terac,Terac,10,100,115,finance-accounting|law-legal|stem-phd,https://aitraining.jobs/platforms/terac?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+surge-ai,Surge AI,8,400,400,finance-accounting|law-legal,https://aitraining.jobs/platforms/surge-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+telus-international-ai-community,TELUS Digital AI,5,65,120,bilingual-tier1|finance-accounting|law-legal|stem-phd,https://aitraining.jobs/platforms/telus-international-ai-community?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+imerit,iMerit,5,,,bilingual-tier1,https://aitraining.jobs/platforms/imerit?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+fleet-ai,Fleet AI,4,150,200,finance-accounting|law-legal,https://aitraining.jobs/platforms/fleet-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+claru,Claru,3,100,100,law-legal|stem-phd,https://aitraining.jobs/platforms/claru?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+elsevier,Elsevier Health,2,55,55,medicine-clinical,https://aitraining.jobs/platforms/elsevier?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+cohere,Cohere,2,30,30,bilingual-tier1|stem-phd,https://aitraining.jobs/platforms/cohere?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+datamundi,DATAmundi,2,,,bilingual-tier1,https://aitraining.jobs/platforms/datamundi?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+scale-ai-hfc,Scale AI Human Frontier Collective,2,,,finance-accounting|law-legal,https://aitraining.jobs/platforms/scale-ai-hfc?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+xai,xAI (SpaceXAI),1,45,45,bilingual-tier1,https://aitraining.jobs/platforms/xai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+trellis,Trellis,1,30,30,law-legal,https://aitraining.jobs/platforms/trellis?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+jazzx-ai,JazzX AI,1,,,finance-accounting,https://aitraining.jobs/platforms/jazzx-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+sama,Sama,1,,,bilingual-tier1,https://aitraining.jobs/platforms/sama?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+realtrainai,RealTrainAI,1,,,stem-phd,https://aitraining.jobs/platforms/realtrainai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
+vetto,Vetto,1,,,finance-accounting,https://aitraining.jobs/platforms/vetto?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts
