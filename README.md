@@ -115,3 +115,10 @@ This dataset is released under the [Creative Commons Attribution 4.0 Internation
 - **RSS 2.0 Feed:** `https://aitraining.jobs/feeds/developers.xml`
 - **Remote MCP Server:** `https://aitraining.jobs/api/mcp`
 - **Snapshot files in this repo:** [`data/q1-2027-developers/`](./data/q1-2027-developers/)
+
+## Q1 2027 Non-Coding Domain Experts Dataset (25 Dec 2026)
+
+- Folder: [`data/q1-2027-domain-experts/`](data/q1-2027-domain-experts/) (2,895 open remote non-coding AI evaluation contracts across 47 platforms: 383 Medicine & Clinical, 229 Law & Legal, 675 Finance/Accounting/CPAs, 682 STEM PhDs & Science, 926 Bilingual Tier-1; strictly excludes software/coding roles)
+- Canonical profession hub: https://aitraining.jobs/ai-training-jobs-by-profession
+- Live keyless JSON feed: https://aitraining.jobs/feeds/domain-experts.json (`?track=`, `?country=`, `?platform=`, `?exclude_platform=`)
+- Live RSS 2.0 feed: https://aitraining.jobs/feeds/domain-experts.xml
