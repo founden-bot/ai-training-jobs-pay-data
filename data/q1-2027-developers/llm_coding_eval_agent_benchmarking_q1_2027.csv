@@ -1,0 +1,1068 @@
+platform_slug,title,work_type,remote_location,geo_mode,compensation_text,pay_hourly_low_usd,pay_hourly_high_usd,first_seen_date,source_url
+afterquery,Bioinformatics Machine Learning Expert,stem-math,Remote,exclude,$175/hr,175,175,2026-07-13,https://aitraining.jobs/developers
+afterquery,Quantitative Analyst Expert,domain-expert,Remote,exclude,$175/hr,175,175,2026-08-29,https://aitraining.jobs/developers
+afterquery,Structural Engineer Expert,stem-math,Remote,exclude,$153/hr,153,153,2026-08-28,https://aitraining.jobs/developers
+afterquery,ML Research Expert — Published First Author (Benchmark Authoring),rlhf-eval,Remote,exclude,$150/hr,150,150,2026-09-22,https://aitraining.jobs/developers
+afterquery,Radioactive Materials & Health Physics Expert (AI Safety),red-teaming,Remote,include,$150/hr,150,150,2026-11-04,https://aitraining.jobs/developers
+afterquery,Materials Science Expert (AI Safety),red-teaming,Remote,include,$150/hr,150,150,2026-11-04,https://aitraining.jobs/developers
+afterquery,Radiologist / Radiation Sciences Expert (AI Safety),red-teaming,Remote,include,$150/hr,150,150,2026-11-04,https://aitraining.jobs/developers
+afterquery,Earth Science Machine Learning Expert,domain-expert,Remote,exclude,$150/hr,150,150,2026-12-19,https://aitraining.jobs/developers
+afterquery,Explosives & Energetic Materials Engineer (AI Safety),red-teaming,Remote,include,$150/hr,150,150,2026-11-04,https://aitraining.jobs/developers
+afterquery,Applied Mathematics Machine Learning Expert,stem-math,Remote,exclude,$150/hr,150,150,2026-12-19,https://aitraining.jobs/developers
+afterquery,Nuclear Science & Engineering Expert (AI Safety),red-teaming,Remote,include,$150/hr,150,150,2026-11-04,https://aitraining.jobs/developers
+afterquery,Engineering Machine Learning Expert,domain-expert,Remote,exclude,$150/hr,150,150,2026-12-19,https://aitraining.jobs/developers
+afterquery,Open Source Maintainer Expert,coding,Remote,exclude,$150/hr,150,150,2026-10-29,https://aitraining.jobs/developers
+afterquery,Professional Engineer Expert,stem-math,Remote,include,$148/hr,148,148,2026-08-28,https://aitraining.jobs/developers
+afterquery,Senior Full-Stack Engineer,coding,Remote,exclude,$140/hr,140,140,2026-12-22,https://aitraining.jobs/developers
+afterquery,Mechanical / Hardware Design Engineer,coding,Remote,exclude,$135/hr,135,135,2026-12-22,https://aitraining.jobs/developers
+afterquery,Security Engineer — Cryptanalysis / Reverse Engineering,coding,Remote,exclude,$135/hr,135,135,2026-12-22,https://aitraining.jobs/developers
+afterquery,ML Research Engineer — Inference & GPU Kernels,coding,Remote,exclude,$135/hr,135,135,2026-12-22,https://aitraining.jobs/developers
+afterquery,Cloud Engineer Expert,coding,Remote,exclude,$125/hr,125,125,2026-08-28,https://aitraining.jobs/developers
+afterquery,Software/ML Engineer,coding,Remote,exclude,$125/hr,125,125,2026-09-13,https://aitraining.jobs/developers
+afterquery,Machine Learning Research Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-10-09,https://aitraining.jobs/developers
+afterquery,Data Scientist Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-10-09,https://aitraining.jobs/developers
+afterquery,Materials Science and Engineering Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-08-28,https://aitraining.jobs/developers
+afterquery,Aerospace Engineer Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-08-28,https://aitraining.jobs/developers
+afterquery,Reliability and Quality Engineering Expert,domain-expert,Remote,exclude,$115/hr,115,115,2026-10-07,https://aitraining.jobs/developers
+afterquery,Chemical Engineer Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-08-28,https://aitraining.jobs/developers
+afterquery,Quantitative Research Expert,stem-math,Remote,exclude,$115/hr,115,115,2026-10-09,https://aitraining.jobs/developers
+afterquery,Electrical Engineer Expert,stem-math,Remote,exclude,$113/hr,113,113,2026-08-28,https://aitraining.jobs/developers
+afterquery,Information Security Analyst Expert,domain-expert,Remote,exclude,$113/hr,113,113,2026-08-28,https://aitraining.jobs/developers
+afterquery,Biomedical Engineer Expert,domain-expert,Remote,exclude,$108/hr,108,108,2026-08-29,https://aitraining.jobs/developers
+afterquery,Patent Agent Expert,domain-expert,Remote,include,$108/hr,108,108,2026-08-28,https://aitraining.jobs/developers
+afterquery,Quantum Computing Researcher (Python),domain-expert,Remote,exclude,$104/hr,104,104,2026-12-24,https://aitraining.jobs/developers
+afterquery,"Computational Biologist, Experimental Data and ML",domain-expert,Remote,exclude,$100/hr,100,100,2026-11-20,https://aitraining.jobs/developers
+afterquery,Computational Engineering Researcher (Task Author),domain-expert,Remote,exclude,$100/hr,100,100,2026-10-16,https://aitraining.jobs/developers
+afterquery,Fenrir Security Researcher,red-teaming,Remote,exclude,$100/hr,100,100,2026-07-13,https://aitraining.jobs/developers
+afterquery,Network Engineer Expert,domain-expert,Remote,exclude,$100/hr,100,100,2026-08-28,https://aitraining.jobs/developers
+afterquery,Environmental Scientist & Engineer Expert,domain-expert,Remote,exclude,$100/hr,100,100,2026-08-29,https://aitraining.jobs/developers
+afterquery,Civil Engineering Expert,domain-expert,Remote,exclude,$95/hr,95,95,2026-07-13,https://aitraining.jobs/developers
+afterquery,Industrial Engineering Expert,domain-expert,Remote,exclude,$95/hr,95,95,2026-07-13,https://aitraining.jobs/developers
+afterquery,Mechanical Engineering Expert,domain-expert,Remote,exclude,$95/hr,95,95,2026-07-13,https://aitraining.jobs/developers
+afterquery,Mechanical Engineering Expert,stem-math,Remote,exclude,$88/hr,88,88,2026-07-20,https://aitraining.jobs/developers
+afterquery,Mid Level Full-Stack Engineer,coding,Remote,exclude,$80/hr,80,80,2026-12-22,https://aitraining.jobs/developers
+afterquery,Data Engineering Expert,domain-expert,Remote,exclude,$80/hr,80,80,2026-07-13,https://aitraining.jobs/developers
+afterquery,Machine Learning / Data Science Expert,domain-expert,Remote,exclude,$80/hr,80,80,2026-07-13,https://aitraining.jobs/developers
+afterquery,SQL & Analytics Engineer Expert,coding,Remote,exclude,$80/hr,80,80,2026-08-28,https://aitraining.jobs/developers
+afterquery,Senior C++ Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Senior JavaScript Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Senior Rust Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Full-Stack Software Engineer - Testing & Evaluation ,rlhf-eval,Remote,exclude,$75/hr,75,75,2026-07-13,https://aitraining.jobs/developers
+afterquery,Senior Go Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Senior Python Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Senior TypeScript Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-12-11,https://aitraining.jobs/developers
+afterquery,Software Engineering Expert,coding,Remote,exclude,$75/hr,75,75,2026-07-13,https://aitraining.jobs/developers
+afterquery,Chemist & Chemical Engineer,stem-math,Remote,exclude,$75/hr,75,75,2026-12-10,https://aitraining.jobs/developers
+afterquery,Real Estate Agent Expert,domain-expert,Remote,exclude,$75/hr,75,75,2026-07-13,https://aitraining.jobs/developers
+afterquery,Senior Java Engineer (Codebase Owner),coding,Remote,exclude,$75/hr,75,75,2026-11-20,https://aitraining.jobs/developers
+afterquery,Cybersecurity Expert,domain-expert,Remote,exclude,$75/hr,75,75,2026-07-13,https://aitraining.jobs/developers
+afterquery,Software Developer Expert,coding,Remote,exclude,$75/hr,75,75,2026-08-05,https://aitraining.jobs/developers
+afterquery,BI & Data Visualization Expert,coding,Remote,exclude,$70/hr,70,70,2026-08-28,https://aitraining.jobs/developers
+afterquery,Swift/IOS Developer Expert,coding,Remote,exclude,$70/hr,70,70,2026-10-15,https://aitraining.jobs/developers
+afterquery,Computational Materials Scientist (Python),stem-math,Remote,exclude,$50/hr,50,50,2026-12-10,https://aitraining.jobs/developers
+afterquery,Power Systems & Protection Engineer,domain-expert,Remote,exclude,$50/hr,50,50,2026-11-12,https://aitraining.jobs/developers
+afterquery,Finance Expert -Undergraduate / Early Career,domain-expert,Remote,exclude,$50/hr,50,50,2026-07-13,https://aitraining.jobs/developers
+afterquery,Parallel Algorithms and HPC Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Security Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Software Engineering Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Robotics and RL Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Database Systems Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Algorithms and Theory Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Process & Chemical Plant Engineer,domain-expert,Remote,exclude,$50/hr,50,50,2026-11-12,https://aitraining.jobs/developers
+afterquery,"Civil, Geotechnical & Structural Field Engineer",domain-expert,Remote,exclude,$50/hr,50,50,2026-11-12,https://aitraining.jobs/developers
+afterquery,Applied Cryptography Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Programming Languages Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,GPU Kernel and ML Systems Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,College Software Engineering Expert,coding,Remote,exclude,$50/hr,50,50,2026-07-13,https://aitraining.jobs/developers
+afterquery,Networked Systems Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Mechanical & Aerospace Test and Reliability Engineer,domain-expert,Remote,exclude,$50/hr,50,50,2026-11-12,https://aitraining.jobs/developers
+afterquery,Computer Architecture Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Computational Biology Researcher (Research Coding Tasks),agentic-eval,Remote,exclude,$50/hr,50,50,2026-10-29,https://aitraining.jobs/developers
+afterquery,Competitive Programming Expert,coding,Remote,exclude,$45/hr,45,45,2026-07-13,https://aitraining.jobs/developers
+afterquery,Bilingual Audio Contributor (Swedish/English),audio-speech,Remote,exclude,$30/hr,30,30,2026-09-05,https://aitraining.jobs/developers
+afterquery,"Backend Engineer, Security Ownership",coding,Remote,exclude,$23/hr,23,23,2026-12-10,https://aitraining.jobs/developers
+afterquery,Application Security Engineer / Penetration Tester,coding,Remote,exclude,$23/hr,23,23,2026-12-10,https://aitraining.jobs/developers
+afterquery,Vulnerability Researcher / CTF Player,coding,Remote,exclude,$23/hr,23,23,2026-12-10,https://aitraining.jobs/developers
+aligned-labs,Senior Electrical Engineering Consultant,domain-expert,Remote,exclude,$100-$130/hr,100,130,2026-10-22,https://aitraining.jobs/developers
+aligned-labs,Civil Engineer Consultant,domain-expert,Remote,exclude,$70-$120/hr,70,120,2026-10-22,https://aitraining.jobs/developers
+aligned-labs,Chemical Engineer Consultant,domain-expert,Remote,exclude,$50-$75/hr,50,75,2026-10-22,https://aitraining.jobs/developers
+aligned-labs,PhD Data Scientist Consultant,domain-expert,Remote,exclude,$50-$70/hr,50,70,2026-10-22,https://aitraining.jobs/developers
+alignerr,Quantitative Developer (OCaml) – AI Code & Financial Logic Review,coding,Remote,include,$75-250/hr,75,250,2026-12-22,https://aitraining.jobs/developers
+alignerr,Quantitative Finance Expert: AI Trading and Derivatives Review,domain-expert,Remote,include,$75-150/hr,75,150,2026-12-09,https://aitraining.jobs/developers
+alignerr,Financial Crime and AML Expert: AI Compliance Review,domain-expert,Remote,include,$75-95/hr,75,95,2026-12-09,https://aitraining.jobs/developers
+alignerr,Full Stack Engineer,coding,Remote,exclude,$60-90/hr,60,90,2026-10-14,https://aitraining.jobs/developers
+alignerr,Rust Engineer,coding,Remote,exclude,$60-90/hr,60,90,2026-10-14,https://aitraining.jobs/developers
+anyone-ai,Computer Science PhD (Germany),domain-expert,Germany,include,$150 per hour,150,150,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Public Accountant (ALE),agentic-eval,"Remote, Australia, Canada, United Kingdom, Ireland, New Zealand, United States",include,$80 – $150 per hour,80,150,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,Accountant (ALE),agentic-eval,"Remote, Australia, Canada, United Kingdom, Ireland, New Zealand, United States",include,$80 – $150 per hour,80,150,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,FP&A Analyst (ALE),agentic-eval,"Remote, Australia, Canada, United Kingdom, Ireland, New Zealand, United States",include,$80 – $150 per hour,80,150,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,Quant Finance Expert (Denmark),domain-expert,Denmark,include,$150 per hour,150,150,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Ecology & Evolution Expert (ALE),agentic-eval,"Remote, Argentina, Brazil, Colombia, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $80 per hour,30,80,2026-10-23,https://aitraining.jobs/developers
+anyone-ai,Corporate Accountant (ALE),agentic-eval,"Remote, Australia, Canada, United Kingdom, Ireland, New Zealand, United States",include,$30–$80 per hour,30,80,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,"Software Developer (Mexico, Colombia, Ecuador, Peru, Argentina)",coding,Argentina - Fully Remote,include,$45 – $80 per hour,45,80,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Neuroscience Expert (ALE),agentic-eval,"Remote, Argentina, Brazil, Colombia, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $80 per hour,30,80,2026-10-23,https://aitraining.jobs/developers
+anyone-ai,Full-Stack Developer - AI Trainer (UK),coding,United Kingdom,include,$45 – $80 per hour,45,80,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Astronomy & Cosmology Expert (ALE),agentic-eval,"Remote, Argentina, Brazil, Colombia, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $80 per hour,30,80,2026-10-23,https://aitraining.jobs/developers
+anyone-ai,Biology Expert (ALE),agentic-eval,"Remote, Argentina, Brazil, Colombia, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $80 per hour,30,80,2026-10-23,https://aitraining.jobs/developers
+anyone-ai,Software Engineering AI Trainer (UK),coding,United Kingdom,include,$45 – $80 per hour,45,80,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Senior Software Engineer – Open Source & SWE-Bench Evaluation,agentic-eval,Argentina - Fully Remote,include,$65 per hour,65,65,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,"GPU Kernel Engineer – CUDA, Triton & Accelerator Performance",coding,Argentina - Fully Remote,include,$65 per hour,65,65,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Machine Learning Engineer – ML Evaluation & Experiment Design,rlhf-eval,Argentina - Fully Remote,include,$65 per hour,65,65,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Application Security Engineer – CVE & Vulnerability Research,coding,Argentina - Fully Remote,include,$65 per hour,65,65,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,AWS Trainium / NKI Kernel Expert,coding,Argentina - Fully Remote,include,$65 per hour,65,65,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Mechnical Engineering Expert,domain-expert,"Remote, Argentina, Brazil, Colombia, Germany, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $60 per hour,30,60,2026-10-12,https://aitraining.jobs/developers
+anyone-ai,Civil Engineering Expert,domain-expert,"Remote, Argentina, Brazil, Colombia, Germany, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $60 per hour,30,60,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Electrical Engineering Expert,domain-expert,"Remote, Argentina, Brazil, Colombia, Germany, Denmark, Ecuador, Spain, France, United Kingdom, Italy, Mexico, Netherlands, Poland, Sweden, Uruguay",include,$30 – $60 per hour,30,60,2026-10-12,https://aitraining.jobs/developers
+anyone-ai,Full-Stack Developer (Italy),coding,Italy,include,$25 – $50 per hour,25,50,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Mechanical Engineering Expert,domain-expert,Argentina - Fully Remote,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Architectural Engineering Expert,domain-expert,Argentina - Fully Remote,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Biology Expert - AI Trainer (Sweden),domain-expert,Sweden,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Biology Expert - AI Trainer (Netherlands),domain-expert,Netherlands,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Civil Engineering Expert,domain-expert,Argentina - Fully Remote,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Mathematics Expert (Netherlands),stem-math,Netherlands,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Electrical Engineering Expert,domain-expert,Argentina - Fully Remote,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Mathematics Expert (Sweden),stem-math,Sweden,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Chemistry Expert (Sweden),domain-expert,Sweden,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Chemistry Expert (Netherlands),domain-expert,Netherlands,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Physics Expert - AI Trainer (Sweden),stem-math,Sweden,include,$40 per hour,40,40,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,Full-Stack Developer (Poland),coding,Poland,include,$15 – $35 per hour,15,35,2026-10-11,https://aitraining.jobs/developers
+anyone-ai,AI Coding Evaluator,coding,Argentina - Fully Remote,include,,,,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,AI Agent Evaluator,rlhf-eval,Argentina - Fully Remote,include,,,,2026-12-22,https://aitraining.jobs/developers
+anyone-ai,Senior Chip Design Engineer – Technical Reviewer,domain-expert,Remote,include,,,,2026-11-23,https://aitraining.jobs/developers
+appliedwork,Senior Code Quality Engineer,coding,Remote,global,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,Game Developer (Unity / Unreal / C++ / Shaders),coding,Global (Remote) (Remote),global,,,,2026-12-11,https://aitraining.jobs/developers
+appliedwork,Senior Cybersecurity Expert (US),domain-expert,USA (Approved States) (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Staff Research Engineer, AI / RL",agentic-eval,Remote,global,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Scientific Coding Expert (Physics, Chemistry, Biology, Math)",stem-math,India · LATAM · Africa (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Cybersecurity Expert (Junior to Mid-Level, US)",domain-expert,USA (Approved States) (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Senior AI Security Engineer, LLM Vulnerability",red-teaming,Remote,global,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Senior Software Engineer, AI Training (Python / TypeScript)",coding,US & Canada (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,Principal Cybersecurity Expert (US),agentic-eval,USA (Approved States) (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Bioinformatics Expert, Scientific Coding",domain-expert,Remote,global,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,"Cybersecurity Expert, AI Red Teaming",red-teaming,India · LATAM · Africa · SEA (Remote),include,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,Software Security Engineer,coding,Remote,global,,,,2026-12-04,https://aitraining.jobs/developers
+appliedwork,AI Engineer Intern,coding,"Remote / San Francisco, CA (Remote)",include,,,,2026-12-11,https://aitraining.jobs/developers
+babel-audio,Dutch Conversation Partner (AI Training) - Gesprekspartner Nederlands (AI-training),audio-speech,Remote,exclude,$17.50/hr,17.50,17.50,2026-11-12,https://aitraining.jobs/developers
+babel-audio,Italian Conversation Partner (AI Training) - Interlocutore/Interlocutrice in italiano (Formazione IA),audio-speech,Remote,exclude,$17.50/hr,17.50,17.50,2026-10-29,https://aitraining.jobs/developers
+babel-audio,Swedish Conversation Partner (AI Training) - Svensktalande samtalspartner (träning av AI-modeller),audio-speech,Remote,exclude,$17.50/hr,17.50,17.50,2026-11-12,https://aitraining.jobs/developers
+babel-audio,Swedish Transcriber (AI Trainer) - Svensk transkriberare (AI-tränare),audio-speech,Remote,exclude,up to $200 per audio hour,,,2026-12-14,https://aitraining.jobs/developers
+babel-audio,Dutch Transcriber (AI Trainer) - Nederlandse transcribeerder (AI-trainer),audio-speech,Remote,exclude,up to $200 per audio hour,,,2026-12-14,https://aitraining.jobs/developers
+braintrust,"PhD in Quantitative Finance, Remote AI Research Evaluator",domain-expert,"United States, Canada, Argentina, Australia, Mexico, New Zealand, Puerto Rico, United Kingdom",include,$50-$150/hr,50,150,2026-07-13,https://aitraining.jobs/developers
+braintrust,"OCaml & Functional Programming Expert (AI Training, Freelance, Remote, US Only)",coding,United States only,include,$100-$145/hr,100,145,2026-11-19,https://aitraining.jobs/developers
+braintrust,"Quantitative Research & Trading Expert (AI Training, Freelance, Remote, US Only)",domain-expert,United States only,include,$100-$145/hr,100,145,2026-11-19,https://aitraining.jobs/developers
+braintrust,Software Engineer – AI Code Evaluation (Part time),coding,United States only,include,$75-$105/hr,75,105,2026-12-02,https://aitraining.jobs/developers
+braintrust,"Crash Testing Engineer – OpenCourant— AI Training (Remote, Freelance)",domain-expert,"United States, Canada, Europe, France, Poland, Portugal, Romania, Spain, United Kingdom",include,$40-$90/hr,40,90,2026-11-27,https://aitraining.jobs/developers
+braintrust,AI Data Collection Contributor - French (Switzerland),multilingual,Switzerland,include,$30 fixed,,,2026-08-21,https://aitraining.jobs/developers
+braintrust,AI Data Collection Contributor - Dutch (Netherlands),multilingual,Netherlands,include,$26 fixed,,,2026-08-21,https://aitraining.jobs/developers
+braintrust,AI Data Collection Contributor - Swedish (Sweden),multilingual,Sweden,include,$28 fixed,,,2026-08-21,https://aitraining.jobs/developers
+braintrust,"Senior Coding, ML & Security Experts - AI Benchmarking",coding,"United States, Canada, Argentina, Australia, Austria, Belgium, Colombia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Peru, Puerto Rico, Singapore, Spain, Sweden, Switzerland, United Kingdom",include,$1350/task,,,2026-11-06,https://aitraining.jobs/developers
+braintrust,Senior Systems & Hardware Experts - AI Benchmarking,domain-expert,"United States, Canada, Argentina, Australia, Austria, Belgium, Colombia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Peru, Puerto Rico, Singapore, Spain, Sweden, Switzerland, United Kingdom",include,$1350/task,,,2026-11-06,https://aitraining.jobs/developers
+braintrust,AI Data Collection Contributor - Italian (Switzerland),multilingual,Switzerland,include,$30 fixed,,,2026-08-21,https://aitraining.jobs/developers
+braintrust,AI Data Collection Contributor - German (Switzerland),multilingual,Switzerland,include,$30 fixed,,,2026-08-21,https://aitraining.jobs/developers
+braintrust,Senior Science & Clinical Experts - AI Benchmarking,domain-expert,"United States, Canada, Argentina, Australia, Austria, Belgium, Colombia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Peru, Puerto Rico, Singapore, Spain, Sweden, Switzerland, United Kingdom",include,$1350/task,,,2026-11-10,https://aitraining.jobs/developers
+braintrust,Senior Finance & Operations Experts - AI Benchmarking,domain-expert,"United States, Canada, Argentina, Australia, Austria, Belgium, Colombia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Peru, Puerto Rico, Singapore, Spain, Sweden, Switzerland, United Kingdom",include,$1350/task,,,2026-11-10,https://aitraining.jobs/developers
+braintrust,"Senior Media, Audio & Linguistics Experts - AI Benchmarking",domain-expert,"United States, Canada, Argentina, Australia, Austria, Belgium, Colombia, Denmark, Finland, France, Germany, Ireland, Italy, Luxembourg, Mexico, Netherlands, New Zealand, Norway, Peru, Puerto Rico, Singapore, Spain, Sweden, Switzerland, United Kingdom",include,$1350/task,,,2026-11-10,https://aitraining.jobs/developers
+claru,LLM Jailbreak Red Teamer,red-teaming,Remote,global,$55-$100/hr,55,100,2026-10-14,https://aitraining.jobs/developers
+claru,Full-Stack Code Output Evaluator,coding,Remote,global,$55-$100/hr,55,100,2026-10-14,https://aitraining.jobs/developers
+claru,Math Reasoning RLHF Annotator,stem-math,Remote,global,$35-$55/hr,35,55,2026-10-14,https://aitraining.jobs/developers
+claru,Python Code Generation Reviewer,coding,Remote,global,$35-$55/hr,35,55,2026-10-14,https://aitraining.jobs/developers
+claru,Interactive Environment Data Collector,agentic-eval,United States (Remote),include,$40-$50/hr,40,50,2026-10-14,https://aitraining.jobs/developers
+claru,Virtual Environment Tester,agentic-eval,United States (Remote),include,$20-$25/hr,20,25,2026-10-14,https://aitraining.jobs/developers
+cohere,"Data Annotation Specialist, Safety",red-teaming,Canada,include,CA$45 per hour,45,45,2026-11-03,https://aitraining.jobs/developers
+cohere,"Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)",agentic-eval,Canada,include,CA$30 per hour,30,30,2026-12-15,https://aitraining.jobs/developers
+dataannotation,Frontend Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Software Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Backend Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Full Stack Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Machine Learning Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Data Scientist (AI Training),stem-math,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,DevOps Engineer (AI Training),coding,Remote,include,$40-$150+/hr,40,150,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Process Design Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Reactor Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Civil Engineer (AI Training),agentic-eval,Remote,include,$40-$125+/hr,40,125,2026-11-07,https://aitraining.jobs/developers
+dataannotation,Thermal Hydraulics Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Robotics Research Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Application Security Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Autonomy Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Hardware Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Nuclear Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Plant Process Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Process Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Reaction Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Reactor Physics Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Separations Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Yield Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-22,https://aitraining.jobs/developers
+dataannotation,Quantitative Economist (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-11-07,https://aitraining.jobs/developers
+dataannotation,Device Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-22,https://aitraining.jobs/developers
+dataannotation,Embedded Systems Developer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Design Verification Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-22,https://aitraining.jobs/developers
+dataannotation,Mechanical Design Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Mechanical Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Validation Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Semiconductor Process Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-22,https://aitraining.jobs/developers
+dataannotation,Robotics Software Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Senior Mechanical Design Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Penetration Tester (AI Training),red-teaming,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Process Development Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Robotics Controls Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Chemical Process Development Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Civil Design Engineer (AI Training),agentic-eval,Remote,include,$40-$125+/hr,40,125,2026-11-07,https://aitraining.jobs/developers
+dataannotation,Cybersecurity Expert (AI Training),red-teaming,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Quantitative Analyst (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Electrical Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Electronics Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-10-22,https://aitraining.jobs/developers
+dataannotation,Chemical Engineer (AI Training),domain-expert,Remote,include,$40-$125+/hr,40,125,2026-12-09,https://aitraining.jobs/developers
+dataannotation,3D Graphics Engineer (AI Training),coding,Remote,include,$50-$100+/hr,50,100,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Game Software Engineer (AI Training),coding,Remote,include,$50-$100+/hr,50,100,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Game Developer (AI Training),coding,Remote,include,$50-$100+/hr,50,100,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Graphics Software Engineer (AI Training),coding,Remote,include,$50-$100+/hr,50,100,2026-12-09,https://aitraining.jobs/developers
+dataannotation,Swedish Specialist (AI Training),multilingual,Remote,include,$25-$40/hr,25,40,2026-10-22,https://aitraining.jobs/developers
+datamundi,English Data Collection (Real-World Membership Cards – Key Tags),data-labeling,"Los Angeles, California, United States",include,,,,2026-10-22,https://aitraining.jobs/developers
+fleet-ai,Machine Learning Engineering - Remote Contract Engagement,agentic-eval,Remote,global,Starting at $100 USD/hour,100,100,2026-11-10,https://aitraining.jobs/developers
+fleet-ai,People Ops & Contractor Operations Specialist: AI Evaluation,agentic-eval,Remote,global,$60 - $100/hr,60,100,2026-12-02,https://aitraining.jobs/developers
+fleet-ai,IT Operations & Access Governance Specialist: AI Evaluation,agentic-eval,Remote,global,$60 - $100/hr,60,100,2026-12-02,https://aitraining.jobs/developers
+fleet-ai,Security Compliance & GRC Specialist: AI Evaluation,agentic-eval,Remote,global,$60 - $100/hr,60,100,2026-12-02,https://aitraining.jobs/developers
+fleet-ai,Implementation & Delivery PM: AI Evaluation,agentic-eval,Remote,global,$60 - $100/hr,60,100,2026-12-02,https://aitraining.jobs/developers
+handshake-ai,Mechanical Engineer,domain-expert,United States (Remote),include,$140-$200/hr,140,200,2026-11-23,https://aitraining.jobs/developers
+handshake-ai,Engineering Lead,domain-expert,United States (Remote),include,up to $195/hr,195,195,2026-11-03,https://aitraining.jobs/developers
+handshake-ai,Engineering Expert,domain-expert,United States (Remote),include,up to $195/hr,195,195,2026-12-18,https://aitraining.jobs/developers
+handshake-ai,Senior Software Engineer - AI Data (US),coding,United States (Remote),include,up to $150/hr,150,150,2026-11-05,https://aitraining.jobs/developers
+handshake-ai,Quantitative Analyst,domain-expert,United States (Remote),include,up to $150/hr,150,150,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Quantitative Finance Researcher,stem-math,United States (Remote),include,$75-$150/hr,75,150,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Mechanical Engineering Expert,domain-expert,United States (Remote),include,up to $140/hr,140,140,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Game Developer,domain-expert,United States (Remote),include,up to $125/hr,125,125,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Audio Engineers,audio-speech,United States (Remote),include,up to $125/hr,125,125,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,"AI Red Teamer, Cybersecurity (Remote)",red-teaming,Remote (USA),include,$65 – $125 per hour,65,125,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Electrical Engineering Expert,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Power Systems Engineer,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Data Scientist,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Embedded Systems & RF Engineer,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Semiconductor & Chip Design Engineer,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Government Quantitative Professional,domain-expert,United States (Remote),include,up to $120/hr,120,120,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Senior Software Engineer - AI Data (CA),coding,Remote,include,up to $120/hr,120,120,2026-10-27,https://aitraining.jobs/developers
+handshake-ai,Engineering Professional,domain-expert,United States (Remote),include,up to $100/hr,100,100,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Software and Security Engineering Expert,domain-expert,United States (Remote),include,up to $100/hr,100,100,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,GRE Quantitative Instructor,stem-math,Remote,include,up to $100/hr,100,100,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Mechanical Engineering Expert,domain-expert,United States (Remote),include,up to $100/hr,100,100,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Power Systems Engineer - Canada,domain-expert,Remote,include,up to $96/hr,96,96,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Electrical Engineering Expert (Canada),domain-expert,Remote,include,up to $96/hr,96,96,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Embedded Systems & RF Engineer - Canada,domain-expert,Remote,include,up to $96/hr,96,96,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Semiconductor & Chip Design Engineer - Canada,domain-expert,Remote,include,up to $96/hr,96,96,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Solar Design Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Project Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Drilling/Production Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Completions Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Process Safety Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Production Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Plant Performance Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Drilling Engineer,domain-expert,United States (Remote),include,up to $85/hr,85,85,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Subsurface & Reservoir Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Renewable Energy Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Reservoir Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Process Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Project Controls Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Power Systems Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Materials Modeling Engineer,domain-expert,United States (Remote),include,up to $80/hr,80,80,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Computer Science Expert,coding,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Engineering Expert,domain-expert,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,AI & Machine Learning Researcher,rlhf-eval,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Physics and Engineering Expert,domain-expert,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Aerospace Engineer,domain-expert,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Robotics Engineering Expert,domain-expert,United States (Remote),include,up to $75/hr,75,75,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Civil Engineering Expert (Canada),domain-expert,Remote,include,up to $72/hr,72,72,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Mechanical Engineering Expert (Canada),domain-expert,Remote,include,up to $72/hr,72,72,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Software Engineer - AI Trainer,coding,United States (Remote),include,up to $65/hr,65,65,2026-11-18,https://aitraining.jobs/developers
+handshake-ai,Civil/Structural Engineer (Buildings),domain-expert,United States (Remote),include,up to $62.5/hr,62.5,62.5,2026-11-05,https://aitraining.jobs/developers
+handshake-ai,Civil Engineering Expert,domain-expert,Remote,include,up to $62.5/hr,62.5,62.5,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Senior Software Engineer - AI Data (IN),coding,Remote,include,up to $60/hr,60,60,2026-10-27,https://aitraining.jobs/developers
+handshake-ai,Robotics Engineering Expert (India),domain-expert,Remote,include,up to $47/hr,47,47,2026-10-14,https://aitraining.jobs/developers
+handshake-ai,Reliability Engineer,domain-expert,United States (Remote),include,$0.03-$85/hr,,,2026-10-14,https://aitraining.jobs/developers
+innodata,"Quality Lead, Agentic AI Workflow Evaluation",agentic-eval,"In Office - San Jose, California",include,$75-85 per hour,75,85,2026-10-18,https://aitraining.jobs/developers
+innodata,Data & Annotation Engineer,data-labeling,"Hybrid - Washington D.C, United States",include,$55 to $60 per hour,55,60,2026-10-18,https://aitraining.jobs/developers
+innodata,AI Agentic Workflow Reviewer,agentic-eval,"In Office - San Jose, California",include,$50-$55 per hour,50,55,2026-10-18,https://aitraining.jobs/developers
+innodata,CBRNE AI Safety Evaluator,red-teaming,Remote - United States,include,$40.00 to $60.00,,,2026-12-07,https://aitraining.jobs/developers
+invisible-technologies,SWE Infrastructure Specialist (Java) – Freelance AI Trainer Project,coding,World Wide - Remote,global,$80-$150 per hour,80,150,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project,coding,World Wide - Remote,global,$80-$150 per hour,80,150,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Computer & Information Systems Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,JavaScript Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Marathi) - Freelance AI Trainer Project,coding,India,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Explosive Engineering Specialist - Freelance AI Trainer Project,domain-expert,United States of America,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Swedish Language Specialist - Freelance AI Trainer Project,multilingual,Sweden,include,$8-$65 per hour,8,65,2026-10-22,https://aitraining.jobs/developers
+invisible-technologies,Electrical Engineering Specialist - Freelance AI Trainer Project,domain-expert,Philippines,include,$8-$65 per hour,8,65,2026-10-22,https://aitraining.jobs/developers
+invisible-technologies,Mechanical Engineering Specialist - Freelance AI Trainer Project,domain-expert,Philippines,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,AI QA Trainer - LLM Evaluation - Freelance Project,rlhf-eval,World Wide - Remote,global,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Swedish Voice Actor - Freelance AI Trainer Project,audio-speech,World Wide - Remote,global,$6 to $65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Software Developers & Programming Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Electrical Engineering Specialist - Freelance AI Trainer Project,domain-expert,United States of America,include,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,TypeScript Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Python Coding Specialist - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-12-23,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Arabic) - Freelance AI Trainer Project,coding,Egypt,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Web Development Specialist -Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Spanish - Spain) - Freelance AI Trainer Project,coding,Spain,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Spanish - Latin America) - Freelance AI Trainer Project,coding,Mexico,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Hindi) - Freelance AI Trainer Project,coding,India,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Science Specialist (Fluent in Swedish) - Freelance AI Trainer Project,stem-math,Sweden,include,$8 to $65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Hindi - Roman Script) - Freelance AI Trainer Project,coding,India,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Korean) - Freelance AI Trainer Project,coding,South Korea,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in German) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Data Science Specialist - AI Trainer Project- Freelance AI Trainer Project,stem-math,United States of America,include,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in French) - Freelance AI Trainer Project,coding,Switzerland,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Dutch) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Mathematics Specialist (Fluent in Swedish) - Freelance AI Trainer Project,stem-math,World Wide - Remote,global,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Swedish) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Portuguese - Brazil) - Freelance AI Trainer Project,coding,Brazil,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist - Freelance AI Trainer (Fluent in Italian) Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Cybersecurity Specialist - Freelance AI Trainer Project,domain-expert,United States of America,include,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Indonesian) - Freelance AI Trainer Project,coding,Indonesia,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Sound Engineering Specialist - Freelance AI Trainer Project,audio-speech,United States of America,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Nuclear Engineering Specialist - Freelance AI Trainer Project,domain-expert,Philippines,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Rust Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,STEM Specialist (Fluent in Swedish) - Freelance AI Trainer Project,stem-math,Sweden,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,HTML Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Russian) - Freelance AI Trainer Project,coding,Poland,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Swedish Language Specialist - Freelance AI Trainer Project,multilingual,Sweden,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Chemical Engineering Specialist - Freelance AI Trainer Project,domain-expert,United States of America,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,C# Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Java Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Structural Engineering Specialist - Freelance AI Trainer Project,domain-expert,Philippines,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Bash Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Backend Engineering Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8 to $65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Japanese) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Telugu) - Freelance AI Trainer Project,coding,India,include,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,PHP Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$6-$65 per hour,6,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Civil Engineering Specialist - Freelance AI Trainer Project,domain-expert,United States of America,include,$6-$65 per hour,6,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,SQL Coding Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Materials Science/Engineering Specialist - Freelance AI Trainer Project,stem-math,Philippines,include,$8-$65 per hour,8,65,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Bengali) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Coding Specialist (Fluent in Chinese) - Freelance AI Trainer Project,coding,World Wide - Remote,global,$8-$65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,Full Stack Engineering Specialist - Freelance AI Trainer Project,coding,United States of America,include,$8 to $65 per hour,8,65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,AI-Assisted Developer Workflows (Trace) AI Task Auditor - Freelance AI Trainer Project,agentic-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,Machine Learning (ML) AI Task Auditor - Freelance AI Trainer Project,rlhf-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,GPU Kernels AI Task Auditor - Freelance AI Trainer Project,coding,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,Kubernetes AI Task Auditor - Freelance AI Trainer Project,rlhf-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,AWS Serverless & IaC AI Task Auditor - Freelance AI Trainer Project,agentic-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,AWS Trainium/NKI (TRN) AI Task Auditor - Freelance AI Trainer Project,agentic-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,SWE-Bench AI Task Auditor - Freelance AI Trainer Project,agentic-eval,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,CVE & Application Security AI Task Auditor - Freelance AI Trainer Project,domain-expert,World Wide - Remote,global,$60 per hour,60,60,2026-09-05,https://aitraining.jobs/developers
+invisible-technologies,ML Engineer Specialist - Freelance AI Trainer Project,coding,United States of America,include,$30-$50 per hour,30,50,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Java Coding Specialist - Freelance AI Trainer Project,coding,World Wide - Remote,include,$45 per hour,45,45,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Kotlin Coding Specialist - Freelance AI Trainer Project,coding,World Wide - Remote,global,$35+ per hour,35,35,2026-07-25,https://aitraining.jobs/developers
+invisible-technologies,Agentic Audio Specialist - Freelance AI Trainer Project,audio-speech,World Wide - Remote,global,$11-$30.65 per hour,11,30.65,2026-07-13,https://aitraining.jobs/developers
+invisible-technologies,3D Modeling & Python Specialist - Freelance AI Trainer Project,coding,World Wide - Remote,global,$22 per hour,22,22,2026-07-13,https://aitraining.jobs/developers
+ixo,Senior Software Engineer,coding,Remote,exclude,$258 - $294/hr,258,294,2026-12-02,https://aitraining.jobs/developers
+ixo,Quantitative Data Scientist,stem-math,Remote,exclude,$258 - $294/hr,258,294,2026-12-02,https://aitraining.jobs/developers
+ixo,Structural Engineering Reviewer,stem-math,Remote,exclude,$116–$205/hr,116,205,2026-12-02,https://aitraining.jobs/developers
+ixo,Licensed Professional Engineer,domain-expert,Remote,include,$111–$200/hr,111,200,2026-12-02,https://aitraining.jobs/developers
+ixo,Security Onion Specialist,domain-expert,Remote,exclude,$95 - $184/hr,95,184,2026-12-02,https://aitraining.jobs/developers
+ixo,Quantitative Analyst — AI Evaluation,domain-expert,Remote,exclude,$184/hour,184,184,2026-12-02,https://aitraining.jobs/developers
+ixo,Creative Software QA Engineer,coding,Remote,exclude,$95 - $184/hr,95,184,2026-12-02,https://aitraining.jobs/developers
+ixo,Cryptanalysis and Reverse Engineering Specialist,domain-expert,Remote,exclude,$105 - $179/hr,105,179,2026-12-02,https://aitraining.jobs/developers
+ixo,Senior Mechanical and Hardware Design Engineer,domain-expert,Remote,exclude,$105–$179/hr,105,179,2026-12-02,https://aitraining.jobs/developers
+ixo,ML Inference and GPU Engineer,domain-expert,Remote,exclude,$105 - $179/hr,105,179,2026-12-02,https://aitraining.jobs/developers
+ixo,Cloud Engineer,domain-expert,Remote,exclude,$90 - $174/hr,90,174,2026-12-02,https://aitraining.jobs/developers
+ixo,ML Benchmark Researcher,coding,Remote,exclude,$158/hr,158,158,2026-12-02,https://aitraining.jobs/developers
+ixo,Senior Full-Stack Engineer — Next.js,coding,Remote,exclude,$147/hr,147,147,2026-12-02,https://aitraining.jobs/developers
+ixo,Applied Machine Learning Engineer,coding,Remote,exclude,$84 - $147/hr,84,147,2026-12-02,https://aitraining.jobs/developers
+ixo,Information Security Analyst,domain-expert,Remote,exclude,$95 - $142/hr,95,142,2026-12-02,https://aitraining.jobs/developers
+ixo,Senior Software Systems Research Specialist,domain-expert,Remote,exclude,$142/hr,142,142,2026-12-02,https://aitraining.jobs/developers
+ixo,Materials Engineering Specialist,stem-math,Remote,exclude,$105–$137/hr,105,137,2026-12-02,https://aitraining.jobs/developers
+ixo,Chemical Process Engineering Reviewer,stem-math,Remote,exclude,$105–$137/hr,105,137,2026-12-02,https://aitraining.jobs/developers
+ixo,Aerospace Engineering Reviewer,stem-math,Remote,exclude,$105–$137/hr,105,137,2026-12-02,https://aitraining.jobs/developers
+ixo,Electrical Engineering Specialist,stem-math,Remote,exclude,$105–$132/hr,105,132,2026-12-02,https://aitraining.jobs/developers
+ixo,Patent Agent,domain-expert,Remote,exclude,$95 - $132/hr,95,132,2026-12-02,https://aitraining.jobs/developers
+ixo,Electronics Quality Engineer,domain-expert,Remote,exclude,$74–$126/hr,74,126,2026-12-02,https://aitraining.jobs/developers
+ixo,Network Engineer,domain-expert,Remote,exclude,$84 - $126/hr,84,126,2026-12-02,https://aitraining.jobs/developers
+ixo,Quantitative Researcher — AI Evaluation,domain-expert,Remote,exclude,$121/hour,121,121,2026-12-02,https://aitraining.jobs/developers
+ixo,Machine Learning Research Scientist,coding,Remote,exclude,$121/hr,121,121,2026-12-02,https://aitraining.jobs/developers
+ixo,Data Scientist,coding,Remote,exclude,$121/hr,121,121,2026-12-02,https://aitraining.jobs/developers
+ixo,C#/.NET Backend Developer,coding,Remote,exclude,$63 - $116/hr,63,116,2026-12-02,https://aitraining.jobs/developers
+ixo,Biomedical Engineering Specialist,domain-expert,Remote,exclude,$113/hr,113,113,2026-12-02,https://aitraining.jobs/developers
+ixo,Environmental Science and Engineering Specialist,domain-expert,Remote,exclude,$105/hr,105,105,2026-12-02,https://aitraining.jobs/developers
+ixo,SQL and Analytics Engineer,coding,Remote,exclude,$63 - $105/hr,63,105,2026-12-02,https://aitraining.jobs/developers
+ixo,Medical Coding Specialist,domain-expert,Remote,exclude,$69–$100/hr,69,100,2026-12-02,https://aitraining.jobs/developers
+ixo,Industrial and Manufacturing Engineering Specialist,stem-math,Remote,exclude,$74–$100/hr,74,100,2026-12-02,https://aitraining.jobs/developers
+ixo,Mechanical Engineering Specialist,stem-math,Remote,exclude,$100/hr,100,100,2026-12-02,https://aitraining.jobs/developers
+ixo,Civil Engineering Specialist,stem-math,Remote,exclude,$100/hr,100,100,2026-12-02,https://aitraining.jobs/developers
+ixo,Full-Stack Engineer — Next.js,coding,Remote,exclude,$84/hr,84,84,2026-12-02,https://aitraining.jobs/developers
+ixo,IT Support Specialist,coding,Remote,exclude,$48 - $84/hr,48,84,2026-12-02,https://aitraining.jobs/developers
+ixo,Big Data Engineer,coding,Remote,exclude,$32 - $84/hr,32,84,2026-12-02,https://aitraining.jobs/developers
+ixo,Software Engineer — Early Career,coding,Remote,exclude,$79/hr,79,79,2026-12-02,https://aitraining.jobs/developers
+ixo,Real Estate Agent,domain-expert,Remote,exclude,$79/hr,79,79,2026-12-02,https://aitraining.jobs/developers
+ixo,Software Test and Evaluation Engineer,agentic-eval,Remote,exclude,$79/hr,79,79,2026-12-02,https://aitraining.jobs/developers
+ixo,Developer Workflow Engineer,agentic-eval,Remote,exclude,$53 - $74/hr,53,74,2026-12-02,https://aitraining.jobs/developers
+ixo,Software Engineering Contributor — Student or Recent Graduate,coding,Remote,exclude,$42 - $63/hr,42,63,2026-12-02,https://aitraining.jobs/developers
+ixo,Snowflake Analytics Specialist,coding,Remote,exclude,$53 - $63/hr,53,63,2026-12-02,https://aitraining.jobs/developers
+ixo,Finance Research Contributor — Early Career,domain-expert,Remote,exclude,up to $53/hour,53,53,2026-12-02,https://aitraining.jobs/developers
+ixo,Competitive Programmer,coding,Remote,exclude,$48/hr,48,48,2026-12-02,https://aitraining.jobs/developers
+ixo,AI Chat and Search Evaluator,coding,"North America, Germany (Remote)",include,$15 - $38/hr,15,38,2026-12-02,https://aitraining.jobs/developers
+ixo,Audio Engineer and Sound Designer,robotics-data,Remote,exclude,$23 - $37/hr,23,37,2026-12-02,https://aitraining.jobs/developers
+ixo,Machine Learning Materials Researcher,stem-math,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Python CAD Geometry Specialist,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Software Task and Verification Engineer,agentic-eval,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Mechanical Product Design Engineer,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Engineering Problem Author,stem-math,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Vulnerability Patch Author,agentic-eval,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Open-Source Maintainer,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Machine Learning and Data Science Researcher — Early Career,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Mobile Software Task Engineer,agentic-eval,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Repository Security Researcher,domain-expert,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Data Engineer — Early Career,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Secure Software Task Engineer,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Machine Learning Task Engineer,agentic-eval,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Algorithm and Coding Challenge Developer,coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Circuit Design and Simulation Engineer,domain-expert,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Mechanical Simulation Engineer,domain-expert,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+ixo,Bioinformatics Machine Learning Researcher,stem-math,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+lifted,CFD & Aerodynamic Engineer (AI Training & Evaluation),domain-expert,"Remote, Canada",include,$80–$110 per hour,80,110,2026-10-18,https://aitraining.jobs/developers
+lifted,Senior Structural Engineer (OpenSees | AI Training & Evaluation),domain-expert,"Remote, United States",include,$80–$110 per hour,80,110,2026-10-18,https://aitraining.jobs/developers
+lifted,Senior Python Developer (AI Evaluation & Benchmarking),coding,"Remote, United States",include,$80–$100 per hour,80,100,2026-10-18,https://aitraining.jobs/developers
+lifted,Software Developer – AI Coding Assistant Evaluation,coding,"Remote, Philippines",include,up to $100 per hour,100,100,2026-11-05,https://aitraining.jobs/developers
+lifted,Senior Lua Developer (Roblox) – AI Code Evaluation,coding,"Remote, United States",include,up to $60/hour,60,60,2026-10-18,https://aitraining.jobs/developers
+lifted,Bulgarian Speakers Needed to Help Train AI Agents on Tasks,multilingual,"Remote, Bulgaria",include,,,,2026-12-09,https://aitraining.jobs/developers
+lifted,Croatian Speakers Needed to Help Train AI Agents on Tasks,multilingual,"Remote, Croatia",include,,,,2026-12-11,https://aitraining.jobs/developers
+lifted,Czech Speakers Needed to Help Train AI Agents on Tasks,multilingual,"Remote, Czechia",include,,,,2026-12-11,https://aitraining.jobs/developers
+lifted,AI Code Reviewer & Systems Evaluation Engineer 2,agentic-eval,"Remote, Philippines",include,,,,2026-10-18,https://aitraining.jobs/developers
+lifted,Finnish Speakers Needed to Help Train AI Agents on Tasks,multilingual,"Remote, Finland",include,,,,2026-12-09,https://aitraining.jobs/developers
+lifted,Senior Transportation & Aerospace Engineering Domain Expert (SME),domain-expert,"Remote, United States",include,,,,2026-12-15,https://aitraining.jobs/developers
+lifted,LLM Model Response Evaluation,rlhf-eval,"Remote, Canada",include,,,,2026-10-18,https://aitraining.jobs/developers
+lifted,Portuguese-Speaking JSON & Coding Experts for Audio Evaluations,audio-speech,"Remote, Portugal",include,,,,2026-10-18,https://aitraining.jobs/developers
+lifted,Swedish Audio Segmentation & Transcription,audio-speech,"Remote, Sweden",include,,,,2026-11-12,https://aitraining.jobs/developers
+lifted,Danish Speakers Needed to Help Train AI Agents on Tasks,multilingual,"Remote, Denmark",include,,,,2026-12-09,https://aitraining.jobs/developers
+lifted,German-Speaking JSON & Coding Experts for Audio Evaluations,audio-speech,"Remote, United States",include,,,,2026-10-18,https://aitraining.jobs/developers
+mercor,Environment Engineer: AI Agent Evaluation,agentic-eval,Remote,exclude,$200/hr,200,200,2026-12-18,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (USA),audio-speech,Remote,include,$50-$200/hr,50,200,2026-12-10,https://aitraining.jobs/developers
+mercor,Data Scientist Talent Network,domain-expert,Remote,exclude,$100-$150/hr,100,150,2026-07-29,https://aitraining.jobs/developers
+mercor,Embedded Systems / Kernel Engineer,domain-expert,United States,include,$100-$150/hr,100,150,2026-11-09,https://aitraining.jobs/developers
+mercor,Open Source Maintainer / Core Contributor – Software Engineer,coding,"US, Canada and Europe",include,$150/hr,150,150,2026-11-03,https://aitraining.jobs/developers
+mercor,"Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)",coding,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,"Materials Science, Chemistry & Physics Simulation (Must own MacBook)",coding,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Cybersecurity & Reverse Engineering (Must own MacBook),agentic-eval,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Scientific / ML Engineer,domain-expert,United States,include,$90-$140/hr,90,140,2026-11-09,https://aitraining.jobs/developers
+mercor,Responsible AI / Security Specialist,red-teaming,United States,include,$90-$140/hr,90,140,2026-11-09,https://aitraining.jobs/developers
+mercor,"Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)",agentic-eval,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,"Game Dev, NFT/AR/VR & Game Art (Must own MacBook)",agentic-eval,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,"Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)",coding,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Sales Leader – AI Agent Evaluation,agentic-eval,United States (remote),include,$120-$140/hr,120,140,2026-12-09,https://aitraining.jobs/developers
+mercor,Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook),agentic-eval,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Quant Trading & Market Analytics (Must own MacBook),domain-expert,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,"Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)",coding,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Alignment & Enterprise SaaS Operations (Must own MacBook),agentic-eval,Remote,exclude,$40-$140/hr,40,140,2026-12-23,https://aitraining.jobs/developers
+mercor,Legal Expert - Antitrust and Competition,domain-expert,Remote,include,$130/hr,130,130,2026-12-25,https://aitraining.jobs/developers
+mercor,GTM Engineer / Growth Operator – AI Agent Evaluation,agentic-eval,United States (remote),include,$110-$130/hr,110,130,2026-12-09,https://aitraining.jobs/developers
+mercor,Electrical Engineer,domain-expert,United States,include,$80-$120/hr,80,120,2026-10-16,https://aitraining.jobs/developers
+mercor,"MLOps Engineer, LLM Performance (Kernels, Profiling, Serving)",agentic-eval,Remote,exclude,$90-$120/hr,90,120,2026-10-22,https://aitraining.jobs/developers
+mercor,DevOps / Infrastructure Engineer,domain-expert,United States,include,$80-$120/hr,80,120,2026-12-22,https://aitraining.jobs/developers
+mercor,Data Science Experts,agentic-eval,Remote,include,$120/hr,120,120,2026-11-27,https://aitraining.jobs/developers
+mercor,Software Engineer (Foundational),coding,United States,include,$80-$120/hr,80,120,2026-11-09,https://aitraining.jobs/developers
+mercor,Revenue Operations Expert – AI Agent Evaluation,agentic-eval,United States (remote),include,$100-$120/hr,100,120,2026-12-09,https://aitraining.jobs/developers
+mercor,Law Expert,agentic-eval,"Remote (US preferred, open worldwide)",exclude,$120/hr,120,120,2026-12-11,https://aitraining.jobs/developers
+mercor,Investment Banking Expert,agentic-eval,"Remote (US preferred, open worldwide)",exclude,$110/hr,110,110,2026-12-10,https://aitraining.jobs/developers
+mercor,Senior 3D Creative Technologist (Real-time 3D and Web),coding,United States,include,$80-$110/hr,80,110,2026-11-25,https://aitraining.jobs/developers
+mercor,Small-Business Bookkeeper: AI Agent Evaluation,agentic-eval,Remote,exclude,$105/hr,105,105,2026-12-18,https://aitraining.jobs/developers
+mercor,Engineering & Software Domain Expert,domain-expert,"Bay Area, CA",include,$65-$105/hr,65,105,2026-08-20,https://aitraining.jobs/developers
+mercor,Chemical Engineering Experts,domain-expert,Remote,include,$105/hr,105,105,2026-11-27,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (South African English),audio-speech,Remote,include,$50-$100/hr,50,100,2026-10-14,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (Southern USA),audio-speech,Remote,include,$50-$100/hr,50,100,2026-12-10,https://aitraining.jobs/developers
+mercor,Task and Run Engineer: AI Agent Evaluation,agentic-eval,Remote,exclude,$100/hr,100,100,2026-12-18,https://aitraining.jobs/developers
+mercor,Outlook Expert — Legal,agentic-eval,United States,include,$70-$100/hr,70,100,2026-12-04,https://aitraining.jobs/developers
+mercor,Mechanical / CAD Engineer,domain-expert,United States,include,$60-$100/hr,60,100,2026-11-09,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (UK English),audio-speech,Remote,include,$50-$100/hr,50,100,2026-10-14,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (African American),audio-speech,Remote,include,$50-$100/hr,50,100,2026-12-10,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (Australian English),audio-speech,Remote,include,$50-$100/hr,50,100,2026-12-10,https://aitraining.jobs/developers
+mercor,Radio Frequency and Electromagnetic Engineering Expert,rlhf-eval,Remote,exclude,$80-$95/hr,80,95,2026-08-30,https://aitraining.jobs/developers
+mercor,Accounting Expert,agentic-eval,"Remote (US preferred, open worldwide)",exclude,$95/hr,95,95,2026-12-10,https://aitraining.jobs/developers
+mercor,HR Expert,agentic-eval,"Remote (US preferred, open worldwide)",exclude,$95/hr,95,95,2026-12-14,https://aitraining.jobs/developers
+mercor,Insurance Experts,agentic-eval,Remote,include,$95/hr,95,95,2026-12-04,https://aitraining.jobs/developers
+mercor,GPU Kernel Expert,coding,Remote — United States,include,$70-$90/hr,70,90,2026-08-26,https://aitraining.jobs/developers
+mercor,Trainium (NKI) Kernel Expert,coding,Remote — United States,include,$70-$90/hr,70,90,2026-08-26,https://aitraining.jobs/developers
+mercor,Kubernetes Task Auditor,coding,Remote — United States,include,$70-$90/hr,70,90,2026-09-01,https://aitraining.jobs/developers
+mercor,ML Challenge Task Auditor,agentic-eval,Remote — United States,include,$70-$90/hr,70,90,2026-09-01,https://aitraining.jobs/developers
+mercor,AI Developer Trace Task Auditor,agentic-eval,Remote — United States,include,$70-$90/hr,70,90,2026-09-01,https://aitraining.jobs/developers
+mercor,CVE Vulnerability Expert,coding,Remote — United States,include,$70-$90/hr,70,90,2026-08-26,https://aitraining.jobs/developers
+mercor,AWS Serverless & Infrastructure-as-Code Task Auditor,coding,Remote — United States,include,$70-$90/hr,70,90,2026-09-01,https://aitraining.jobs/developers
+mercor,SWE-Bench Task Auditor,agentic-eval,Remote — United States,include,$70-$90/hr,70,90,2026-09-01,https://aitraining.jobs/developers
+mercor,Security Researcher,coding,Remote,exclude,$85/hr,85,85,2026-12-17,https://aitraining.jobs/developers
+mercor,SDR / BDR – AI Agent Evaluation,agentic-eval,United States (remote),include,$65-$85/hr,65,85,2026-12-09,https://aitraining.jobs/developers
+mercor,Electrical Test Automation Engineer,coding,Remote,exclude,$70-$85/hr,70,85,2026-08-30,https://aitraining.jobs/developers
+mercor,Auditor: AI Agent Evaluation,agentic-eval,Remote,exclude,$80/hr,80,80,2026-12-18,https://aitraining.jobs/developers
+mercor,"Senior Software Engineer, Backend (Node.js, TypeScript, Rust)",coding,United States,include,$50-$80/hr,50,80,2026-10-28,https://aitraining.jobs/developers
+mercor,Quality Lead: AI Agent Evaluation,agentic-eval,Remote,exclude,$80/hr,80,80,2026-12-18,https://aitraining.jobs/developers
+mercor,Small-Business Marketer: AI Agent Evaluation,agentic-eval,Remote,exclude,$80/hr,80,80,2026-12-18,https://aitraining.jobs/developers
+mercor,Application Users - Linux Ubuntu 24.04 Expert - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-09-13,https://aitraining.jobs/developers
+mercor,Reviewer: AI Agent Evaluation,agentic-eval,Remote,exclude,$70/hr,70,70,2026-12-18,https://aitraining.jobs/developers
+mercor,Application Users - PowerPoint on Windows - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-09-13,https://aitraining.jobs/developers
+mercor,Salon Front-Desk or Salon Manager: AI Agent Evaluation,agentic-eval,Remote,exclude,$70/hr,70,70,2026-12-18,https://aitraining.jobs/developers
+mercor,Application Users - Excel on macOS - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Windows 11 Professional Expert - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Word on macOS - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-09-13,https://aitraining.jobs/developers
+mercor,Voice Actor: CX Agent Voice Cloning (Dutch),audio-speech,Remote,exclude,$50-$70/hr,50,70,2026-11-21,https://aitraining.jobs/developers
+mercor,Application Users - macOS Sonoma 14.5 Expert - Professionals,agentic-eval,Remote,exclude,$60-$70/hr,60,70,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Visual Studio Code on macOS - Code,coding,Remote,exclude,$55-$65/hr,55,65,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - Android Studio on macOS - Code,coding,Remote,exclude,$55-$65/hr,55,65,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - VMware Fusion on macOS - Code,agentic-eval,Remote,exclude,$55-$65/hr,55,65,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Quartus II on Windows - Code,coding,Remote,exclude,$55-$65/hr,55,65,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - PyCharm on macOS - Code,coding,Remote,exclude,$55-$65/hr,55,65,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Stata SE on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - MATLAB on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - AutoCAD Mechanical - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-09-17,https://aitraining.jobs/developers
+mercor,Application Users - SolidWorks Premium on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Origin on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - EViews on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Vivado on Windows - STEM,agentic-eval,Remote,exclude,$45-$55/hr,45,55,2026-10-14,https://aitraining.jobs/developers
+mercor,Bilingual Chinese Generalist Expert — AI Safety,red-teaming,Remote — East Asia preferred,exclude,$48-$52/hr,48,52,2026-11-04,https://aitraining.jobs/developers
+mercor,Bilingual German Generalist Expert — AI Safety,red-teaming,Remote — Western Europe preferred,exclude,$48-$52/hr,48,52,2026-12-08,https://aitraining.jobs/developers
+mercor,Voice Actors: CX Agent Voice Cloning - Fiji English Accent,audio-speech,Remote,exclude,$50/hr,50,50,2026-12-04,https://aitraining.jobs/developers
+mercor,Audio Engineer (Speech / TTS Audio Specialist) – French,audio-speech,Remote,exclude,$50/hr,50,50,2026-08-07,https://aitraining.jobs/developers
+mercor,Application Users - FruitLoops Studio on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - DaVinci Resolve on macOS - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-09-13,https://aitraining.jobs/developers
+mercor,Application Users - Adobe Illustrator on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Blender on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Photoshop on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Premiere on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-10-14,https://aitraining.jobs/developers
+mercor,Application Users - Unreal Engine on Windows - Generalist,agentic-eval,Remote,exclude,$30-$40/hr,30,40,2026-09-13,https://aitraining.jobs/developers
+mercor,Bilingual Hindi Generalist Expert — AI Safety,red-teaming,Remote — South Asia preferred,exclude,$18-$22/hr,18,22,2026-11-04,https://aitraining.jobs/developers
+mercor,Cyber Engineer (3+ Years Experience),red-teaming,Remote,exclude,,,,2026-11-16,https://aitraining.jobs/developers
+mercor,Software Engineer – Retail Investing Platforms (Paid Expert Interview),coding,Remote,exclude,,,,2026-10-23,https://aitraining.jobs/developers
+mercor,Customer Success Engineer (India),coding,Remote,include,$30000-$45000/yr,,,2026-12-17,https://aitraining.jobs/developers
+mercor,Agency Management System Administrator / Technology Lead – Paid Research Interview,coding,United States,include,,,,2026-11-15,https://aitraining.jobs/developers
+mercor,Customer Success Engineer (LatAm),coding,Remote,exclude,$35000-$50000/yr,,,2026-12-17,https://aitraining.jobs/developers
+mercor,Medicare Advantage Brokers Survey – Agent & Enrollment Insights,domain-expert,Remote (United States),include,,,,2026-08-07,https://aitraining.jobs/developers
+micro1,Software Engineering Specialist,domain-expert,Remote,include,$100-$300/hr,100,300,2026-12-10,https://aitraining.jobs/developers
+micro1,Data Science Specialist,domain-expert,Remote,include,$150-$300/hr,150,300,2026-12-02,https://aitraining.jobs/developers
+micro1,Software Engineer,domain-expert,Remote,exclude,$240-$280/hr,240,280,2026-12-02,https://aitraining.jobs/developers
+micro1,Data Scientist,domain-expert,Remote,exclude,$240-$280/hr,240,280,2026-12-02,https://aitraining.jobs/developers
+micro1,Rust Architect / Backend Developer,coding,Remote,exclude,$100-$250/hr,100,250,2026-10-24,https://aitraining.jobs/developers
+micro1,AFSIM Engineer,agentic-eval,Remote,include,$120-$250/hr,120,250,2026-12-15,https://aitraining.jobs/developers
+micro1,Senior Mechanical Design Engineer - Consumer Electronics,domain-expert,Remote,exclude,$100-$200/hr,100,200,2026-12-11,https://aitraining.jobs/developers
+micro1,"Senior Mechanical Design Engineer — Automotive, Machined Parts and GD&T",domain-expert,Remote,exclude,$100-$200/hr,100,200,2026-12-15,https://aitraining.jobs/developers
+micro1,"Senior Mechanical Design Engineer, Robotics Machined Components",domain-expert,Remote,exclude,$100-$200/hr,100,200,2026-12-11,https://aitraining.jobs/developers
+micro1,군사정보 및 국가안보 정보 전문가 – 대한민국 | Military & National Security Expert – Korean speaker,domain-expert,Remote,include,$80-$170/hr,80,170,2026-12-02,https://aitraining.jobs/developers
+micro1,Senior Intelligence Analyst – National Security,domain-expert,Remote,exclude,$80-$170/hr,80,170,2026-10-28,https://aitraining.jobs/developers
+micro1,National Security Operations & Collection Expert,domain-expert,Remote,exclude,$80-$170/hr,80,170,2026-12-02,https://aitraining.jobs/developers
+micro1,National Security Technology Expert,domain-expert,Remote,exclude,$80-$170/hr,80,170,2026-12-02,https://aitraining.jobs/developers
+micro1,National Security Analysis Expert – U.S. & Allied Government,domain-expert,Remote,exclude,$80-$170/hr,80,170,2026-12-03,https://aitraining.jobs/developers
+micro1,Physics Expert (Quantum Optics and Atomic Physics),domain-expert,Remote,exclude,$100-$170/hr,100,170,2026-11-14,https://aitraining.jobs/developers
+micro1,National Security Analysis Expert,domain-expert,Remote,exclude,$90-$170/hr,90,170,2026-12-02,https://aitraining.jobs/developers
+micro1,Mechanical Design Engineer — Aerospace CNC Parts,domain-expert,Remote,exclude,$90-$155/hr,90,155,2026-12-24,https://aitraining.jobs/developers
+micro1,AI Trainer (Engineering Sciences),domain-expert,Remote,exclude,$60-$120/hr,60,120,2026-11-09,https://aitraining.jobs/developers
+micro1,Cybersecurity Challenge Expert (TryHackMe),agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-12-18,https://aitraining.jobs/developers
+micro1,ML Engineer,agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-16,https://aitraining.jobs/developers
+micro1,GPU Programming Software Engineer,coding,Remote,exclude,$50-$120/hr,50,120,2026-12-24,https://aitraining.jobs/developers
+micro1,Mathlib Contributor,agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-23,https://aitraining.jobs/developers
+micro1,Sr. GPU Programmer,coding,Remote,exclude,$60-$120/hr,60,120,2026-12-15,https://aitraining.jobs/developers
+micro1,Junior Machine Learning Engineer,agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-12,https://aitraining.jobs/developers
+micro1,Workflows and Integrations (SWE),coding,Remote,exclude,$60-$120/hr,60,120,2026-12-03,https://aitraining.jobs/developers
+micro1,Scientist (Natural Sweetener Discovery),domain-expert,Remote,exclude,$80-$120/hr,80,120,2026-11-26,https://aitraining.jobs/developers
+micro1,Lean 4 Developer,agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-23,https://aitraining.jobs/developers
+micro1,CUDA Engineering Expert,coding,Remote,exclude,$60-$120/hr,60,120,2026-11-20,https://aitraining.jobs/developers
+micro1,AI Trainer (SWE),agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-12-03,https://aitraining.jobs/developers
+micro1,AI Trainer (ML Engineering),agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-09,https://aitraining.jobs/developers
+micro1,PhysioNet Competitor (Biomedical Signal Processing & ML),domain-expert,Remote,exclude,$60-$120/hr,60,120,2026-11-16,https://aitraining.jobs/developers
+micro1,Full Stack Developer,coding,Remote,exclude,$65-$120/hr,65,120,2026-12-11,https://aitraining.jobs/developers
+micro1,Backend Engineer,rlhf-eval,Remote,exclude,$65-$120/hr,65,120,2026-12-11,https://aitraining.jobs/developers
+micro1,Software Developer,agentic-eval,Remote,exclude,$65-$120/hr,65,120,2026-12-11,https://aitraining.jobs/developers
+micro1,Puzzle Solver (Coding),coding,Remote,exclude,$60-$120/hr,60,120,2026-12-10,https://aitraining.jobs/developers
+micro1,Cybersecurity Expert,domain-expert,Remote,exclude,$60-$120/hr,60,120,2026-12-11,https://aitraining.jobs/developers
+micro1,Life Sciences Research Expert (Python),domain-expert,Remote,exclude,$60-$120/hr,60,120,2026-12-03,https://aitraining.jobs/developers
+micro1,Senior Software Engineer,agentic-eval,Remote,exclude,$80-$120/hr,80,120,2026-12-03,https://aitraining.jobs/developers
+micro1,Frontend Engineer,coding,Remote,exclude,$65-$120/hr,65,120,2026-12-11,https://aitraining.jobs/developers
+micro1,Corporate Finance & Financial Modeling Expert,agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-12-20,https://aitraining.jobs/developers
+micro1,Large Codebases and Frameworks (SWE),coding,Remote,exclude,$60-$120/hr,60,120,2026-12-03,https://aitraining.jobs/developers
+micro1,Competitive Data Scientist (Kaggle),agentic-eval,Remote,exclude,$60-$120/hr,60,120,2026-11-16,https://aitraining.jobs/developers
+micro1,FreeCAD Design Expert,agentic-eval,Remote,exclude,$60-$90/hr,60,90,2026-12-18,https://aitraining.jobs/developers
+micro1,Mechanical CAD Design Expert,agentic-eval,Remote,exclude,$60-$90/hr,60,90,2026-12-18,https://aitraining.jobs/developers
+micro1,Coding Author,domain-expert,Remote,include,$50-$70/hr,50,70,2026-12-11,https://aitraining.jobs/developers
+micro1,Codeforces Problem Setter,agentic-eval,Remote,exclude,$45-$65/hr,45,65,2026-12-11,https://aitraining.jobs/developers
+micro1,Associate Forward Deployed Engineer (aFDE),coding,Remote,exclude,$40-$60/hr,40,60,2026-09-15,https://aitraining.jobs/developers
+micro1,Directional Surveyor / Drilling Engineer (Magnetic Single-Shot and Multi-Shot Film),domain-expert,Remote,exclude,$20-$60/hr,20,60,2026-12-17,https://aitraining.jobs/developers
+micro1,Godot Game Developer,domain-expert,Remote,exclude,$20-$60/hr,20,60,2026-11-02,https://aitraining.jobs/developers
+micro1,"Remote Business Analyst, Excel and Forecasting (US)",agentic-eval,Remote,include,$25-$45/hr,25,45,2026-12-16,https://aitraining.jobs/developers
+micro1,Business Professional - Enterprise AI Agent Testing,agentic-eval,Remote,exclude,$25-$45/hr,25,45,2026-12-09,https://aitraining.jobs/developers
+micro1,Travel Agent,domain-expert,Remote,exclude,$16-$44/hr,16,44,2026-12-02,https://aitraining.jobs/developers
+micro1,"Creative developer, Webflow",coding,Remote,exclude,,,,2026-12-04,https://aitraining.jobs/developers
+mistral-ai,Code Data Annotation Quality Specialist,coding,Paris,include,,,,2026-10-25,https://aitraining.jobs/developers
+opentrain-ai,AI Data Science Domain Expert,domain-expert,"Remote - United States, United Kingdom, Germany, Canada, Australia, Malaysia, France",include,$100-$200/hr,100,200,2026-12-25,https://aitraining.jobs/developers
+opentrain-ai,Senior ML Engineer for AI Training Projects,domain-expert,Remote - Worldwide,exclude,$60-$120/hr,60,120,2026-12-25,https://aitraining.jobs/developers
+opentrain-ai,Backend Software Engineer for AI Training,agentic-eval,Remote - Worldwide,exclude,$30-$100/hr,30,100,2026-12-25,https://aitraining.jobs/developers
+opentrain-ai,Frontend Engineer for AI Model Evaluation,coding,Remote - Worldwide,exclude,$42-$74/hr,42,74,2026-12-23,https://aitraining.jobs/developers
+opentrain-ai,Civil Engineering Expert (Python),domain-expert,Remote - Worldwide,exclude,$15-$50/hr,15,50,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Senior Data Science AI Task Designer (Python and SQL),stem-math,Remote - Worldwide,exclude,$50/hr,50,50,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Electrical Engineering With Python (Degree Required),domain-expert,Remote - Worldwide,exclude,$15-$50/hr,15,50,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,AI Red-Team Tester for Adult AI Platforms,red-teaming,Remote - Worldwide,exclude,$40-$50/hr,40,50,2026-12-19,https://aitraining.jobs/developers
+opentrain-ai,Integration Developer (API Specialist),agentic-eval,Remote - Worldwide,exclude,$15-$45/hr,15,45,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,AI Workflow Engineer (LLM Integration & Prompt Engineering),agentic-eval,Remote - Worldwide,exclude,$15-$45/hr,15,45,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Mechanical Engineering AI Trainer (Python),domain-expert,Remote - Worldwide,exclude,$45 per hour,45,45,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,"Data Science Expert (Python, SQL, GenAI)",domain-expert,Remote - Worldwide,exclude,$15-$40/hr,15,40,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Automotive Engineering QA AI Trainer With Python,domain-expert,Remote - Worldwide,exclude,$40/hr,40,40,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,"Machine Learning Expert (Python, GenAI, SQL)",coding,Remote - Worldwide,exclude,$15-$40/hr,15,40,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Computer Science Expert (Python Required),coding,Remote - Worldwide,exclude,$15-$40/hr,15,40,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Data Science AI Trainer (Urdu),coding,Remote - Worldwide,exclude,$15-$25/hr,15,25,2026-12-25,https://aitraining.jobs/developers
+opentrain-ai,Evaluation Scenario Writer and AI Agent Testing Specialist,agentic-eval,Remote - Worldwide,exclude,$18-$24/hr,18,24,2026-09-05,https://aitraining.jobs/developers
+opentrain-ai,Question and Answer Reviewer (Hindi),domain-expert,Remote - Worldwide,exclude,$8-$20/hr,8,20,2026-12-22,https://aitraining.jobs/developers
+outlier-scale-ai,Freelance Writer AI Training - Swedish,multilingual,Remote - India,include,up to $20/hr,20,20,2026-11-24,https://aitraining.jobs/developers
+pasiflora-ai,Swedish - Multilingual Transcription Reviewer,audio-speech,Remote,global,,,,2026-12-21,https://aitraining.jobs/developers
+perle,Freelance Transcriptionist - French (Switzerland),audio-speech,Remote,global,,,,2026-12-14,https://aitraining.jobs/developers
+perle,Language Lead - French (Switzerland),audio-speech,Remote,global,,,,2026-12-14,https://aitraining.jobs/developers
+prolific,Machine Learning Experts - PhD - AI Training,domain-expert,"Remote, Canada, Germany, France, United Kingdom, United States",include,up to $150/hr,150,150,2026-10-18,https://aitraining.jobs/developers
+prolific,Computer Science Experts - PhD - AI Training,domain-expert,"Remote, Canada, Germany, France, United Kingdom, Ireland, United States",include,up to $150/hr,150,150,2026-10-18,https://aitraining.jobs/developers
+prolific,Mechanical Engineering Experts - PhD - AI Training,domain-expert,"Remote, Canada, Germany, France, United Kingdom, United States",include,up to $150/hr,150,150,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Mechanical Engineers - CAD Expertise,domain-expert,"Remote, Switzerland, Germany, Denmark, Spain, France, United Kingdom, Italy, Mexico, Norway, Sweden, United States",include,up to $120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Electrical Engineers - CAD/Python Expertise,domain-expert,"Remote, Australia, Brazil, Germany, Spain, France, United Kingdom, Italy, Japan, Mexico, United States",include,up to $120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Aerospace Engineers - CAD Expertise,domain-expert,"Remote, Germany, United States",include,$120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Aerospace Engineers - CAD Expertise,domain-expert,"Remote, Australia, Spain, France, United Kingdom, Italy, Japan, United States",include,up to $120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Electrical Engineers - CAD/Python Expertise,domain-expert,"Remote, Austria, Belgium, Switzerland, Denmark, Netherlands, Norway, Sweden",include,$120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Mechanical Engineers - CAD Expertise,domain-expert,"Remote, Netherlands",include,$120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Aeronautical Engineers - CAD Expertise,domain-expert,"Remote, Australia, Germany, Spain, France, United Kingdom, Italy, Japan, United States",include,up to $120/hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Training - Open Source CAD Research - Aerospace Engineers,domain-expert,"Remote, Canada, Belgium, Switzerland, Germany, Spain, France, Japan, Netherlands, Poland, Sweden, United States",include,up to $120/ hour,120,120,2026-10-18,https://aitraining.jobs/developers
+prolific,CAD Engineering - Architecture & Engineering - AI Training,domain-expert,"Remote, Canada, United Kingdom, United States",include,up to $115/ hour,115,115,2026-12-16,https://aitraining.jobs/developers
+prolific,CAD Engineering - Building MEP - AI Training,domain-expert,"Remote, Canada, United Kingdom, United States",include,up to $115/ hour,115,115,2026-12-16,https://aitraining.jobs/developers
+prolific,CAD Engineering - Architects - AI Training,domain-expert,"Remote, Canada, United Kingdom, United States",include,up to $115/ hour,115,115,2026-12-16,https://aitraining.jobs/developers
+prolific,CAD Engineering - Structural Engineers - AI Training,domain-expert,"Remote, Canada, United Kingdom, United States",include,up to $115/ hour,115,115,2026-12-16,https://aitraining.jobs/developers
+prolific,CAD Engineering - Civil Engineers - AI Training,domain-expert,"Remote, Canada, United Kingdom, United States",include,up to $115/ hour,115,115,2026-12-16,https://aitraining.jobs/developers
+prolific,Data Science & Analysis - AI Training,domain-expert,"Remote, United States, United Kingdom",include,up to $80 per hour,80,80,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Engineer/ML Engineer - Senior Developers - AI Training,coding,"Remote, United States, United Kingdom, Germany, Ireland",include,up to $80 per hour,80,80,2026-10-18,https://aitraining.jobs/developers
+prolific,Computer Sciences - Graduates - AI Training,domain-expert,"Remote, United States, United Kingdom, Germany, Ireland",include,up to $60/hr,60,60,2026-10-18,https://aitraining.jobs/developers
+prolific,Python - Senior Developers - AI Training,coding,Remote,exclude,up to $50/hr,50,50,2026-10-18,https://aitraining.jobs/developers
+prolific,Javascript - Senior Developers - AI Training,coding,"Remote, United States, United Kingdom",include,up to $50 per hour,50,50,2026-10-18,https://aitraining.jobs/developers
+prolific,HTML/CSS - Senior Developers - AI Training,coding,"Remote, United Kingdom, United States",include,up to $40/hr,40,40,2026-10-18,https://aitraining.jobs/developers
+prolific,AI Trainer - Travel Agents,domain-expert,"Remote, United States",include,up to $20/ hour,20,20,2026-10-18,https://aitraining.jobs/developers
+prolific,Non-Clinical Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Emergency Medicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Government Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Family Medicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,International Medical Graduate (IMG) Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Cardiologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Endocrinologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Locum Tenens Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Infectious Disease Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Public Health Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Radiologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Freelance Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Industry Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Junior Doctor - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Pediatrician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Ophthalmologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Telemedicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Dermatologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Clinical Research Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,General Practitioner - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, Guadeloupe",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,AI Trainer - Computer Science Expert - Graphical Abstract,domain-expert,"Remote, Australia, Canada, United Kingdom, United States",include,,,,2026-10-18,https://aitraining.jobs/developers
+prolific,Surgeon - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Part-Time Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Hospitalist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Pharmaceutical Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Urgent Care Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Psychiatrist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Gynecologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Physicians - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-18,https://aitraining.jobs/developers
+prolific,Palliative Care Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Pain Management Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Rheumatologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Critical Care Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Occupational Medicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Hospice Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Internal Medicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Resident Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Travel Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Research Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Aesthetic Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Anesthesiologist - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Obstetrician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,VA Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Primary Care Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Insurance Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Cruise Ship Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Orthopedic Surgeon - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+prolific,Sports Medicine Physician - AI Training - Improving AI Trust and Safety,domain-expert,"Remote, United States",include,,,,2026-11-17,https://aitraining.jobs/developers
+realtrainai,AI coding & SWE reviewer,coding,Remote,global,,,,2026-10-22,https://aitraining.jobs/developers
+realtrainai,Software architecture reviewer,domain-expert,Remote,global,,,,2026-10-22,https://aitraining.jobs/developers
+remoexperts,DevOps Engineer,coding,Remote,global,$50-$150/hr,50,150,2026-12-22,https://aitraining.jobs/developers
+remoexperts,Machine Learning Engineer,coding,Remote,global,$75-$150/hr,75,150,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Game Developer,coding,Remote,global,$50-$125/hr,50,125,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Electrical Engineering Expert,domain-expert,Remote,global,$70-$120/hr,70,120,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Mobile Game Developer,coding,Remote,global,$50-$120/hr,50,120,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Civil Engineering Expert,domain-expert,Remote,global,$70-$115/hr,70,115,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Mechanical Engineering Expert,domain-expert,Remote,global,$80-$105/hr,80,105,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Software Engineer,coding,Remote,global,$65-$105/hr,65,105,2026-10-10,https://aitraining.jobs/developers
+remoexperts,Software Engineer – LLM Evaluation & Repository Validation,coding,Remote,global,$50-$100/hr,50,100,2026-10-10,https://aitraining.jobs/developers
+remoexperts,GitHub Contributor,coding,Remote,global,$50-$100/hr,50,100,2026-10-10,https://aitraining.jobs/developers
+remotasks,Threat Intel - AI / LLM Trainer - Make Your Own Hours,domain-expert,Remote - Non-US,include,,,,2026-07-13,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Bash Scripting Expert,coding,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Sound Engineering Trainer,audio-speech,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Model Training Specialist - Bash Coding Expert,coding,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,C# AI Training Specialist,coding,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,Structural Engineering AI Training Specialist,domain-expert,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Sound Engineering Specialist,audio-speech,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,Nuclear Engineering AI Training Specialist,domain-expert,Remote,global,$20-$50/hr,20,50,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Computer Science Expert,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Python Coding Specialist,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Electrical Engineering Focus,domain-expert,Remote,global,$20-$45/hr,20,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Python Developer,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Java Expert,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Mechanical Engineering Domain Expert,domain-expert,Remote,global,$25-$45/hr,25,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,JavaScript AI Training Specialist,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Python/Typescript Engineer,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - JavaScript Focus,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - HTML Coding Expert,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,C++ AI Training Specialist,coding,Remote,global,$15-$45/hr,15,45,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Sound Engineering Specialist,audio-speech,Remote,global,$20-$40/hr,20,40,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - SQL Data Expert,coding,Remote,global,$20-$40/hr,20,40,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,C# AI Trainer and Data Specialist,coding,Remote,global,$20-$40/hr,20,40,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,AI Training Specialist - Java Coding Expert,coding,Remote,global,$20-$40/hr,20,40,2026-10-18,https://aitraining.jobs/developers
+rise-data-labs,Swedish Language Evaluator,multilingual,Remote,global,,,,2026-10-18,https://aitraining.jobs/developers
+rws-trainai,Search Engine Evaluator - French (Switzerland),data-labeling,"Geneva, Lausanne, Neuchâtel, Fribourg, Sion, La Chaux-de-Fonds, Yverdon-les-Bains, Montreux, Vevey, Morges, Nyon, Martigny, Delémont, Bulle, Biel/Bienne",include,up to $30/hour,30,30,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,Search Engine Evaluator - German (Switzerland),data-labeling,"Zurich, Basel, Bern, Winterthur, Lucerne, St. Gallen, St. Gallen, Biel/Bienne, Thun, Köniz, Ostermundigen, Dübendorf, Dietikon, Baden, Aarau, Zug",include,up to $30/hour,30,30,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,Search Engine Evaluator - Italian (Switzerland),data-labeling,"Lugano, Bellinzona, Locarno, Mendrisio, Chiasso, Losone, Giubiasco, Ascona, Minusio, Massagno, Paradiso, Pregassona, Torricella-Taverne, Balerna, Poschiavo",include,up to $30/hour,30,30,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,AI Data Specialist - Swedish,multilingual,Stockholm,include,$20/hour,20,20,2026-11-20,https://aitraining.jobs/developers
+rws-trainai,AI Conversation Recording Contributor -  Swedish,audio-speech,"Stockholm, Gothenburg, Malmö, Uppsala, Västerås, Örebro, Linköping, Helsingborg, Jönköping, Norrköping, Lund, Umeå, Gävle, Borås, Sundsvall",include,$20/hour,20,20,2026-11-06,https://aitraining.jobs/developers
+rws-trainai,AI Data Specialist - Swedish,multilingual,Stockholm,include,$20 per hour,20,20,2026-11-20,https://aitraining.jobs/developers
+rws-trainai,Search Engine Evaluator - Swedish (Sweden),data-labeling,"Stockholm, Gothenburg, Malmö, Uppsala, Linköping, Västerås, Örebro, Helsingborg, Norrköping, Jönköping, Umeå, Lund, Borås, Sundsvall, Gävle",include,up to $19/hour,19,19,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,Generative Audio Evaluation - Swedish (Sweden),audio-speech,"Stockholm, Borås, Eskilstuna, Gävle, Halmstad, Helsingborg, Jönköping, Lund, Umeå, Malmö, Norrköping, Södertälje, Uppsala, Västerås, Örebro",include,$19/hour,19,19,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,Search Engine Evaluator - Dutch (Netherlands),data-labeling,"Amsterdam, Rotterdam, The Hague, Utrecht, Eindhoven, Groningen, Tilburg, Almere, Breda, Nijmegen, Enschede, Haarlem, Arnhem, Amersfoort, Maastricht",include,up to $19/hour,19,19,2026-10-22,https://aitraining.jobs/developers
+rws-trainai,Generative Audio Evaluation - Dutch (The Netherlands),audio-speech,Amsterdam,include,$19/hour,19,19,2026-10-22,https://aitraining.jobs/developers
+scale-ai-hfc,AI Safety Residency — Scale Labs Preparedness & Policy (SLPreP),red-teaming,United States,include,$100/hour,100,100,2026-10-29,https://aitraining.jobs/developers
+scale-ai-hfc,Machine Learning Fellow - Human Frontier Collective,rlhf-eval,Canada; United Kingdom; United States,include,,,,2026-10-18,https://aitraining.jobs/developers
+scale-ai-hfc,SWE Fellow - Human Frontier Collective,coding,Canada; United Kingdom; United States,include,,,,2026-10-18,https://aitraining.jobs/developers
+shaip,Native Israel Sweden Norway Denmark Audio Recording Project,audio-speech,Remote,include,,,,2026-12-01,https://aitraining.jobs/developers
+sigma-ai,Swedish Language Data Specialist | London (on-site),multilingual,"London, United Kingdom",include,,,,2026-12-04,https://aitraining.jobs/developers
+sovrano-ai,"Data Science Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-10-11,https://aitraining.jobs/developers
+sovrano-ai,"Chemical Engineering Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-11-02,https://aitraining.jobs/developers
+sovrano-ai,"Mechanical Engineering Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-10-11,https://aitraining.jobs/developers
+sovrano-ai,"Civil Engineering Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-12-19,https://aitraining.jobs/developers
+sovrano-ai,"Nuclear Engineering Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-11-02,https://aitraining.jobs/developers
+sovrano-ai,"Electrical Engineering Expert, AI Trainer",domain-expert,"Remote (US, CA, UK, AU, IE)",include,$40-$125/hr,40,125,2026-10-15,https://aitraining.jobs/developers
+sovrano-ai,"Coding Expert, AI Trainer",agentic-eval,"Remote (18 approved countries, 25 more opening soon)",include,up to $100/hr,100,100,2026-12-04,https://aitraining.jobs/developers
+sovrano-ai,Mechanical Engineering Expert,domain-expert,"Remote (US, CA, EU, TR)",include,up to €125/hr,,,2026-10-28,https://aitraining.jobs/developers
+sovrano-ai,Cybersecurity Expert,domain-expert,"Remote (US, CA, EU, TR)",include,up to €150/hr,,,2026-11-05,https://aitraining.jobs/developers
+sovrano-ai,Electrical Engineering Expert,domain-expert,"Remote (US, CA, EU, TR)",include,up to €125/hr,,,2026-10-28,https://aitraining.jobs/developers
+sovrano-ai,Data Science Expert,stem-math,"Remote (US, CA, EU, TR)",include,up to €125/hr,,,2026-10-28,https://aitraining.jobs/developers
+sovrano-ai,Software Engineering Expert,coding,"Remote (US, CA, EU, TR)",include,up to €150/hr,,,2026-10-28,https://aitraining.jobs/developers
+superannotate,CAD & Engineering Professionals,domain-expert,United States (Remote),include,up to $150/hr,150,150,2026-11-09,https://aitraining.jobs/developers
+superannotate,Trimble SketchUp Pro Specialist,agentic-eval,United States (Remote),include,up to $150/hr,150,150,2026-11-10,https://aitraining.jobs/developers
+superannotate,Python (ML-Focused) Team Lead,coding,United States (Remote),include,up to $120/hr,120,120,2026-10-10,https://aitraining.jobs/developers
+superannotate,Data Scientist Team Lead,stem-math,United States (Remote),include,up to $110/hr,110,110,2026-10-10,https://aitraining.jobs/developers
+superannotate,Android Engineer (Kotlin and Java),coding,Germany (Remote),include,up to $110/hr,110,110,2026-10-10,https://aitraining.jobs/developers
+superannotate,iOS Engineer (Swift and Objective-C),coding,Germany (Remote),include,up to $110/hr,110,110,2026-10-10,https://aitraining.jobs/developers
+superannotate,Biomedical Engineering Quality Assurance Lead (QAL),domain-expert,United States (Remote),include,up to $105/hr,105,105,2026-10-10,https://aitraining.jobs/developers
+superannotate,Civil Engineer Quality Assurance Lead (QAL),domain-expert,United States (Remote),include,up to $105/hr,105,105,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Engineer Quality Assurance Lead (QAL),domain-expert,United States (Remote),include,up to $105/hr,105,105,2026-10-10,https://aitraining.jobs/developers
+superannotate,Electrical Engineer Quality Assurance Lead (QAL),domain-expert,United States (Remote),include,up to $105/hr,105,105,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Engineer,domain-expert,United States (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,CBRN Specialist,red-teaming,United Kingdom (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Civil Engineer,domain-expert,Germany (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Full Stack Engineer (Node.js and React),coding,United States (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Explosives & Energetic Materials Expert for AI Safety Audit,red-teaming,United Kingdom (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Electrical Engineer,domain-expert,Germany (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Biomedical Engineer,domain-expert,United States (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Trimble SketchUp Pro Specialist,agentic-eval,United Kingdom (Remote),include,up to $100/hr,100,100,2026-11-10,https://aitraining.jobs/developers
+superannotate,React Native Engineer,coding,United States (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Data Scientist,rlhf-eval,Germany (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Red-Teaming Quality Assurance Lead (QAL),red-teaming,United States (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Safety Expert for AI Model Safety Audit,red-teaming,United Kingdom (Remote),include,up to $100/hr,100,100,2026-10-10,https://aitraining.jobs/developers
+superannotate,React and Next.js Engineer,coding,United States (Remote),include,up to $90/hr,90,90,2026-10-10,https://aitraining.jobs/developers
+superannotate,Nuclear & Radiological Safety Expert for AI Model Audit,red-teaming,United States (Remote),include,up to $90/hr,90,90,2026-10-10,https://aitraining.jobs/developers
+superannotate,Angular Engineer,coding,Germany (Remote),include,up to $90/hr,90,90,2026-10-10,https://aitraining.jobs/developers
+superannotate,HTML/CSS Team Lead,coding,United States (Remote),include,up to $80/hr,80,80,2026-10-10,https://aitraining.jobs/developers
+superannotate,CBRN Specialist,red-teaming,Canada (Remote),include,up to $80/hr,80,80,2026-10-10,https://aitraining.jobs/developers
+superannotate,Mechanical Engineer Quality Assurance Lead (QAL),domain-expert,United States (Remote),include,up to $75/hr,75,75,2026-10-10,https://aitraining.jobs/developers
+superannotate,C++ Team Lead,coding,United States (Remote),include,up to $75/hr,75,75,2026-10-10,https://aitraining.jobs/developers
+superannotate,Nuclear & Radiological Safety Expert for AI Model Audit,red-teaming,Sweden (Remote),include,up to $74/hr,74,74,2026-10-10,https://aitraining.jobs/developers
+superannotate,Explosives & Energetic Materials Expert for AI Safety Audit,red-teaming,Latvia (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,CBRN Specialist,red-teaming,Germany (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Safety Expert for AI Model Safety Audit,red-teaming,Spain (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,JavaScript Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,PHP Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Engineer,domain-expert,United Kingdom (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,SQL Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Scala Engineer,coding,Nepal (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Nuclear & Radiological Safety Expert for AI Model Audit,red-teaming,Canada (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,TypeScript Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Go Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Java Team Lead,coding,United States (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Biomedical Engineer,domain-expert,United Kingdom (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Mechanical Engineer,domain-expert,Singapore (Remote),include,up to $70/hr,70,70,2026-10-10,https://aitraining.jobs/developers
+superannotate,Kotlin Team Lead,coding,United States (Remote),include,up to $65/hr,65,65,2026-10-10,https://aitraining.jobs/developers
+superannotate,C++ Engineer,coding,Sri Lanka (Remote),include,up to $65/hr,65,65,2026-10-10,https://aitraining.jobs/developers
+superannotate,Bash Team Lead,coding,United States (Remote),include,up to $65/hr,65,65,2026-10-10,https://aitraining.jobs/developers
+superannotate,R Team Lead,coding,United States (Remote),include,up to $65/hr,65,65,2026-10-10,https://aitraining.jobs/developers
+superannotate,Dart Team Lead,coding,United States (Remote),include,up to $65/hr,65,65,2026-10-10,https://aitraining.jobs/developers
+superannotate,CBRN Specialist,red-teaming,Australia (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Engineer,coding,Philippines (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,React and Next.js Engineer,coding,India (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Construction Engineer – AI Model Training,domain-expert,United States (Remote),include,up to $60/hr,60,60,2026-12-10,https://aitraining.jobs/developers
+superannotate,Full Stack Engineer (Node.js and React),coding,India (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,iOS Engineer (Swift and Objective-C),coding,India (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Biomedical Engineer,domain-expert,Australia (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,React Native Engineer,coding,India (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Data Scientist,rlhf-eval,India (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Swedish Team Lead,multilingual,Norway (Remote),include,up to $60/hr,60,60,2026-12-08,https://aitraining.jobs/developers
+superannotate,TypeScript Engineer,coding,Singapore (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Nuclear & Radiological Safety Expert for AI Model Audit,red-teaming,New Zealand (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Go Engineer,coding,Indonesia (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,JavaScript Engineer,coding,Cambodia (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Rust Engineer,coding,Malaysia (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Engineer,domain-expert,Brazil (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,PHP Engineer,coding,Vietnam (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Electrical Engineer,domain-expert,Brazil (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Civil Engineer,domain-expert,Brazil (Remote),include,up to $60/hr,60,60,2026-10-10,https://aitraining.jobs/developers
+superannotate,Ruby Engineer,coding,Singapore (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Construction Engineer – AI Model Training,domain-expert,Canada (Remote),include,up to $55/hr,55,55,2026-12-18,https://aitraining.jobs/developers
+superannotate,Swift Engineer,coding,Indonesia (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Kotlin Engineer,coding,Thailand (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Swedish Language Expert,multilingual,Finland (Remote),include,up to $55/hr,55,55,2026-12-08,https://aitraining.jobs/developers
+superannotate,R Engineer,coding,Malaysia (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Excel Team Lead,coding,United States (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Java Engineer,coding,United States (Remote),include,up to $55/hr,55,55,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Expert,coding,United States (Remote),include,up to $50/hr,50,50,2026-10-10,https://aitraining.jobs/developers
+superannotate,SQL Engineer,coding,Vietnam (Remote),include,up to $50/hr,50,50,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chinese-Speaking Python Expert,coding,United States (Remote),include,up to $50/hr,50,50,2026-10-10,https://aitraining.jobs/developers
+superannotate,Construction Engineer – AI Model Training,domain-expert,Singapore (Remote),include,up to $45/hr,45,45,2026-12-18,https://aitraining.jobs/developers
+superannotate,Civil Engineer,domain-expert,Sri Lanka (Remote),include,up to $45/hr,45,45,2026-10-10,https://aitraining.jobs/developers
+superannotate,Android Engineer (Kotlin and Java),coding,Philippines (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chemical Engineer,domain-expert,Indonesia (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Trimble SketchUp Pro Specialist,agentic-eval,China (Remote),include,up to $40/hr,40,40,2026-11-10,https://aitraining.jobs/developers
+superannotate,Biomedical Engineer,domain-expert,Pakistan (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Electrical Engineer,domain-expert,Pakistan (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Construction Engineer – AI Model Training,domain-expert,Mexico (Remote),include,up to $40/hr,40,40,2026-12-18,https://aitraining.jobs/developers
+superannotate,iOS Engineer (Swift and Objective-C),coding,Timor-Leste (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Expert,coding,United States (Remote),include,up to $40/hr,40,40,2026-10-10,https://aitraining.jobs/developers
+superannotate,Angular Engineer,coding,India (Remote),include,up to $35/hr,35,35,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chinese-Speaking Python Expert,coding,Singapore (Remote),include,up to $35/hr,35,35,2026-10-10,https://aitraining.jobs/developers
+superannotate,Android Engineer (Kotlin and Java),coding,India (Remote),include,up to $35/hr,35,35,2026-10-10,https://aitraining.jobs/developers
+superannotate,C# Engineer,coding,India (Remote),include,up to $35/hr,35,35,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Expert,coding,Hong Kong (Remote),include,up to $35/hr,35,35,2026-10-10,https://aitraining.jobs/developers
+superannotate,Python Expert,coding,United Kingdom (Remote),include,up to $30/hr,30,30,2026-10-10,https://aitraining.jobs/developers
+superannotate,Construction Engineer – AI Model Training,domain-expert,Philippines (Remote),include,up to $30/hr,30,30,2026-12-18,https://aitraining.jobs/developers
+superannotate,"FreeCAD / Mechanical CAD Expert, AI Computer-Use Trainer",agentic-eval,United States (Remote),include,up to $30/hr,30,30,2026-10-10,https://aitraining.jobs/developers
+superannotate,Trimble SketchUp Pro Specialist,agentic-eval,Brazil (Remote),include,up to $30/hr,30,30,2026-11-10,https://aitraining.jobs/developers
+superannotate,Python Expert,coding,Taiwan (Remote),include,up to $28/hr,28,28,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chinese-Speaking Python Expert,coding,Taiwan (Remote),include,up to $28/hr,28,28,2026-10-10,https://aitraining.jobs/developers
+superannotate,Chinese-Speaking Python Expert,coding,China (Remote),include,up to $27/hr,27,27,2026-10-10,https://aitraining.jobs/developers
+superannotate,IntelliJ IDEA Specialist,coding,Bangladesh (Remote),include,up to $25/hr,25,25,2026-10-10,https://aitraining.jobs/developers
+superannotate,AWS Specialist,agentic-eval,Pakistan (Remote),include,up to $25/hr,25,25,2026-10-10,https://aitraining.jobs/developers
+superannotate,Firebase Specialist,agentic-eval,India (Remote),include,up to $25/hr,25,25,2026-10-10,https://aitraining.jobs/developers
+superannotate,"FreeCAD / Mechanical CAD Expert, AI Computer-Use Trainer",agentic-eval,Brazil (Remote),include,up to $25/hr,25,25,2026-10-10,https://aitraining.jobs/developers
+superannotate,Trimble SketchUp Pro Specialist,agentic-eval,India (Remote),include,up to $20/hr,20,20,2026-11-10,https://aitraining.jobs/developers
+superannotate,Vim Specialist,coding,Bangladesh (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,PyCharm Specialist,coding,Bangladesh (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,Postman Specialist,coding,Bangladesh (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,CAD & Engineering Professionals,domain-expert,India (Remote),include,up to $20/hr,20,20,2026-11-09,https://aitraining.jobs/developers
+superannotate,Computer Science & IT Team Lead,coding,India (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,Jupyter Notebook Specialist,coding,India (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,Pandas Specialist,agentic-eval,Bangladesh (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,Visual Studio Code (VS Code) Specialist,coding,India (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,GitHub Specialist,agentic-eval,Pakistan (Remote),include,up to $20/hr,20,20,2026-10-10,https://aitraining.jobs/developers
+superannotate,Ubuntu/Linux User for AI Data Training,coding,Georgia (Remote),global,up to $15/hr,15,15,2026-10-10,https://aitraining.jobs/developers
+superannotate,Ubuntu/Linux User for AI Data Training,coding,Philippines (Remote),include,up to $10/hr,10,10,2026-10-10,https://aitraining.jobs/developers
+surge-ai,Senior Software Engineer: Agentic Coding RL Envs,agentic-eval,Remote,global,$100-$150+/hr,100,150,2026-10-22,https://aitraining.jobs/developers
+telus-international-ai-community,Dutch (Netherlands) Translator,multilingual,Remote,global,$31.5/hr,31.5,31.5,2026-10-22,https://aitraining.jobs/developers
+terac,Data Analytics Experts: Benchmark Evaluation Project,domain-expert,Remote,global,$100/hr,100,100,2026-11-18,https://aitraining.jobs/developers
+terac,SMB Hiring Managers: Evaluating AI Agents for Junior Roles,agentic-eval,Remote,global,$100/hr,100,100,2026-12-12,https://aitraining.jobs/developers
+terac,Software Developers: Interview on AI Assistant Integrations,research-studies,Remote,include,$300 one-time,,,2026-12-18,https://aitraining.jobs/developers
+terac,Game Developers: 30-Minute Interview on Platform Selection,research-studies,Remote,global,$300 one-time,,,2026-12-19,https://aitraining.jobs/developers
+terac,Network Engineers: Usability Test on Technical Documentation,research-studies,Remote,global,$179 one-time,,,2026-12-22,https://aitraining.jobs/developers
+terac,Technology Decision Makers: Feedback on Workplace Software Designs,research-studies,Remote,global,$105 one-time,,,2026-12-18,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – Spanish - Spain,agentic-eval,"Barcelona, Spain",include,,,,2026-12-16,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – Chinese (Simplified) - France,agentic-eval,"Paris, France",include,,,,2026-12-18,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – French - Spain,agentic-eval,"Barcelona, Spain",include,,,,2026-12-16,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – German - France,agentic-eval,"Paris, France",include,,,,2026-12-18,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – Korean - Spain,agentic-eval,"Barcelona, Spain",include,,,,2026-12-18,https://aitraining.jobs/developers
+transperfect-dataforce,Computational Linguist – Chinese - Spain,agentic-eval,"Barcelona, Spain",include,,,,2026-12-18,https://aitraining.jobs/developers
+turing,Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr),agentic-eval,Remote,include,$100-$150/hour,100,150,2026-10-17,https://aitraining.jobs/developers
+turing,Quantitative Analyst (Finance),domain-expert,Remote,exclude,$100+/hour,100,100,2026-11-06,https://aitraining.jobs/developers
+turing,SWE Bench – Data Engineer/Data Scientist,agentic-eval,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Trainer · Chemistry · Hourly,domain-expert,Remote,exclude,,,,2026-12-15,https://aitraining.jobs/developers
+turing,Senior Python Engineer – LLM Evaluation (US-based),coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Senior Cybersecurity Expert,domain-expert,Remote,exclude,,,,2026-11-20,https://aitraining.jobs/developers
+turing,Pod lead · French Language Moderator & Audio Reviewer · French · Hourly,audio-speech,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,LLM Go Developer,coding,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Software Engineer,coding,Remote,exclude,,,,2026-12-23,https://aitraining.jobs/developers
+turing,Go (Golang) Developer – AI Training & Code Evaluation,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Pod lead · Japanese Language Moderator & Audio Reviewer · Japanese · Hourly,audio-speech,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,CAD & Simulation Engineer (Aerospace / Mechanical / Electrical),domain-expert,Remote,exclude,,,,2026-12-23,https://aitraining.jobs/developers
+turing,JavaScript / TypeScript Full-Stack Developer,coding,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,LLM C/ C++ Developer,coding,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Engineering Expert,agentic-eval,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,Software Engineer – AI Research & Evaluation (US-based),coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Pod lead · English (US) Language Moderator & Audio Reviewer · English · Hourly,audio-speech,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,Buyers & Purchasing Agents (Manufacturing),domain-expert,Remote,exclude,,,,2026-11-25,https://aitraining.jobs/developers
+turing,Project lead · Pod Lead / Reviewer (Terminal Bench) · Hourly,agentic-eval,Remote,exclude,,,,2026-12-10,https://aitraining.jobs/developers
+turing,Business Analyst (Swedish Language),multilingual,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Trainer · SWE Bench Engineer · English · Hourly,coding,Remote,exclude,,,,2026-12-22,https://aitraining.jobs/developers
+turing,Senior Backend Engineer (Python/FastAPI) – AI Evaluation (US-based),coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Top GitHub Contributors – Agentic Review Project,agentic-eval,Remote,exclude,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Pod lead · Russian Language Moderator & Audio Reviewer · Russian · Hourly,audio-speech,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,Pod lead · Italian Language Moderator & Audio Reviewer · Italian · Hourly,audio-speech,Remote,exclude,,,,2026-12-11,https://aitraining.jobs/developers
+turing,Pod lead · German Language Moderator & Audio Reviewer · German · Hourly,audio-speech,Remote,exclude,,,,2026-12-14,https://aitraining.jobs/developers
+turing,Software Engineer – Agentic AI / Data Cloud (Python/Go),coding,Remote,exclude,,,,2026-12-02,https://aitraining.jobs/developers
+turing,Dockerfile Data Validation Engineer,coding,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Agentic Life Science Expert,agentic-eval,Remote,exclude,$280 per approved task,,,2026-10-10,https://aitraining.jobs/developers
+turing,Senior LLM Engineer,coding,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,AI Benchmark Quality Reviewer,domain-expert,Remote,exclude,$280 per approved task,,,2026-12-23,https://aitraining.jobs/developers
+turing,CSE (Verifier Engineer),agentic-eval,Remote,exclude,,,,2026-12-15,https://aitraining.jobs/developers
+turing,Agent Evaluator - Korean,agentic-eval,Remote,include,,,,2026-12-16,https://aitraining.jobs/developers
+turing,Data Scientist/Analyst,rlhf-eval,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,MLE Bench – Data Analyst,agentic-eval,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Remote Full Stack Developer,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Software Engineer – AI Code Evaluation & Benchmarking (US candidates only),coding,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Java Developer – AI Training & Code Evaluation,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Industrial Engineer (Manufacturing),domain-expert,Remote,exclude,,,,2026-11-25,https://aitraining.jobs/developers
+turing,"Securities, Commodities & Financial Services Sales Agent",domain-expert,Remote,exclude,,,,2026-11-25,https://aitraining.jobs/developers
+turing,Senior JavaScript/React Engineer – AI Training (US-based),coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Remote Full Stack Engineer,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Board Game Reasoning Expert (AI Training & Evaluation),agentic-eval,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,C/C++ Developer – AI Training & Code Evaluation,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Rust Developer – AI Training & Code Evaluation,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Principal Cybersecurity Expert,domain-expert,Remote,exclude,,,,2026-11-19,https://aitraining.jobs/developers
+turing,Cybersecurity Expert,domain-expert,Remote,exclude,,,,2026-11-20,https://aitraining.jobs/developers
+turing,PCB Design Engineer - Signal Integrity Simulation,domain-expert,Remote,exclude,,,,2026-12-21,https://aitraining.jobs/developers
+turing,Real Estate Sales Agent,domain-expert,Remote,exclude,,,,2026-11-18,https://aitraining.jobs/developers
+turing,Mechanical Engineer (Manufacturing),domain-expert,Remote,exclude,,,,2026-11-25,https://aitraining.jobs/developers
+turing,Agentic Life Sciences Expert,agentic-eval,Remote,exclude,$280 per approved task,,,2026-12-23,https://aitraining.jobs/developers
+turing,SWE Bench Engineer - Python,agentic-eval,Remote,exclude,,,,2026-12-09,https://aitraining.jobs/developers
+turing,Software Engineer,coding,Remote,include,,,,2026-11-06,https://aitraining.jobs/developers
+turing,Python + Full-Stack (JS) Developer,coding,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,LLM Java Developer,coding,Remote,exclude,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Senior Software Engineer – LLM Evaluation & Repository Validation,coding,Remote,exclude,,,,2026-12-23,https://aitraining.jobs/developers
+turing,Engineering Design and Simulation Consultant,domain-expert,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+turing,Senior Software Engineer – LLM Evaluation (US/Canada/WEU based),rlhf-eval,Remote,include,,,,2026-10-10,https://aitraining.jobs/developers
+vetto,Senior Software Code Reviewer,coding,Remote,global,$100 per hour,100,100,2026-10-14,https://aitraining.jobs/developers
+vetto,Safety Project | Emotional Distress Role-Play Actor,red-teaming,Remote,global,$40 per approved task,,,2026-10-14,https://aitraining.jobs/developers
+vetto,Post-Training Research Scientist (LLMs) — Experimental Track,rlhf-eval,Flexible (EU-friendly time zones preferred),include,,,,2026-10-14,https://aitraining.jobs/developers
+volga-partners,AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | USA,domain-expert,United States,include,$63-$65/hour,63,65,2026-12-22,https://aitraining.jobs/developers
+volga-partners,"AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker",domain-expert,United States,include,$18–$30/hr,18,30,2026-12-01,https://aitraining.jobs/developers
+volga-partners,AI Evaluator - Senior Music Producers & Audio Engineers (7+Yrs) | Middle East,domain-expert,"Pakistan, Egypt, Jordan, Morocco, Turkey, Hungary",include,$28-$30/per hour,28,30,2026-12-22,https://aitraining.jobs/developers
+volga-partners,AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia,domain-expert,"Philippines, Indonesia, Malaysia, Vietnam, India, Thailand",include,up to $26/per hour,26,26,2026-12-22,https://aitraining.jobs/developers
+volga-partners,AI Language Specialist | Swedish L2 Expertise - Canada,multilingual,Canada,include,$14-$18 Per Hour,14,18,2026-12-08,https://aitraining.jobs/developers
+volga-partners,Freelance Transcriptionist | Swedish Language (Task-Based),audio-speech,"Malta, Poland, Sweden, Finland",include,$12–$16 per Hour,12,16,2026-12-05,https://aitraining.jobs/developers
+volga-partners,AI Language Specialist | Swedish L2 Expertise,multilingual,Sweden,include,$12-$14 Per Hour,12,14,2026-12-08,https://aitraining.jobs/developers
+volga-partners,"AI Evaluators, T2 | Real Estate SME - Real Estate Agent/Broker",domain-expert,"Pakistan, India, Philippines, Malaysia, Indonesia",include,$6–$9/hour,6,9,2026-12-01,https://aitraining.jobs/developers
+volga-partners,"AI Evaluators, T2 | Manufacturing SME | Engineers, Inventory Clerks, Supervisors",domain-expert,"India, Pakistan, Philippines, Malaysia",include,$10–$17,,,2026-12-01,https://aitraining.jobs/developers
+volga-partners,"AI Evaluators, T1 | Manufacturing SME | Engineers, Inventory Clerks, Supervisors",domain-expert,United States,include,$28–$35,,,2026-12-01,https://aitraining.jobs/developers
+weekday,Software Engineering Specialist,domain-expert,"United States, Canada",include,$100–$300 per hour,100,300,2026-12-11,https://aitraining.jobs/developers
+weekday,AFSIM Engineer,agentic-eval,"Washington, District of Columbia, United States",include,$120–$250 per hour,120,250,2026-12-16,https://aitraining.jobs/developers
+weekday,"Software Engineer, AI Expert",agentic-eval,United States,include,$200 per hour,200,200,2026-12-21,https://aitraining.jobs/developers
+weekday,"Antitrust Attorney, AI Expert",domain-expert,United States,include,$140–$185 per hour,140,185,2026-12-21,https://aitraining.jobs/developers
+weekday,Physics Expert (Quantum Optics and Atomic Physics),domain-expert,United States,include,$100–$170 per hour,100,170,2026-12-17,https://aitraining.jobs/developers
+weekday,Senior Intelligence Analyst - National Security,domain-expert,"United States, India",include,$80–$170 per hour,80,170,2026-11-30,https://aitraining.jobs/developers
+weekday,Optomechanical Design Engineer - Precision CNC Parts,domain-expert,"United States, India",include,$90–$155 per hour,90,155,2026-11-27,https://aitraining.jobs/developers
+weekday,Mechanical Design Engineer - Semiconductor & Vacuum Hardware,domain-expert,"United States, India",include,$90–$155 per hour,90,155,2026-11-27,https://aitraining.jobs/developers
+weekday,Mechanical Design Engineer - Robotics CNC Parts,domain-expert,"United States, India",include,$90–$155 per hour,90,155,2026-11-27,https://aitraining.jobs/developers
+weekday,Software Engineer - Core Contributor,coding,"United States, Canada",include,$150 per hour,150,150,2026-11-17,https://aitraining.jobs/developers
+weekday,"Embedded Systems and Firmware Engineer, AI Expert (Remote, US)",domain-expert,United States,include,$100-$150 per hour,100,150,2026-11-12,https://aitraining.jobs/developers
+weekday,Subject Matter Experts: ML Model Evaluation (PhD),domain-expert,"United States, United Kingdom, Canada, Norway, Switzerland, Iceland",include,$150 / hr,150,150,2026-11-13,https://aitraining.jobs/developers
+weekday,Senior SWE - Python / TypeScript,coding,"United States, Canada",include,$100–$150 per hour,100,150,2026-10-19,https://aitraining.jobs/developers
+weekday,"Cybersecurity Engineer, AI Expert",domain-expert,United States,include,$40 - $140 per hour,40,140,2026-12-11,https://aitraining.jobs/developers
+weekday,"AI Safety, Responsible AI & Cybersecurity Specialist (AI Evaluation)",red-teaming,United States,include,$90 - $140 per hour,90,140,2026-11-17,https://aitraining.jobs/developers
+weekday,Machine Learning & Scientific Computing Engineer (AI Evaluation),domain-expert,United States,include,$90 - $140 per hour,90,140,2026-11-17,https://aitraining.jobs/developers
+weekday,"Audio Engineer, AI Expert",domain-expert,United States,include,$40-$140 per hour,40,140,2026-12-15,https://aitraining.jobs/developers
+weekday,"Hardware Design Engineer, AI Expert",domain-expert,United States,include,$40–$140 per hour,40,140,2026-12-15,https://aitraining.jobs/developers
+weekday,"Software Engineer, AI Expert",coding,United States,include,$40–$140 per hour,40,140,2026-12-14,https://aitraining.jobs/developers
+weekday,"Scientific Software Developer, AI Expert",coding,United States,include,$40 - $140 per hour,40,140,2026-12-04,https://aitraining.jobs/developers
+weekday,"Game Developer, AI Expert",domain-expert,United States,include,$40 - $140 per hour,40,140,2026-12-14,https://aitraining.jobs/developers
+weekday,"Sales Leader, AI Expert",agentic-eval,United States,include,$120 - $140 per hour,120,140,2026-12-10,https://aitraining.jobs/developers
+weekday,"Chip Design Engineer, AI Expert",domain-expert,United States,include,$40 - $140 per hour,40,140,2026-12-04,https://aitraining.jobs/developers
+weekday,"Quant Trader, AI Expert",domain-expert,United States,include,$40 - $140 per hour,40,140,2026-12-14,https://aitraining.jobs/developers
+weekday,"Quantum Computing Engineer, AI Expert",stem-math,United States,include,$40–$140 per hour,40,140,2026-12-14,https://aitraining.jobs/developers
+weekday,"Machine Learning Engineer, AI Expert",agentic-eval,United States,include,$40-$140 per hour,40,140,2026-12-23,https://aitraining.jobs/developers
+weekday,Engineering Education Practitioner - Learning & Assessment Specialist,domain-expert,United States,include,$90–$130 per hour,90,130,2026-12-15,https://aitraining.jobs/developers
+weekday,Game Developer (Godot Expert),coding,United States,include,$70–$130 per hour,70,130,2026-11-12,https://aitraining.jobs/developers
+weekday,"GTM Engineer, AI Expert",agentic-eval,United States,include,$110 - $130 per hour,110,130,2026-12-10,https://aitraining.jobs/developers
+weekday,Technical Project Manager - Engineering,domain-expert,United States,include,$50–$123 per hour,50,123,2026-12-18,https://aitraining.jobs/developers
+weekday,CAD/BIM & Mechanical Engineering Specialist,domain-expert,United States,include,$50–$123 per hour,50,123,2026-12-18,https://aitraining.jobs/developers
+weekday,Electronics Engineer (DesignSpark PCB Specialist),domain-expert,United States,include,$63–$122 per hour,63,122,2026-11-12,https://aitraining.jobs/developers
+weekday,GPU Programming Software Engineer,coding,United States,include,$50–$120 per hour,50,120,2026-12-24,https://aitraining.jobs/developers
+weekday,PhysioNet Competitor (Biomedical Signal Processing & ML),domain-expert,"United States, India",include,$60–$120 per hour,60,120,2026-12-07,https://aitraining.jobs/developers
+weekday,Puzzle Solver (Coding),coding,"United States, India",include,$60–$120 per hour,60,120,2026-12-11,https://aitraining.jobs/developers
+weekday,Hardware Engineering Expert - AI Training & Evaluation,domain-expert,"United States, India",include,$60–$120 per hour,60,120,2026-11-18,https://aitraining.jobs/developers
+weekday,"ML Infrastructure and Performance Engineer, AI Expert (Remote)",domain-expert,United States,include,$90 - $120 per hour,90,120,2026-11-12,https://aitraining.jobs/developers
+weekday,"Data Scientist, AI Expert",research-studies,United States,include,$120 per hour,120,120,2026-12-24,https://aitraining.jobs/developers
+weekday,"RevOps Specialist, AI Expert",agentic-eval,United States,include,$100 - $120 per hour,100,120,2026-12-10,https://aitraining.jobs/developers
+weekday,Cybersecurity Expert,domain-expert,"United States, India",include,$60–$120/hour,60,120,2026-12-11,https://aitraining.jobs/developers
+weekday,Lean 4 Developer,domain-expert,"United States, India",include,$60–$120/hour,60,120,2026-12-24,https://aitraining.jobs/developers
+weekday,Backend Engineer,coding,United States,include,$65–$120 per hour,65,120,2026-12-14,https://aitraining.jobs/developers
+weekday,Frontend Engineer,coding,United States,include,$65–$120 per hour,65,120,2026-12-14,https://aitraining.jobs/developers
+weekday,Competitive Data Scientist (Kaggle),agentic-eval,United States,include,$60–$120 per hour,60,120,2026-12-22,https://aitraining.jobs/developers
+weekday,"Media Programmer (Audio, Video, Graphics & 3D)",coding,"United States, India",include,$60–$120/hour,60,120,2026-12-11,https://aitraining.jobs/developers
+weekday,Cybersecurity Challenge Expert (TryHackMe),agentic-eval,United States,include,$60–$120 per hour,60,120,2026-12-21,https://aitraining.jobs/developers
+weekday,Software Developer,coding,United States,include,$65–$120 per hour,65,120,2026-12-14,https://aitraining.jobs/developers
+weekday,Full Stack Developer,coding,United States,include,$65–$120 per hour,65,120,2026-12-14,https://aitraining.jobs/developers
+weekday,"Software Engineer (Python, Java, C++, Go, Rust), AI Expert",coding,United States,include,$80 - $120 per hour,80,120,2026-11-18,https://aitraining.jobs/developers
+weekday,"DevOps / SRE Engineer (Kubernetes, Terraform), AI Expert",domain-expert,United States,include,$80 - $120 per hour,80,120,2026-11-18,https://aitraining.jobs/developers
+weekday,GPU Programming Software Engineer,coding,"United States, India",include,$50–120 per hour,50,120,2026-11-23,https://aitraining.jobs/developers
+weekday,Junior Machine Learning Engineer,coding,United States,include,$60–$120 per hour,60,120,2026-12-21,https://aitraining.jobs/developers
+weekday,CUDA Engineering Expert,coding,"India, United States",include,$60–120 per hour,60,120,2026-11-23,https://aitraining.jobs/developers
+weekday,AI Trainer (ML Engineering),agentic-eval,"United States, India",include,$60–$120/hour,60,120,2026-12-11,https://aitraining.jobs/developers
+weekday,"Electrical Engineer, AI Expert (Full-Time, US)",domain-expert,United States,include,$80-$120 per hour,80,120,2026-11-12,https://aitraining.jobs/developers
+weekday,ML Engineer,coding,United States,include,$60–$120 per hour,60,120,2026-12-17,https://aitraining.jobs/developers
+weekday,CUDA Engineering Expert,coding,United States,include,$60–$120 per hour,60,120,2026-12-22,https://aitraining.jobs/developers
+weekday,Computational Bioscience Expert (Python),domain-expert,"United States, India",include,$60–$120 per hour,60,120,2026-12-10,https://aitraining.jobs/developers
+weekday,Backend C#/.NET Developer,coding,United States,include,$60–$110 per hour,60,110,2026-12-16,https://aitraining.jobs/developers
+weekday,"3D Creative Technologist, AI Expert",coding,United States,include,$80 - $110 per hour,80,110,2026-11-27,https://aitraining.jobs/developers
+weekday,Federal IT Specialist (Security & Systems),domain-expert,United States,include,$80–$105 per hour,80,105,2026-11-26,https://aitraining.jobs/developers
+weekday,"Simulation Engineer, Physics Calibration & Sim-to-Real Validation",domain-expert,"United States, India",include,$30–$100 per hour,30,100,2026-12-02,https://aitraining.jobs/developers
+weekday,Federal Special Agent,domain-expert,United States,include,$70–$100 per hour,70,100,2026-11-26,https://aitraining.jobs/developers
+weekday,"QA Engineer, AI Expert",agentic-eval,United States,include,$100 per hour,100,100,2026-12-21,https://aitraining.jobs/developers
+weekday,"Mechanical Design Engineer (SolidWorks, CATIA, NX), AI Expert",domain-expert,United States,include,$60-$100 per hour,60,100,2026-11-19,https://aitraining.jobs/developers
+weekday,Software Engineer - Backend,agentic-eval,United States,include,$50–$100 per hour,50,100,2026-12-16,https://aitraining.jobs/developers
+weekday,"HR Professional, AI Expert",agentic-eval,United States,include,$95 per hour,95,95,2026-12-15,https://aitraining.jobs/developers
+weekday,"RF Engineer, AI Expert",domain-expert,United States,include,$80–$95 per hour,80,95,2026-12-21,https://aitraining.jobs/developers
+weekday,"Accounting Expert, AI Expert",agentic-eval,United States,include,$95 per hour,95,95,2026-12-10,https://aitraining.jobs/developers
+weekday,"Kubernetes Engineer, AI Expert",domain-expert,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,FreeCAD Design Expert,agentic-eval,United States,include,$60–$90 per hour,60,90,2026-12-21,https://aitraining.jobs/developers
+weekday,"Civil Engineering Reviewer, AI Expert",domain-expert,United States,include,$90 per hour,90,90,2026-12-04,https://aitraining.jobs/developers
+weekday,"Security Engineer, AI Expert",domain-expert,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"GPU Kernel Engineer, AI Expert",coding,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"Electrical Engineering Reviewer, AI Expert",domain-expert,United States,include,$90 per hour,90,90,2026-12-04,https://aitraining.jobs/developers
+weekday,"Software Developer, AI Expert",agentic-eval,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"ML Kernel Engineer, AI Expert",domain-expert,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"Machine Learning Engineer, AI Expert",domain-expert,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"Cloud Engineer, AI Expert",coding,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"Open Source Software Engineer, AI Expert",agentic-eval,United States,include,$70 - $90 per hour,70,90,2026-11-23,https://aitraining.jobs/developers
+weekday,"Electrical Test Engineer, AI Expert",domain-expert,United States,include,$70–$85 per hour,70,85,2026-12-21,https://aitraining.jobs/developers
+weekday,"Electrical Engineer, AI Expert",domain-expert,United States,include,$70–$85 per hour,70,85,2026-12-21,https://aitraining.jobs/developers
+weekday,"Security Researcher, AI Expert",coding,United States,include,$85 per hour,85,85,2026-12-21,https://aitraining.jobs/developers
+weekday,"Semiconductor Process Engineer, AI Expert",domain-expert,United States,include,$84 per hour,84,84,2026-12-21,https://aitraining.jobs/developers
+weekday,"Electrical Engineering Writer, AI Expert",domain-expert,United States,include,$80 per hour,80,80,2026-12-02,https://aitraining.jobs/developers
+weekday,"Civil Engineer, AI Expert",domain-expert,United States,include,$80 per hour,80,80,2026-12-02,https://aitraining.jobs/developers
+weekday,"QA Lead, AI Expert",agentic-eval,United States,include,$80 per hour,80,80,2026-12-21,https://aitraining.jobs/developers
+weekday,"Quality Auditor, AI Expert",agentic-eval,United States,include,$80 per hour,80,80,2026-12-21,https://aitraining.jobs/developers
+weekday,"Backend Engineer, AI Expert",coding,United States,include,$50 - $80 per hour,50,80,2026-11-24,https://aitraining.jobs/developers
+weekday,"Salon Owner, AI Expert",agentic-eval,United States,include,$80 per hour,80,80,2026-12-22,https://aitraining.jobs/developers
+weekday,"AI Evaluation Specialist, AI Expert",agentic-eval,United States,include,$40 - $75 per hour,40,75,2026-11-30,https://aitraining.jobs/developers
+weekday,"Operations Reviewer, AI Expert",agentic-eval,United States,include,$70 per hour,70,70,2026-12-21,https://aitraining.jobs/developers
+weekday,"Sales Development Rep, AI Expert",agentic-eval,United States,include,$55 - $70 per hour,55,70,2026-12-10,https://aitraining.jobs/developers
+weekday,Competitive Programming Checker,coding,"India, United States",include,$50 - $70/hour,50,70,2026-10-18,https://aitraining.jobs/developers
+weekday,Godot Game Developer,coding,"United States, India",include,$20–$60 per hour,20,60,2026-12-07,https://aitraining.jobs/developers
+weekday,Directional Surveyor / Drilling Engineer,domain-expert,United States,include,$20–$60 per hour,20,60,2026-12-21,https://aitraining.jobs/developers
+weekday,Associate Forward Deployed Engineer (aFDE),coding,United States,include,$40–$60 per hour,40,60,2026-12-21,https://aitraining.jobs/developers
+weekday,"Video Editor, AI Expert",agentic-eval,United States,include,$50 per hour,50,50,2026-12-08,https://aitraining.jobs/developers
+weekday,Generalist (Brazil),agentic-eval,Brazil,include,$30–$49 per hour,30,49,2026-11-23,https://aitraining.jobs/developers
+weekday,Generalist (United Kingdom),agentic-eval,United Kingdom,include,$30–$49 per hour,30,49,2026-11-23,https://aitraining.jobs/developers
+weekday,Business Professional - Enterprise AI Agent Testing,agentic-eval,United States,include,$25–$45 per hour,25,45,2026-12-09,https://aitraining.jobs/developers
+weekday,"Remote Business Analyst, Excel and Forecasting (US)",agentic-eval,United States,include,$25–$45 per hour,25,45,2026-12-16,https://aitraining.jobs/developers
+weekday,Pod lead - Scientific Computing / Research Engineering Expert - Earth Sciences,domain-expert,"Bangladesh, Brazil, Colombia, Egypt, India, Turkey",include,$16 per hour,16,16,2026-10-19,https://aitraining.jobs/developers
+weekday,Junior Data Scientist,stem-math,"India, United States",include,,,,2026-10-19,https://aitraining.jobs/developers
+weekday,Competitive Data Scientist (Kaggle),stem-math,"India, United States",include,,,,2026-10-19,https://aitraining.jobs/developers
+weekday,Game Developer,coding,"United States, India",include,$94,,,2026-12-02,https://aitraining.jobs/developers
+weekday,Software Developers,research-studies,United States,include,$85,,,2026-11-24,https://aitraining.jobs/developers
+weekday,Junior Software Engineer,coding,"India, United States",include,,,,2026-10-19,https://aitraining.jobs/developers
+weekday,Agentic Life Science Expert,agentic-eval,"Argentina, Colombia, India, Nigeria, Mexico, Turkey",include,$280 per approved task,,,2026-10-19,https://aitraining.jobs/developers
+weekday,Game Developers,rlhf-eval,"United States, India",include,$105,,,2026-12-02,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch,multilingual,Netherlands,include,$80-92.5 per hour,80,92.5,2026-11-12,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese,multilingual,Japan,include,$75-90 per hour,75,90,2026-11-12,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German,multilingual,Germany,include,$72.5-87.5 per hour,72.5,87.5,2026-11-12,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean,multilingual,South Korea,include,$65-81 per hour,65,81,2026-11-12,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French,multilingual,France,include,$60-80 per hour,60,80,2026-11-12,https://aitraining.jobs/developers
+welo-data,Hydrus - Session Director - Dutch (Netherlands) - V2,audio-speech,Netherlands,include,$70 per hour,70,70,2026-12-02,https://aitraining.jobs/developers
+welo-data,Hydrus - Voice Contributor - Dutch (Netherlands),audio-speech,Netherlands,include,$60 per hour,60,60,2026-12-02,https://aitraining.jobs/developers
+welo-data,Language Content Reviewer – Swedish,multilingual,Sweden,include,$45 per hour,45,45,2026-09-08,https://aitraining.jobs/developers
+welo-data,Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Arabic,multilingual,Egypt,include,$22.5-37.5 per hour,22.5,37.5,2026-11-12,https://aitraining.jobs/developers
+welo-data,Project Perseus | Speech & Voice AI Analyst - Swedish Speakers,audio-speech,"California, Sunnyvale, CA, San Francisco, CA, Seattle, WA, Redmond, Washington, Burlingame, CA, New York City Metropolitan Area, Los Angeles, CA, Washington, D.C., Boston, MA, Illinois, Austin, TX",include,$28 per hour,28,28,2026-09-08,https://aitraining.jobs/developers
+welo-data,Swedish Content Specialist,multilingual,United States,include,$23 per hour,23,23,2026-10-07,https://aitraining.jobs/developers
+welo-data,Artemis AI Data Rater - Swedish,multilingual,"Bulgaria, Poland, Estonia, Romania, Riga, Latvia, Finland, Hungary, Chile, Greece, Portugal",include,$10 per hour,10,10,2026-11-06,https://aitraining.jobs/developers
+welo-data,Entry-Level AI Data Rater - Swedish (Bulgaria),multilingual,Bulgaria,include,$10/hour,10,10,2026-09-08,https://aitraining.jobs/developers
+welo-data,Ads Quality Rater - Dutch (Netherlands),multilingual,Netherlands,include,,,,2026-09-08,https://aitraining.jobs/developers
+welo-data,"Project Lion - Senior Prompt Engineer - Italy (Remote, Part-Time)",writing,Italy,include,,,,2026-09-08,https://aitraining.jobs/developers
