@@ -1,0 +1,200 @@
+{
+  "dataset": "Q1 2027 Non-Coding Domain-Expert AI Evaluation & Bilingual Review Contracts",
+  "publisher": "AITraining.jobs",
+  "license": "CC BY 4.0",
+  "snapshot_date": "2026-12-25",
+  "total_roles": 2895,
+  "platforms_count": 47,
+  "by_track": {
+    "medicine-clinical": 383,
+    "law-legal": 229,
+    "finance-accounting": 675,
+    "stem-phd": 682,
+    "bilingual-tier1": 926
+  },
+  "live_hub": "https://aitraining.jobs/ai-training-jobs-by-profession",
+  "live_json_feed": "https://aitraining.jobs/feeds/domain-experts.json",
+  "live_rss_feed": "https://aitraining.jobs/feeds/domain-experts.xml",
+  "top_platforms": [
+    {
+      "platform_slug": "invisible-technologies",
+      "platform_name": "Invisible",
+      "open_non_coding_roles": 317,
+      "median_hourly_high_usd": 65,
+      "max_hourly_high_usd": 120,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/invisible-technologies?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "superannotate",
+      "platform_name": "SuperAnnotate (SME)",
+      "open_non_coding_roles": 290,
+      "median_hourly_high_usd": 40,
+      "max_hourly_high_usd": 150,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/superannotate?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "weekday",
+      "platform_name": "Weekday",
+      "open_non_coding_roles": 257,
+      "median_hourly_high_usd": 120,
+      "max_hourly_high_usd": 470,
+      "tracks_covered": "finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/weekday?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "afterquery",
+      "platform_name": "AfterQuery",
+      "open_non_coding_roles": 196,
+      "median_hourly_high_usd": 83,
+      "max_hourly_high_usd": 300,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/afterquery?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "volga-partners",
+      "platform_name": "Volga Partners",
+      "open_non_coding_roles": 193,
+      "median_hourly_high_usd": 14,
+      "max_hourly_high_usd": 120,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical",
+      "platform_url": "https://aitraining.jobs/platforms/volga-partners?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "micro1",
+      "platform_name": "micro1",
+      "open_non_coding_roles": 183,
+      "median_hourly_high_usd": 120,
+      "max_hourly_high_usd": 300,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/micro1?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "prolific",
+      "platform_name": "Prolific",
+      "open_non_coding_roles": 174,
+      "median_hourly_high_usd": 30,
+      "max_hourly_high_usd": 200,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/prolific?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "ixo",
+      "platform_name": "IXO",
+      "open_non_coding_roles": 158,
+      "median_hourly_high_usd": 119,
+      "max_hourly_high_usd": 420,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/ixo?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "handshake-ai",
+      "platform_name": "Handshake AI",
+      "open_non_coding_roles": 121,
+      "median_hourly_high_usd": 80,
+      "max_hourly_high_usd": 300,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/handshake-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "turing",
+      "platform_name": "Turing",
+      "open_non_coding_roles": 120,
+      "median_hourly_high_usd": 100,
+      "max_hourly_high_usd": 100,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/turing?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "dataannotation",
+      "platform_name": "DataAnnotation",
+      "open_non_coding_roles": 114,
+      "median_hourly_high_usd": 125,
+      "max_hourly_high_usd": 125,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/dataannotation?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "anyone-ai",
+      "platform_name": "Anyone AI",
+      "open_non_coding_roles": 108,
+      "median_hourly_high_usd": 40,
+      "max_hourly_high_usd": 150,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/anyone-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "mercor",
+      "platform_name": "Mercor",
+      "open_non_coding_roles": 99,
+      "median_hourly_high_usd": 105,
+      "max_hourly_high_usd": 470,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/mercor?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "welo-data",
+      "platform_name": "Welo Data",
+      "open_non_coding_roles": 92,
+      "median_hourly_high_usd": 12,
+      "max_hourly_high_usd": 80,
+      "tracks_covered": "bilingual-tier1|finance-accounting|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/welo-data?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "rise-data-labs",
+      "platform_name": "Rise Data Labs",
+      "open_non_coding_roles": 75,
+      "median_hourly_high_usd": 45,
+      "max_hourly_high_usd": 150,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/rise-data-labs?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "rws-trainai",
+      "platform_name": "RWS TrainAI Community",
+      "open_non_coding_roles": 60,
+      "median_hourly_high_usd": 16.5,
+      "max_hourly_high_usd": 36.45,
+      "tracks_covered": "bilingual-tier1|law-legal",
+      "platform_url": "https://aitraining.jobs/platforms/rws-trainai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "braintrust",
+      "platform_name": "Braintrust",
+      "open_non_coding_roles": 45,
+      "median_hourly_high_usd": 90,
+      "max_hourly_high_usd": 150,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/braintrust?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "pasiflora-ai",
+      "platform_name": "Pasiflora AI",
+      "open_non_coding_roles": 36,
+      "median_hourly_high_usd": "",
+      "max_hourly_high_usd": "",
+      "tracks_covered": "bilingual-tier1",
+      "platform_url": "https://aitraining.jobs/platforms/pasiflora-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "sovrano-ai",
+      "platform_name": "Sovrano AI",
+      "open_non_coding_roles": 30,
+      "median_hourly_high_usd": 125,
+      "max_hourly_high_usd": 125,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/sovrano-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    },
+    {
+      "platform_slug": "opentrain-ai",
+      "platform_name": "OpenTrain AI",
+      "open_non_coding_roles": 21,
+      "median_hourly_high_usd": 25,
+      "max_hourly_high_usd": 100,
+      "tracks_covered": "bilingual-tier1|finance-accounting|law-legal|medicine-clinical|stem-phd",
+      "platform_url": "https://aitraining.jobs/platforms/opentrain-ai?utm_source=open-dataset&utm_medium=dataset&utm_campaign=q1-2027-domain-experts"
+    }
+  ]
+}
