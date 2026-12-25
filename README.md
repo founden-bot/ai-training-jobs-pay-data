@@ -107,3 +107,11 @@ Public, hourly-updated XML feeds with structured hourly pay and country filters 
 ## License
 
 This dataset is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). Please attribute **AITraining.jobs** with a link to `https://aitraining.jobs/pay`.
+
+## Q1 2027 Developer Contracts Dataset & Live Feeds (Updated Dec 25, 2026)
+
+- **Dedicated Developer Hub:** https://aitraining.jobs/developers?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-dev (1,067 live remote SWE, RL/agent, ML/GPU, data science, and security/DevOps contracts across 44 hiring platforms; median $85/hr, top $300/hr)
+- **Keyless JSON API (CORS enabled):** `https://aitraining.jobs/feeds/developers.json` (filterable by `track`, `country`, `limit`)
+- **RSS 2.0 Feed:** `https://aitraining.jobs/feeds/developers.xml`
+- **Remote MCP Server:** `https://aitraining.jobs/api/mcp`
+- **Snapshot files in this repo:** [`data/q1-2027-developers/`](./data/q1-2027-developers/)
