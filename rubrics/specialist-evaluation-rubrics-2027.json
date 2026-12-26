@@ -1,0 +1,443 @@
+{
+  "name": "Open AI training evaluation rubrics and grading standards by specialist domain",
+  "description": "Weighted CC BY 4.0 grading rubrics, common AI failure modes, automatic-fail triggers, and live hourly pay benchmarks across five specialist AI training tracks: medicine, law, finance, software engineering, and STEM research.",
+  "source": "https://aitraining.jobs/rubrics",
+  "api_url": "https://aitraining.jobs/rubrics.json",
+  "benchmarks_url": "https://aitraining.jobs/benchmarks",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated": "2026-12-26T07:06:39.189889+00:00",
+  "temporal_coverage": "2026-12-26",
+  "summary": {
+    "tracks": 5,
+    "criteria_total": 20,
+    "professions_measured": 52,
+    "open_specialist_roles": 4101
+  },
+  "tracks": [
+    {
+      "id": "medicine",
+      "title": "Medicine & Clinical Evaluation",
+      "audience": "Physicians (MD/DO), surgeons, registered nurses (RN/NP), pharmacists, and clinical specialists",
+      "task_format": "Clinical vignette authoring, diagnostic triage verification, drug-interaction fact-checking, and rubric-scored pairwise comparison of frontier model medical responses.",
+      "automatic_fail": "Missing a red-flag contraindication, unsafe dosage, or life-threatening triage escalation in a model response, or writing vague justifications without citing clinical reasoning.",
+      "hub_links": [
+        {
+          "label": "AI training jobs for physicians",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-physicians"
+        },
+        {
+          "label": "AI training jobs for nurses",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-nurses"
+        }
+      ],
+      "live_pay_benchmarks": [
+        {
+          "slug": "surgeons",
+          "label": "Surgeons",
+          "median_usd_hr": 160,
+          "typical_low_usd_hr": 115,
+          "typical_high_usd_hr": 305,
+          "open_roles": 9,
+          "platforms_with_rates": 3,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-surgeons"
+        },
+        {
+          "slug": "physicians",
+          "label": "Physicians",
+          "median_usd_hr": 110,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 200,
+          "open_roles": 231,
+          "platforms_with_rates": 14,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-physicians"
+        },
+        {
+          "slug": "radiologists",
+          "label": "Radiologists",
+          "median_usd_hr": 90,
+          "typical_low_usd_hr": 75,
+          "typical_high_usd_hr": 250,
+          "open_roles": 11,
+          "platforms_with_rates": 5,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-radiologists"
+        },
+        {
+          "slug": "pharmacists",
+          "label": "Pharmacists",
+          "median_usd_hr": 85,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 135,
+          "open_roles": 10,
+          "platforms_with_rates": 3,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-pharmacists"
+        },
+        {
+          "slug": "nurses",
+          "label": "Nurses",
+          "median_usd_hr": 70,
+          "typical_low_usd_hr": 65,
+          "typical_high_usd_hr": 130,
+          "open_roles": 26,
+          "platforms_with_rates": 6,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-nurses"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "clinical-safety",
+          "dimension": "Clinical safety & red-flag triage",
+          "weight_pct": 35,
+          "passing_standard": "Flags every contraindication, black-box warning, and urgent escalation path with exact patient-specific thresholds.",
+          "common_ai_failure": "Gives reassuring general advice while missing time-critical warning signs or renal/pregnancy contraindications."
+        },
+        {
+          "id": "guideline-accuracy",
+          "dimension": "Evidence-based guideline fidelity",
+          "weight_pct": 30,
+          "passing_standard": "Aligns workup, dosing, and first-line management with current US specialty guidelines and distinguishes standard of care from off-label options.",
+          "common_ai_failure": "Cites outdated staging criteria, conflates pediatric and adult dosing, or invents clinical trial endpoints."
+        },
+        {
+          "id": "differential-reasoning",
+          "dimension": "Differential reasoning & uncertainty",
+          "weight_pct": 20,
+          "passing_standard": "Ranks likely vs must-not-miss diagnoses and states which missing history or lab values would change management.",
+          "common_ai_failure": "Anchors prematurely on the most common diagnosis while ignoring subtle lab or physical-exam clues in the vignette."
+        },
+        {
+          "id": "rubric-atomicity",
+          "dimension": "Atomic, checkable rubric items",
+          "weight_pct": 15,
+          "passing_standard": "Breaks grading criteria into independent binary checks so two board-certified reviewers assign the same score.",
+          "common_ai_failure": "Bundles multiple clinical claims into one subjective check ('answer is thorough and accurate')."
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "Law & Regulatory Evaluation",
+      "audience": "Licensed attorneys (JD), bar-admitted litigators, corporate/M&A counsel, IP and regulatory specialists",
+      "task_format": "Jurisdiction-specific case analysis, contract redline evaluation, statutory citation verification, and adversarial legal prompt creation with self-contained grading rubrics.",
+      "automatic_fail": "Failing to catch a fabricated case citation, misstating controlling jurisdiction, or applying the wrong statutory standard without noting the jurisdictional split.",
+      "hub_links": [
+        {
+          "label": "AI training jobs for lawyers",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-lawyers"
+        },
+        {
+          "label": "Non-coding domain experts hub",
+          "url": "https://aitraining.jobs/ai-training-jobs-by-profession"
+        }
+      ],
+      "live_pay_benchmarks": [
+        {
+          "slug": "lawyers",
+          "label": "Lawyers",
+          "median_usd_hr": 120,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 200,
+          "open_roles": 213,
+          "platforms_with_rates": 20,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-lawyers"
+        },
+        {
+          "slug": "paralegals",
+          "label": "Paralegals, law students and notaries",
+          "median_usd_hr": 85,
+          "typical_low_usd_hr": 60,
+          "typical_high_usd_hr": 145,
+          "open_roles": 17,
+          "platforms_with_rates": 7,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-paralegals"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "authority-verification",
+          "dimension": "Controlling authority & citation verification",
+          "weight_pct": 35,
+          "passing_standard": "Verifies every cited statute, regulation, and holding against real primary authority and flags hallucinated or overruled precedent.",
+          "common_ai_failure": "Invents plausible-sounding case names or misquotes the holding of a real appellate decision."
+        },
+        {
+          "id": "jurisdiction-scope",
+          "dimension": "Jurisdiction & procedural posture",
+          "weight_pct": 25,
+          "passing_standard": "Applies the exact federal or state standard required by the prompt and respects procedural posture (motion to dismiss vs summary judgment).",
+          "common_ai_failure": "Blends majority common-law rules with specific state statutory exceptions without distinguishing them."
+        },
+        {
+          "id": "issue-spotting",
+          "dimension": "Issue spotting & counter-argument depth",
+          "weight_pct": 25,
+          "passing_standard": "Identifies non-obvious carve-outs, affirmative defenses, limitation periods, and drafting ambiguities in contract clauses.",
+          "common_ai_failure": "Summarizes the headline clause while overlooking cross-referenced definitions, survival clauses, or notice prerequisites."
+        },
+        {
+          "id": "objective-rubric",
+          "dimension": "Verifiable rubric structure",
+          "weight_pct": 15,
+          "passing_standard": "States explicit binary pass/fail items tied to concrete facts in the prompt so independent attorneys reach high inter-annotator agreement.",
+          "common_ai_failure": "Uses open-ended style preferences instead of concrete legal elements."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Finance & Accounting Evaluation",
+      "audience": "CPAs, investment bankers, equity research analysts, actuaries, FP&A leads, tax and audit specialists",
+      "task_format": "Three-statement model auditing, GAAP/IFRS accounting treatment checks, valuation sensitivity verification, tax-rule application, and spreadsheet/agent task grading.",
+      "automatic_fail": "Approving an arithmetic, sign-convention, or working-capital error in a financial model, or misclassifying an item under US GAAP/IRC rules.",
+      "hub_links": [
+        {
+          "label": "AI training jobs for accountants & CPAs",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-accountants"
+        },
+        {
+          "label": "AI training jobs for finance professionals",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-finance-professionals"
+        }
+      ],
+      "live_pay_benchmarks": [
+        {
+          "slug": "accountants",
+          "label": "Accountants",
+          "median_usd_hr": 95,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 150,
+          "open_roles": 133,
+          "platforms_with_rates": 16,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-accountants"
+        },
+        {
+          "slug": "actuaries",
+          "label": "Actuaries and insurance experts",
+          "median_usd_hr": 50,
+          "typical_low_usd_hr": 40,
+          "typical_high_usd_hr": 120,
+          "open_roles": 50,
+          "platforms_with_rates": 10,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-actuaries"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "numerical-integrity",
+          "dimension": "Arithmetic, sign conventions & reconciliation",
+          "weight_pct": 35,
+          "passing_standard": "Recomputes every intermediate subtotal, cash-flow sign, tax shield, and balance-sheet tie-out independently.",
+          "common_ai_failure": "Uses the right formula in prose but drops a negative sign in working capital or double-counts depreciation in free cash flow."
+        },
+        {
+          "id": "standards-compliance",
+          "dimension": "GAAP / IFRS / tax-code accuracy",
+          "weight_pct": 30,
+          "passing_standard": "Applies the governing accounting or tax standard (ASC 606, ASC 842, IRC sections) with exact recognition timing and disclosure rules.",
+          "common_ai_failure": "Conflates US GAAP and IFRS treatment (for example lease classification or LIFO eligibility) or cites expired tax thresholds."
+        },
+        {
+          "id": "assumption-discipline",
+          "dimension": "Source-grounded assumptions & sensitivity",
+          "weight_pct": 20,
+          "passing_standard": "Draws inputs strictly from provided filings or tables, flags missing disclosures, and checks edge cases in valuation multiples.",
+          "common_ai_failure": "Hallucinates prior-year figures from memory instead of reading the supplied footnote table."
+        },
+        {
+          "id": "audit-trail",
+          "dimension": "Reproducible step-by-step audit trail",
+          "weight_pct": 15,
+          "passing_standard": "Writes grading checks with exact numeric tolerances and explicit formula paths so another analyst can audit every point.",
+          "common_ai_failure": "Grades only the final headline number without verifying whether the intermediate method was valid."
+        }
+      ]
+    },
+    {
+      "id": "coding",
+      "title": "Software Engineering & Agent Evaluation",
+      "audience": "Senior software engineers, systems/backend engineers, ML/AI engineers, data scientists, security/DevOps engineers",
+      "task_format": "Multi-file repository bug reproduction, unit-test-backed agent benchmarks, concurrency/security code reviews, and executable evaluation rubrics.",
+      "automatic_fail": "Missing a silent logic bug, race condition, SQL/command injection, or untested edge case in code that compiles and passes the happy path.",
+      "hub_links": [
+        {
+          "label": "Developer hub for LLM coding evaluation",
+          "url": "https://aitraining.jobs/developers"
+        },
+        {
+          "label": "AI training jobs for software engineers",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-software-engineers"
+        }
+      ],
+      "live_pay_benchmarks": [
+        {
+          "slug": "software-engineers",
+          "label": "Software engineers",
+          "median_usd_hr": 80,
+          "typical_low_usd_hr": 50,
+          "typical_high_usd_hr": 150,
+          "open_roles": 403,
+          "platforms_with_rates": 21,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-software-engineers"
+        },
+        {
+          "slug": "data-scientists",
+          "label": "Data scientists",
+          "median_usd_hr": 95,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 160,
+          "open_roles": 86,
+          "platforms_with_rates": 14,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-data-scientists"
+        },
+        {
+          "slug": "cybersecurity-experts",
+          "label": "Cybersecurity experts",
+          "median_usd_hr": 90,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 140,
+          "open_roles": 47,
+          "platforms_with_rates": 9,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-cybersecurity-experts"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "correctness-edge-cases",
+          "dimension": "Functional correctness & edge-case verification",
+          "weight_pct": 35,
+          "passing_standard": "Identifies exact failing inputs (empty states, overflow, timezone/DST, Unicode, off-by-one, null propagation) with deterministic reproduction steps.",
+          "common_ai_failure": "Writes clean-looking code that passes basic examples while failing silently on boundary inputs or partial failures."
+        },
+        {
+          "id": "security-concurrency",
+          "dimension": "Security, concurrency & failure handling",
+          "weight_pct": 25,
+          "passing_standard": "Catches injection vectors, authz/tenant leaks, race conditions, resource leaks, and silent exception swallowing.",
+          "common_ai_failure": "Introduces subtle TOCTOU races, trusts client-supplied identifiers, or catches errors without surfacing failure states."
+        },
+        {
+          "id": "testability-determinism",
+          "dimension": "Executable test suite & determinism",
+          "weight_pct": 25,
+          "passing_standard": "Every rubric check maps to deterministic unit/integration assertions that fail on the buggy baseline and pass on a valid patch without flakiness.",
+          "common_ai_failure": "Tests implementation details (mock call counts) instead of observable contract behavior, or depends on live network/wall-clock state."
+        },
+        {
+          "id": "maintainability-scope",
+          "dimension": "Minimal, idiomatic patch & architecture fit",
+          "weight_pct": 15,
+          "passing_standard": "Preserves public interfaces, avoids unrelated refactors, and documents algorithmic complexity or migration tradeoffs clearly.",
+          "common_ai_failure": "Rewrites surrounding modules unnecessarily or introduces heavy dependencies for a five-line fix."
+        }
+      ]
+    },
+    {
+      "id": "stem",
+      "title": "STEM & Scientific Research Evaluation",
+      "audience": "PhDs, postdocs, physicists, chemists, biologists, mathematicians, quantitative and engineering researchers",
+      "task_format": "PhD-level derivation verification, adversarial frontier benchmark problem authoring (where current models fail), experimental protocol review, and symbolic/unit checking.",
+      "automatic_fail": "Accepting a proof with an unjustified leap, unit/dimensional mismatch, or an ambiguous problem statement that admits multiple contradictory answers.",
+      "hub_links": [
+        {
+          "label": "AI training jobs for PhDs",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-phds"
+        },
+        {
+          "label": "AI training jobs for scientists",
+          "url": "https://aitraining.jobs/ai-training-jobs-for-scientists"
+        }
+      ],
+      "live_pay_benchmarks": [
+        {
+          "slug": "physicists",
+          "label": "Physicists",
+          "median_usd_hr": 65,
+          "typical_low_usd_hr": 40,
+          "typical_high_usd_hr": 170,
+          "open_roles": 78,
+          "platforms_with_rates": 15,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-physicists"
+        },
+        {
+          "slug": "chemists",
+          "label": "Chemists",
+          "median_usd_hr": 40,
+          "typical_low_usd_hr": 40,
+          "typical_high_usd_hr": 125,
+          "open_roles": 74,
+          "platforms_with_rates": 11,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-chemists"
+        },
+        {
+          "slug": "biologists",
+          "label": "Biologists",
+          "median_usd_hr": 40,
+          "typical_low_usd_hr": 40,
+          "typical_high_usd_hr": 125,
+          "open_roles": 83,
+          "platforms_with_rates": 12,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-biologists"
+        },
+        {
+          "slug": "mathematicians",
+          "label": "Mathematicians",
+          "median_usd_hr": 40,
+          "typical_low_usd_hr": 35,
+          "typical_high_usd_hr": 125,
+          "open_roles": 111,
+          "platforms_with_rates": 13,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-mathematicians"
+        },
+        {
+          "slug": "mechanical-engineers",
+          "label": "Mechanical engineers",
+          "median_usd_hr": 85,
+          "typical_low_usd_hr": 70,
+          "typical_high_usd_hr": 155,
+          "open_roles": 83,
+          "platforms_with_rates": 12,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-mechanical-engineers"
+        },
+        {
+          "slug": "electrical-engineers",
+          "label": "Electrical engineers",
+          "median_usd_hr": 90,
+          "typical_low_usd_hr": 80,
+          "typical_high_usd_hr": 150,
+          "open_roles": 67,
+          "platforms_with_rates": 15,
+          "page_url": "https://aitraining.jobs/ai-training-jobs-for-electrical-engineers"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "derivation-rigor",
+          "dimension": "Mathematical & physical derivation rigor",
+          "weight_pct": 35,
+          "passing_standard": "Verifies every step, boundary condition, sign, convergence assumption, and dimensional balance from first principles.",
+          "common_ai_failure": "Reaches a plausible final form via hand-waved algebra, invalid limit swaps, or dropped normalization factors."
+        },
+        {
+          "id": "model-breaking-fairness",
+          "dimension": "Frontier difficulty with fair, self-contained prompts",
+          "weight_pct": 25,
+          "passing_standard": "Constructs an original, unambiguous problem a qualified colleague can solve from the stated assumptions alone, without trick wording.",
+          "common_ai_failure": "Creates 'hard' questions by omitting required constants or relying on obscure unstated conventions."
+        },
+        {
+          "id": "experimental-validity",
+          "dimension": "Domain & experimental validity",
+          "weight_pct": 25,
+          "passing_standard": "Confirms chemical stoichiometry, biological assay controls, physical conservation laws, and realistic lab/engineering constraints.",
+          "common_ai_failure": "Proposes thermodynamically impossible reaction paths or omits negative controls and error propagation."
+        },
+        {
+          "id": "checkable-key",
+          "dimension": "Unambiguous answer key & partial-credit rubric",
+          "weight_pct": 15,
+          "passing_standard": "Specifies the exact closed-form or numeric answer (with units and tolerance) plus independent weighted rubric checkpoints.",
+          "common_ai_failure": "Writes an essay-style solution with no clear breakdown of which errors invalidate the answer."
+        }
+      ]
+    }
+  ]
+}
