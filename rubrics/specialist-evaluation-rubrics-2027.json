@@ -2,15 +2,14 @@
   "name": "Open AI training evaluation rubrics and grading standards by specialist domain",
   "description": "Weighted CC BY 4.0 grading rubrics, common AI failure modes, automatic-fail triggers, and live hourly pay benchmarks across five specialist AI training tracks: medicine, law, finance, software engineering, and STEM research.",
   "source": "https://aitraining.jobs/rubrics",
-  "api_url": "https://aitraining.jobs/rubrics.json",
-  "benchmarks_url": "https://aitraining.jobs/benchmarks",
   "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measurement_technique": "Evaluation criteria derived from published AI-training platform screening formats; live pay bands aggregated from open job feeds refreshed every hour",
   "updated": "2026-12-26T07:06:39.189889+00:00",
   "temporal_coverage": "2026-12-26",
   "summary": {
     "tracks": 5,
     "criteria_total": 20,
-    "professions_measured": 52,
+    "professions_linked": 18,
     "open_specialist_roles": 4101
   },
   "tracks": [
@@ -20,13 +19,37 @@
       "audience": "Physicians (MD/DO), surgeons, registered nurses (RN/NP), pharmacists, and clinical specialists",
       "task_format": "Clinical vignette authoring, diagnostic triage verification, drug-interaction fact-checking, and rubric-scored pairwise comparison of frontier model medical responses.",
       "automatic_fail": "Missing a red-flag contraindication, unsafe dosage, or life-threatening triage escalation in a model response, or writing vague justifications without citing clinical reasoning.",
+      "screen_formats": [
+        {
+          "kind": "fact-check",
+          "name": "Find what an AI answer gets wrong",
+          "looks_for": "Catching the confident, plausible mistake a skim misses, and saying precisely what is wrong and what is right."
+        },
+        {
+          "kind": "compare",
+          "name": "Compare two AI answers",
+          "looks_for": "Naming the specific error or strength in each answer, judged by what the person asked, never by taste or length."
+        },
+        {
+          "kind": "build-task",
+          "name": "Write a task an AI model fails",
+          "looks_for": "A task hard for a model yet fair to a colleague: real, self-contained, with one answer anyone can check."
+        },
+        {
+          "kind": "interview",
+          "name": "Mock AI interview, spoken",
+          "looks_for": "Concrete experience you can own, depth in your field and reasoning out loud, in answers that lead with the point."
+        }
+      ],
       "hub_links": [
         {
           "label": "AI training jobs for physicians",
+          "path": "/ai-training-jobs-for-physicians",
           "url": "https://aitraining.jobs/ai-training-jobs-for-physicians"
         },
         {
           "label": "AI training jobs for nurses",
+          "path": "/ai-training-jobs-for-nurses",
           "url": "https://aitraining.jobs/ai-training-jobs-for-nurses"
         }
       ],
@@ -39,7 +62,7 @@
           "typical_high_usd_hr": 305,
           "open_roles": 9,
           "platforms_with_rates": 3,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-surgeons"
+          "page_path": "/ai-training-jobs-for-surgeons"
         },
         {
           "slug": "physicians",
@@ -49,7 +72,7 @@
           "typical_high_usd_hr": 200,
           "open_roles": 231,
           "platforms_with_rates": 14,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-physicians"
+          "page_path": "/ai-training-jobs-for-physicians"
         },
         {
           "slug": "radiologists",
@@ -59,7 +82,7 @@
           "typical_high_usd_hr": 250,
           "open_roles": 11,
           "platforms_with_rates": 5,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-radiologists"
+          "page_path": "/ai-training-jobs-for-radiologists"
         },
         {
           "slug": "pharmacists",
@@ -69,7 +92,7 @@
           "typical_high_usd_hr": 135,
           "open_roles": 10,
           "platforms_with_rates": 3,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-pharmacists"
+          "page_path": "/ai-training-jobs-for-pharmacists"
         },
         {
           "slug": "nurses",
@@ -79,7 +102,7 @@
           "typical_high_usd_hr": 130,
           "open_roles": 26,
           "platforms_with_rates": 6,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-nurses"
+          "page_path": "/ai-training-jobs-for-nurses"
         }
       ],
       "criteria": [
@@ -119,13 +142,42 @@
       "audience": "Licensed attorneys (JD), bar-admitted litigators, corporate/M&A counsel, IP and regulatory specialists",
       "task_format": "Jurisdiction-specific case analysis, contract redline evaluation, statutory citation verification, and adversarial legal prompt creation with self-contained grading rubrics.",
       "automatic_fail": "Failing to catch a fabricated case citation, misstating controlling jurisdiction, or applying the wrong statutory standard without noting the jurisdictional split.",
+      "screen_formats": [
+        {
+          "kind": "fact-check",
+          "name": "Find what an AI answer gets wrong",
+          "looks_for": "Catching the confident, plausible mistake a skim misses, and saying precisely what is wrong and what is right."
+        },
+        {
+          "kind": "build-task",
+          "name": "Write a task an AI model fails",
+          "looks_for": "A task hard for a model yet fair to a colleague: real, self-contained, with one answer anyone can check."
+        },
+        {
+          "kind": "compare",
+          "name": "Compare two AI answers",
+          "looks_for": "Naming the specific error or strength in each answer, judged by what the person asked, never by taste or length."
+        },
+        {
+          "kind": "guidelines",
+          "name": "Label by a project's guideline",
+          "looks_for": "Following the guideline as written, including its exceptions, rather than your own sense of what is right."
+        },
+        {
+          "kind": "interview",
+          "name": "Mock AI interview, spoken",
+          "looks_for": "Concrete experience you can own, depth in your field and reasoning out loud, in answers that lead with the point."
+        }
+      ],
       "hub_links": [
         {
           "label": "AI training jobs for lawyers",
+          "path": "/ai-training-jobs-for-lawyers",
           "url": "https://aitraining.jobs/ai-training-jobs-for-lawyers"
         },
         {
           "label": "Non-coding domain experts hub",
+          "path": "/ai-training-jobs-by-profession",
           "url": "https://aitraining.jobs/ai-training-jobs-by-profession"
         }
       ],
@@ -138,7 +190,7 @@
           "typical_high_usd_hr": 200,
           "open_roles": 213,
           "platforms_with_rates": 20,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-lawyers"
+          "page_path": "/ai-training-jobs-for-lawyers"
         },
         {
           "slug": "paralegals",
@@ -148,7 +200,7 @@
           "typical_high_usd_hr": 145,
           "open_roles": 17,
           "platforms_with_rates": 7,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-paralegals"
+          "page_path": "/ai-training-jobs-for-paralegals"
         }
       ],
       "criteria": [
@@ -188,13 +240,37 @@
       "audience": "CPAs, investment bankers, equity research analysts, actuaries, FP&A leads, tax and audit specialists",
       "task_format": "Three-statement model auditing, GAAP/IFRS accounting treatment checks, valuation sensitivity verification, tax-rule application, and spreadsheet/agent task grading.",
       "automatic_fail": "Approving an arithmetic, sign-convention, or working-capital error in a financial model, or misclassifying an item under US GAAP/IRC rules.",
+      "screen_formats": [
+        {
+          "kind": "build-task",
+          "name": "Write a task an AI model fails",
+          "looks_for": "A task hard for a model yet fair to a colleague: real, self-contained, with one answer anyone can check."
+        },
+        {
+          "kind": "fact-check",
+          "name": "Find what an AI answer gets wrong",
+          "looks_for": "Catching the confident, plausible mistake a skim misses, and saying precisely what is wrong and what is right."
+        },
+        {
+          "kind": "compare",
+          "name": "Compare two AI answers",
+          "looks_for": "Naming the specific error or strength in each answer, judged by what the person asked, never by taste or length."
+        },
+        {
+          "kind": "guidelines",
+          "name": "Label by a project's guideline",
+          "looks_for": "Following the guideline as written, including its exceptions, rather than your own sense of what is right."
+        }
+      ],
       "hub_links": [
         {
           "label": "AI training jobs for accountants & CPAs",
+          "path": "/ai-training-jobs-for-accountants",
           "url": "https://aitraining.jobs/ai-training-jobs-for-accountants"
         },
         {
           "label": "AI training jobs for finance professionals",
+          "path": "/ai-training-jobs-for-finance-professionals",
           "url": "https://aitraining.jobs/ai-training-jobs-for-finance-professionals"
         }
       ],
@@ -207,7 +283,7 @@
           "typical_high_usd_hr": 150,
           "open_roles": 133,
           "platforms_with_rates": 16,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-accountants"
+          "page_path": "/ai-training-jobs-for-accountants"
         },
         {
           "slug": "actuaries",
@@ -217,7 +293,7 @@
           "typical_high_usd_hr": 120,
           "open_roles": 50,
           "platforms_with_rates": 10,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-actuaries"
+          "page_path": "/ai-training-jobs-for-actuaries"
         }
       ],
       "criteria": [
@@ -257,13 +333,37 @@
       "audience": "Senior software engineers, systems/backend engineers, ML/AI engineers, data scientists, security/DevOps engineers",
       "task_format": "Multi-file repository bug reproduction, unit-test-backed agent benchmarks, concurrency/security code reviews, and executable evaluation rubrics.",
       "automatic_fail": "Missing a silent logic bug, race condition, SQL/command injection, or untested edge case in code that compiles and passes the happy path.",
+      "screen_formats": [
+        {
+          "kind": "code-review",
+          "name": "Review AI-written code",
+          "looks_for": "Finding the bug that runs without an error and only shows on an edge case, and stating what input breaks it."
+        },
+        {
+          "kind": "build-task",
+          "name": "Write a task an AI model fails",
+          "looks_for": "A task hard for a model yet fair to a colleague: real, self-contained, with one answer anyone can check."
+        },
+        {
+          "kind": "compare",
+          "name": "Compare two AI answers",
+          "looks_for": "Naming the specific error or strength in each answer, judged by what the person asked, never by taste or length."
+        },
+        {
+          "kind": "interview",
+          "name": "Mock AI interview, spoken",
+          "looks_for": "Concrete experience you can own, depth in your field and reasoning out loud, in answers that lead with the point."
+        }
+      ],
       "hub_links": [
         {
           "label": "Developer hub for LLM coding evaluation",
+          "path": "/developers",
           "url": "https://aitraining.jobs/developers"
         },
         {
           "label": "AI training jobs for software engineers",
+          "path": "/ai-training-jobs-for-software-engineers",
           "url": "https://aitraining.jobs/ai-training-jobs-for-software-engineers"
         }
       ],
@@ -276,7 +376,7 @@
           "typical_high_usd_hr": 150,
           "open_roles": 403,
           "platforms_with_rates": 21,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-software-engineers"
+          "page_path": "/ai-training-jobs-for-software-engineers"
         },
         {
           "slug": "data-scientists",
@@ -286,7 +386,7 @@
           "typical_high_usd_hr": 160,
           "open_roles": 86,
           "platforms_with_rates": 14,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-data-scientists"
+          "page_path": "/ai-training-jobs-for-data-scientists"
         },
         {
           "slug": "cybersecurity-experts",
@@ -296,7 +396,7 @@
           "typical_high_usd_hr": 140,
           "open_roles": 47,
           "platforms_with_rates": 9,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-cybersecurity-experts"
+          "page_path": "/ai-training-jobs-for-cybersecurity-experts"
         }
       ],
       "criteria": [
@@ -336,13 +436,37 @@
       "audience": "PhDs, postdocs, physicists, chemists, biologists, mathematicians, quantitative and engineering researchers",
       "task_format": "PhD-level derivation verification, adversarial frontier benchmark problem authoring (where current models fail), experimental protocol review, and symbolic/unit checking.",
       "automatic_fail": "Accepting a proof with an unjustified leap, unit/dimensional mismatch, or an ambiguous problem statement that admits multiple contradictory answers.",
+      "screen_formats": [
+        {
+          "kind": "build-task",
+          "name": "Write a task an AI model fails",
+          "looks_for": "A task hard for a model yet fair to a colleague: real, self-contained, with one answer anyone can check."
+        },
+        {
+          "kind": "fact-check",
+          "name": "Find what an AI answer gets wrong",
+          "looks_for": "Catching the confident, plausible mistake a skim misses, and saying precisely what is wrong and what is right."
+        },
+        {
+          "kind": "compare",
+          "name": "Compare two AI answers",
+          "looks_for": "Naming the specific error or strength in each answer, judged by what the person asked, never by taste or length."
+        },
+        {
+          "kind": "interview",
+          "name": "Mock AI interview, spoken",
+          "looks_for": "Concrete experience you can own, depth in your field and reasoning out loud, in answers that lead with the point."
+        }
+      ],
       "hub_links": [
         {
           "label": "AI training jobs for PhDs",
+          "path": "/ai-training-jobs-for-phds",
           "url": "https://aitraining.jobs/ai-training-jobs-for-phds"
         },
         {
           "label": "AI training jobs for scientists",
+          "path": "/ai-training-jobs-for-scientists",
           "url": "https://aitraining.jobs/ai-training-jobs-for-scientists"
         }
       ],
@@ -355,7 +479,7 @@
           "typical_high_usd_hr": 170,
           "open_roles": 78,
           "platforms_with_rates": 15,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-physicists"
+          "page_path": "/ai-training-jobs-for-physicists"
         },
         {
           "slug": "chemists",
@@ -365,7 +489,7 @@
           "typical_high_usd_hr": 125,
           "open_roles": 74,
           "platforms_with_rates": 11,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-chemists"
+          "page_path": "/ai-training-jobs-for-chemists"
         },
         {
           "slug": "biologists",
@@ -375,7 +499,7 @@
           "typical_high_usd_hr": 125,
           "open_roles": 83,
           "platforms_with_rates": 12,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-biologists"
+          "page_path": "/ai-training-jobs-for-biologists"
         },
         {
           "slug": "mathematicians",
@@ -385,7 +509,7 @@
           "typical_high_usd_hr": 125,
           "open_roles": 111,
           "platforms_with_rates": 13,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-mathematicians"
+          "page_path": "/ai-training-jobs-for-mathematicians"
         },
         {
           "slug": "mechanical-engineers",
@@ -395,7 +519,7 @@
           "typical_high_usd_hr": 155,
           "open_roles": 83,
           "platforms_with_rates": 12,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-mechanical-engineers"
+          "page_path": "/ai-training-jobs-for-mechanical-engineers"
         },
         {
           "slug": "electrical-engineers",
@@ -405,7 +529,7 @@
           "typical_high_usd_hr": 150,
           "open_roles": 67,
           "platforms_with_rates": 15,
-          "page_url": "https://aitraining.jobs/ai-training-jobs-for-electrical-engineers"
+          "page_path": "/ai-training-jobs-for-electrical-engineers"
         }
       ],
       "criteria": [
