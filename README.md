@@ -154,3 +154,20 @@ This dataset is released under the [Creative Commons Attribution 4.0 Internation
 - Canonical profession hub: https://aitraining.jobs/ai-training-jobs-by-profession
 - Live keyless JSON feed: https://aitraining.jobs/feeds/domain-experts.json (`?track=`, `?country=`, `?platform=`, `?exclude_platform=`)
 - Live RSS 2.0 feed: https://aitraining.jobs/feeds/domain-experts.xml
+
+## Python CLI & Client (`python/`)
+
+Query live specialist pay benchmarks, CC BY 4.0 evaluation rubrics, and open developer/domain-expert contracts directly from Python or your terminal with zero third-party dependencies:
+
+```bash
+pip install ./python
+aitraining-jobs benchmarks --limit 15
+aitraining-jobs rubrics coding
+aitraining-jobs jobs --track software-swe --country US --limit 10
+aitraining-jobs experts --track healthcare --country US --limit 10
+aitraining-jobs mcp
+```
+
+- **Screen Prep (Graded Written Tasks & Spoken AI Mock Interviews):** https://aitraining.jobs/prep
+- **For US AI Labs & Recruiting Teams (Recurring Monthly Talent Access Plans):** https://aitraining.jobs/hire
+- **PDF Report (December 2026):** `reports/AITraining-Jobs-Q1-2027-Specialist-Benchmarks-Rubrics-Dec2026.pdf`
