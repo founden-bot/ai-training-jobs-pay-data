@@ -1,0 +1,53 @@
+slug,label,group,median_usd_hr,typical_low_usd_hr,typical_high_usd_hr,rate_samples,platforms_with_rates,open_roles,unpriced_roles,top_platforms,page_url
+surgeons,"Surgeons",health,160,115,305,4,3,9,2,"Handshake AI; Prolific; Weekday",https://aitraining.jobs/ai-training-jobs-for-surgeons
+cbrn-experts,"Nuclear and CBRN experts",stem,125,115,170,62,8,75,1,"micro1; SuperAnnotate (SME); Weekday",https://aitraining.jobs/ai-training-jobs-for-cbrn-experts
+veterans,"Veterans",other,125,125,170,70,3,70,0,"micro1; Weekday; IXO",https://aitraining.jobs/ai-training-jobs-for-veterans
+cardiologists,"Cardiologists",health,125,80,260,7,5,9,1,"DataAnnotation; Prolific; Weekday",https://aitraining.jobs/ai-training-jobs-for-cardiologists
+lawyers,"Lawyers",law,120,80,200,129,20,213,65,"Volga Partners; Weekday; micro1",https://aitraining.jobs/ai-training-jobs-for-lawyers
+public-health-experts,"Public health experts and epidemiologists",health,115,60,150,7,6,11,1,"SuperAnnotate (SME); Mercor; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-public-health-experts
+physicians,"Physicians",health,110,80,200,140,14,231,71,"Prolific; Weekday; micro1",https://aitraining.jobs/ai-training-jobs-for-physicians
+it-professionals,"IT professionals",software,100,80,150,13,7,17,4,"Weekday; AfterQuery; IXO",https://aitraining.jobs/ai-training-jobs-for-it-professionals
+statisticians,"Statisticians",stem,100,85,155,12,6,16,1,"AfterQuery; IXO; Handshake AI",https://aitraining.jobs/ai-training-jobs-for-statisticians
+nurse-practitioners,"Nurse practitioners and physician assistants",health,100,70,130,6,4,11,2,"SuperAnnotate (SME); AfterQuery; IXO",https://aitraining.jobs/ai-training-jobs-for-nurse-practitioners
+accountants,"Accountants",finance,95,80,150,64,16,133,56,"Volga Partners; AfterQuery; Weekday",https://aitraining.jobs/ai-training-jobs-for-accountants
+data-scientists,"Data scientists",data-ai,95,80,160,61,14,86,14,"Weekday; AfterQuery; IXO",https://aitraining.jobs/ai-training-jobs-for-data-scientists
+finance-professionals,"Finance professionals",finance,90,80,150,231,22,367,94,"Volga Partners; Weekday; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-finance-professionals
+students,"Students and recent graduates",other,90,75,140,124,18,211,37,"AfterQuery; Weekday; Mercor",https://aitraining.jobs/ai-training-jobs-for-students
+electrical-engineers,"Electrical engineers",stem,90,80,150,47,15,67,5,"Weekday; Handshake AI; Mercor",https://aitraining.jobs/ai-training-jobs-for-electrical-engineers
+cybersecurity-experts,"Cybersecurity experts",software,90,80,140,31,9,47,14,"AfterQuery; Applied Work; Weekday",https://aitraining.jobs/ai-training-jobs-for-cybersecurity-experts
+radiologists,"Radiologists",health,90,75,250,6,5,11,1,"SuperAnnotate (SME); Weekday; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-radiologists
+rehabilitation-therapists,"Speech, physical and occupational therapists",health,90,75,110,10,4,11,0,"AfterQuery; IXO; Handshake AI",https://aitraining.jobs/ai-training-jobs-for-rehabilitation-therapists
+consultants,"Consultants and business experts",business,85,60,170,167,17,332,106,"Volga Partners; Turing; micro1",https://aitraining.jobs/ai-training-jobs-for-consultants
+mechanical-engineers,"Mechanical engineers",stem,85,70,155,43,12,83,6,"SuperAnnotate (SME); Prolific; Weekday",https://aitraining.jobs/ai-training-jobs-for-mechanical-engineers
+pharma-and-biotech-experts,"Pharma and biotech experts",stem,85,80,200,26,9,28,2,"Weekday; Mercor; micro1",https://aitraining.jobs/ai-training-jobs-for-pharma-and-biotech-experts
+economists,"Economists",finance,85,80,125,21,9,24,0,"AfterQuery; DataAnnotation; IXO",https://aitraining.jobs/ai-training-jobs-for-economists
+paralegals,"Paralegals, law students and notaries",law,85,60,145,14,7,17,0,"AfterQuery; IXO; SuperAnnotate (SME)",https://aitraining.jobs/ai-training-jobs-for-paralegals
+healthcare-administrators,"Healthcare administrators and case managers",health,85,80,125,9,5,11,2,"AfterQuery; IXO; Turing",https://aitraining.jobs/ai-training-jobs-for-healthcare-administrators
+pharmacists,"Pharmacists",health,85,80,135,3,3,10,2,"SuperAnnotate (SME); AfterQuery; Handshake AI",https://aitraining.jobs/ai-training-jobs-for-pharmacists
+software-engineers,"Software engineers",software,80,50,150,268,21,403,66,"Weekday; SuperAnnotate (SME); Invisible",https://aitraining.jobs/ai-training-jobs-for-software-engineers
+chemical-engineers,"Chemical engineers and materials scientists",stem,80,50,135,35,12,50,3,"SuperAnnotate (SME); AfterQuery; DataAnnotation",https://aitraining.jobs/ai-training-jobs-for-chemical-engineers
+civil-engineers,"Civil engineers and architects",stem,80,45,135,30,16,47,0,"SuperAnnotate (SME); AfterQuery; Handshake AI",https://aitraining.jobs/ai-training-jobs-for-civil-engineers
+environmental-scientists,"Environmental scientists",stem,80,50,115,20,9,26,1,"AfterQuery; Aligned Labs; Handshake AI",https://aitraining.jobs/ai-training-jobs-for-environmental-scientists
+real-estate-professionals,"Real estate professionals",business,80,70,125,13,6,23,10,"Turing; AfterQuery; IXO",https://aitraining.jobs/ai-training-jobs-for-real-estate-professionals
+cad-designers,"CAD designers and drafters",stem,75,70,120,23,9,77,5,"SuperAnnotate (SME); Prolific; IXO",https://aitraining.jobs/ai-training-jobs-for-cad-designers
+marketers,"Marketing and advertising professionals",business,75,45,220,25,7,45,0,"SuperAnnotate (SME); Mercor; micro1",https://aitraining.jobs/ai-training-jobs-for-marketers
+sonographers,"Sonographers and radiologic technologists",health,75,75,115,5,3,7,0,"AfterQuery; Handshake AI; IXO",https://aitraining.jobs/ai-training-jobs-for-sonographers
+allied-health-professionals,"Allied health professionals",health,70,60,110,30,7,32,1,"AfterQuery; IXO; Weekday",https://aitraining.jobs/ai-training-jobs-for-allied-health-professionals
+humanities-experts,"Humanities experts",other,70,35,130,20,7,30,1,"Invisible; SuperAnnotate (SME); AfterQuery",https://aitraining.jobs/ai-training-jobs-for-humanities-experts
+nurses,"Nurses",health,70,65,130,14,6,26,4,"SuperAnnotate (SME); Weekday; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-nurses
+government-employees,"Government employees",business,70,70,105,13,6,17,2,"micro1; Weekday; Invisible",https://aitraining.jobs/ai-training-jobs-for-government-employees
+skilled-trades,"Skilled trades experts",trades,70,50,130,15,4,17,1,"IXO; AfterQuery; micro1",https://aitraining.jobs/ai-training-jobs-for-skilled-trades
+physicists,"Physicists",stem,65,40,170,59,15,78,5,"Anyone AI; SuperAnnotate (SME); Weekday",https://aitraining.jobs/ai-training-jobs-for-physicists
+phds,"PhDs",stem,60,40,140,349,25,455,32,"Anyone AI; AfterQuery; Weekday",https://aitraining.jobs/ai-training-jobs-for-phds
+artists-and-designers,"Artists and designers",creative,60,35,120,45,13,89,27,"SuperAnnotate (SME); Weekday; Volga Partners",https://aitraining.jobs/ai-training-jobs-for-artists-and-designers
+psychologists,"Psychologists",health,60,60,170,30,8,42,10,"Prolific; IXO; Weekday",https://aitraining.jobs/ai-training-jobs-for-psychologists
+teachers,"Teachers",education,60,55,130,31,8,37,1,"AfterQuery; Weekday; micro1",https://aitraining.jobs/ai-training-jobs-for-teachers
+medical-coders,"Medical coders",health,60,55,105,20,7,21,1,"micro1; Weekday; DataAnnotation",https://aitraining.jobs/ai-training-jobs-for-medical-coders
+writers,"Writers and editors",writing,55,45,125,22,9,44,7,"Outlier (Scale AI); IXO; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-writers
+actuaries,"Actuaries and insurance experts",finance,50,40,120,31,10,50,16,"micro1; Mercor; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-actuaries
+law-enforcement,"Police, investigators and firefighters",other,50,45,85,5,4,7,2,"IXO; Turing; AfterQuery",https://aitraining.jobs/ai-training-jobs-for-law-enforcement
+mathematicians,"Mathematicians",stem,40,35,125,78,13,111,7,"SuperAnnotate (SME); Anyone AI; Invisible",https://aitraining.jobs/ai-training-jobs-for-mathematicians
+biologists,"Biologists",stem,40,40,125,59,12,83,14,"Anyone AI; AfterQuery; Turing",https://aitraining.jobs/ai-training-jobs-for-biologists
+chemists,"Chemists",stem,40,40,125,52,11,74,5,"Anyone AI; SuperAnnotate (SME); AfterQuery",https://aitraining.jobs/ai-training-jobs-for-chemists
+musicians,"Musicians and audio engineers",creative,35,25,120,38,7,52,8,"Mercor; micro1; Volga Partners",https://aitraining.jobs/ai-training-jobs-for-musicians
+translators,"Translators and linguists",language,30,8,90,36,12,58,19,"Welo Data; OneForma; TransPerfect DataForce",https://aitraining.jobs/ai-training-jobs-for-translators
