@@ -4,6 +4,38 @@ Open, machine-readable pay benchmarks and country-level hiring demand for remote
 
 Snapshot measured directly from live public platform job boards on **2026-12-19** (`5,480` open roles across `59` platforms; `565` new roles added in the last 7 days). Live hourly updates are served at [`https://aitraining.jobs/pay.json`](https://aitraining.jobs/pay.json) and through the zero-auth remote MCP server at [`https://aitraining.jobs/api/mcp`](https://aitraining.jobs/api/mcp).
 
+## New: December 26, 2026 Specialist Pay Benchmarks & Open Evaluation Rubrics (CC BY 4.0)
+
+Live profession-level pay benchmarks across **52 specialist professions** (**4,101 open specialist roles**, measured `2026-12-26`, 3-platform market-rate minimum) plus weighted **2027 Open AI Training Evaluation Rubrics** for Medicine, Law, Finance, Software Engineering, and STEM research:
+
+- Live specialist pay benchmarks: [`https://aitraining.jobs/benchmarks`](https://aitraining.jobs/benchmarks) (keyless JSON: [`/benchmarks.json`](https://aitraining.jobs/benchmarks.json), CSV in [`data/specialist-pay-benchmarks-2026-12-26.csv`](data/specialist-pay-benchmarks-2026-12-26.csv))
+- Open evaluation rubrics (CC BY 4.0): [`https://aitraining.jobs/rubrics`](https://aitraining.jobs/rubrics) (keyless JSON: [`/rubrics.json`](https://aitraining.jobs/rubrics.json), guide in [`rubrics/RUBRICS.md`](rubrics/RUBRICS.md))
+- Developer coding-evaluation & agent-benchmarking hub: [`https://aitraining.jobs/developers`](https://aitraining.jobs/developers) (feeds: `/feeds/developers.json`, `/feeds/developers.xml`)
+- Non-coding domain experts hub: [`https://aitraining.jobs/ai-training-jobs-by-profession`](https://aitraining.jobs/ai-training-jobs-by-profession) (feeds: `/feeds/domain-experts.json`, `/feeds/domain-experts.xml`)
+- Recurring monthly/annual US expert sourcing for AI labs: [`https://aitraining.jobs/hire`](https://aitraining.jobs/hire)
+
+### Top 15 Highest-Paying Specialist Professions (2026-12-26)
+
+| Profession | Median / hr | Typical Band (p25-p90) | Open Roles | Platforms Stating Rates |
+| --- | ---: | ---: | ---: | ---: |
+| [Surgeons](https://aitraining.jobs/ai-training-jobs-for-surgeons) | $160/hr | $115-$305/hr | 9 | 3 |
+| [Nuclear and CBRN experts](https://aitraining.jobs/ai-training-jobs-for-cbrn-experts) | $125/hr | $115-$170/hr | 75 | 8 |
+| [Veterans](https://aitraining.jobs/ai-training-jobs-for-veterans) | $125/hr | $125-$170/hr | 70 | 3 |
+| [Cardiologists](https://aitraining.jobs/ai-training-jobs-for-cardiologists) | $125/hr | $80-$260/hr | 9 | 5 |
+| [Lawyers](https://aitraining.jobs/ai-training-jobs-for-lawyers) | $120/hr | $80-$200/hr | 213 | 20 |
+| [Public health experts and epidemiologists](https://aitraining.jobs/ai-training-jobs-for-public-health-experts) | $115/hr | $60-$150/hr | 11 | 6 |
+| [Physicians](https://aitraining.jobs/ai-training-jobs-for-physicians) | $110/hr | $80-$200/hr | 231 | 14 |
+| [IT professionals](https://aitraining.jobs/ai-training-jobs-for-it-professionals) | $100/hr | $80-$150/hr | 17 | 7 |
+| [Statisticians](https://aitraining.jobs/ai-training-jobs-for-statisticians) | $100/hr | $85-$155/hr | 16 | 6 |
+| [Nurse practitioners and physician assistants](https://aitraining.jobs/ai-training-jobs-for-nurse-practitioners) | $100/hr | $70-$130/hr | 11 | 4 |
+| [Accountants](https://aitraining.jobs/ai-training-jobs-for-accountants) | $95/hr | $80-$150/hr | 133 | 16 |
+| [Data scientists](https://aitraining.jobs/ai-training-jobs-for-data-scientists) | $95/hr | $80-$160/hr | 86 | 14 |
+| [Finance professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals) | $90/hr | $80-$150/hr | 367 | 22 |
+| [Students and recent graduates](https://aitraining.jobs/ai-training-jobs-for-students) | $90/hr | $75-$140/hr | 211 | 18 |
+| [Electrical engineers](https://aitraining.jobs/ai-training-jobs-for-electrical-engineers) | $90/hr | $80-$150/hr | 67 | 15 |
+
+---
+
 ## Hourly Pay by Kind of AI Training Work (USD, 2026-12-19)
 
 | Kind of Work | Median Hourly Pay | Typical Band (p25-p90) | Open Roles | Stated Rates |
