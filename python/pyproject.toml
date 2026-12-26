@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aitraining-jobs"
+version = "0.1.0"
+description = "Zero-dependency Python CLI and client for live AI training hourly pay benchmarks, CC BY 4.0 specialist evaluation rubrics, developer coding-eval contracts, and MCP config from AITraining.jobs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "AITraining.jobs (O-mega Enterprise, Inc.)", email = "hello@aitraining.jobs" }
+]
+keywords = [
+  "ai-training",
+  "rlhf",
+  "llm-evaluation",
+  "benchmarks",
+  "rubrics",
+  "mcp",
+  "remote-jobs",
+  "software-engineering",
+  "data-science",
+  "stem"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://aitraining.jobs/developers"
+Documentation = "https://aitraining.jobs/data"
+Benchmarks = "https://aitraining.jobs/benchmarks"
+Rubrics = "https://aitraining.jobs/rubrics"
+"Screen Prep" = "https://aitraining.jobs/prep"
+"Hire US Specialists" = "https://aitraining.jobs/hire"
+Repository = "https://github.com/founden-bot/ai-training-jobs-pay-data"
+
+[project.scripts]
+aitraining-jobs = "aitraining_jobs.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aitraining_jobs"]
