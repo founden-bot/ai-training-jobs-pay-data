@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from urllib.error import HTTPError
 from typing import Any, Dict, List, Optional
 
 from .client import (
@@ -31,7 +32,7 @@ def _format_pay(row: Dict[str, Any]) -> str:
     comp = row.get("compensation_text")
     if isinstance(comp, str) and comp.strip():
         return comp.strip()
-    return "Rate on page"
+    return "Rate not stated"
 
 
 def _cmd_benchmarks(args: argparse.Namespace) -> int:
@@ -80,18 +81,27 @@ def _cmd_rubrics(args: argparse.Namespace) -> int:
 def _print_roles(heading: str, data: Dict[str, Any], limit: int) -> int:
     roles = data.get("roles", data.get("items", []))[:limit]
     print(heading)
+    if not roles:
+        print("No matching openings. Check the language, country, platform and track.")
+        return 0
     for r in roles:
         title = r.get("title", "Role")
         plat = r.get("platform") or r.get("platform_name") or ""
         pay = _format_pay(r)
         url = r.get("url") or r.get("job_url") or f"{BASE_URL}/developers"
-        print(f"- {title} ({plat}) | {pay}\n  {url}")
+        print(f"- {title} ({plat}) | {pay}")
+        if r.get("eligibility"):
+            print(f"  {r['eligibility']}")
+        if r.get("language_match") and r["language_match"] != title:
+            print(f"  {r['language_match']}")
+        print(f"  {url}")
+    print("Some of the links are from our partners. We might earn a commission if you click one.")
     print(f"\nScreen prep & mock interviews: {BASE_URL}/prep")
     return 0
 
 
 def _cmd_jobs(args: argparse.Namespace) -> int:
-    data = get_developer_roles(track=args.track, country=args.country)
+    data = get_developer_roles(track=args.track, country=args.country, language=args.language, direct=args.direct, platform=args.platform)
     if args.json:
         print(json.dumps(data, indent=2))
         return 0
@@ -99,7 +109,7 @@ def _cmd_jobs(args: argparse.Namespace) -> int:
 
 
 def _cmd_experts(args: argparse.Namespace) -> int:
-    data = get_domain_expert_roles(track=args.track, country=args.country)
+    data = get_domain_expert_roles(track=args.track, country=args.country, language=args.language, direct=args.direct, platform=args.platform)
     if args.json:
         print(json.dumps(data, indent=2))
         return 0
@@ -129,16 +139,20 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_r.add_argument("--json", action="store_true", help="Output raw JSON")
     p_r.set_defaults(func=_cmd_rubrics)
 
-    p_j = sub.add_parser("jobs", help="List live developer, ML, data science, and security evaluation contracts")
+    filters = argparse.ArgumentParser(add_help=False)
+    filters.add_argument("--country", help="Two-letter country of residence, for example BR")
+    filters.add_argument("--language", help="Working language, for example pt, Japanese or Mandarin")
+    filters.add_argument("--platform", help="Platform slug, for example turing")
+    filters.add_argument("--direct", action="store_true", help="Only active listings with a job-specific link")
+
+    p_j = sub.add_parser("jobs", parents=[filters], help="List live developer, ML, data science, and security evaluation contracts")
     p_j.add_argument("--track", help="Track key (software-swe, agent-rl, ml-gpu, security-devops, data-quant)")
-    p_j.add_argument("--country", help="ISO-2 country code (e.g. US, GB, CA, DE)")
     p_j.add_argument("--limit", type=int, default=10, help="Maximum roles to display")
     p_j.add_argument("--json", action="store_true", help="Output raw JSON")
     p_j.set_defaults(func=_cmd_jobs)
 
-    p_e = sub.add_parser("experts", help="List live non-coding domain specialist contracts")
-    p_e.add_argument("--track", help="Track key (healthcare, legal, finance, stem, bilingual)")
-    p_e.add_argument("--country", help="ISO-2 country code (e.g. US, GB, CA, DE)")
+    p_e = sub.add_parser("experts", parents=[filters], help="List live non-coding domain specialist contracts")
+    p_e.add_argument("--track", help="Track key (medicine-clinical, law-legal, finance-accounting, stem-phd, bilingual-tier1)")
     p_e.add_argument("--limit", type=int, default=10, help="Maximum roles to display")
     p_e.add_argument("--json", action="store_true", help="Output raw JSON")
     p_e.set_defaults(func=_cmd_experts)
@@ -147,7 +161,14 @@ def main(argv: Optional[List[str]] = None) -> int:
     p_m.set_defaults(func=_cmd_mcp)
 
     args = parser.parse_args(argv)
-    return int(args.func(args))
+    try:
+        return int(args.func(args))
+    except HTTPError as exc:
+        if exc.code != 400:
+            raise
+        parser.error("Check the track, country, working language and platform selected for this feed.")
+    except ValueError as exc:
+        parser.error(str(exc))
 
 
 if __name__ == "__main__":

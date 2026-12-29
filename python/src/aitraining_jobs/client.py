@@ -45,32 +45,58 @@ def get_rubrics(track: Optional[str] = None, timeout: float = 20.0) -> Dict[str,
     return data
 
 
+def _specialist_roles(
+    path: str,
+    track: Optional[str],
+    country: Optional[str],
+    timeout: float,
+    language: Optional[str],
+    direct: bool,
+    platform: Optional[str],
+) -> Dict[str, Any]:
+    params = {name: value.strip() for name, value in (
+        ("track", track), ("platform", platform), ("language", language),
+    ) if value and value.strip()}
+    if country:
+        params["country"] = country.strip().upper()
+    if direct:
+        params["direct"] = "true"
+    if "language" in params:
+        params["source"] = "github-languages"
+    data = _fetch_json(path, params=params, timeout=timeout)
+    filters = data.get("filters", {})
+    if direct and not filters.get("direct"):
+        raise ValueError("This feed did not confirm job-specific links.")
+    if "language" in params and params["language"].lower() != "all":
+        if filters.get("language") in (None, "all") or any(not row.get("language_match") for row in data["roles"]):
+            raise ValueError("This feed did not confirm the requested language.")
+    return data
+
+
 def get_developer_roles(
     track: Optional[str] = None,
     country: Optional[str] = None,
     timeout: float = 20.0,
+    *,
+    language: Optional[str] = None,
+    direct: bool = False,
+    platform: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Return live coding-evaluation and agent-benchmarking contracts (/feeds/developers.json)."""
-    params: Dict[str, str] = {}
-    if track:
-        params["track"] = track.strip()
-    if country:
-        params["country"] = country.strip().upper()
-    return _fetch_json("/feeds/developers.json", params=params, timeout=timeout)
+    """Find coding and ML jobs by working language and country of residence."""
+    return _specialist_roles("/feeds/developers.json", track, country, timeout, language, direct, platform)
 
 
 def get_domain_expert_roles(
     track: Optional[str] = None,
     country: Optional[str] = None,
     timeout: float = 20.0,
+    *,
+    language: Optional[str] = None,
+    direct: bool = False,
+    platform: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Return live non-coding domain specialist contracts (/feeds/domain-experts.json)."""
-    params: Dict[str, str] = {}
-    if track:
-        params["track"] = track.strip()
-    if country:
-        params["country"] = country.strip().upper()
-    return _fetch_json("/feeds/domain-experts.json", params=params, timeout=timeout)
+    """Find domain specialist jobs by working language and country of residence."""
+    return _specialist_roles("/feeds/domain-experts.json", track, country, timeout, language, direct, platform)
 
 
 def mcp_config() -> Dict[str, Any]:

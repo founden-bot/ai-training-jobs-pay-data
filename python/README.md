@@ -10,11 +10,27 @@ Zero-dependency Python CLI and client for live AI training market data from [AIT
 
 ## Install
 
+From the repository root in a virtual environment, install this checkout.
+
 ```bash
-pip install aitraining-jobs
-# or run without installing:
-uvx aitraining-jobs benchmarks
+python3 -m pip install ./python
 ```
+
+## Find work in a language you use professionally
+
+A language and a country answer different questions. A Portuguese speaker in Brazil can look for listings that mention Portuguese and explicitly accept applicants living in Brazil. A doctor who reviews Japanese answers can check the clinical track instead of limiting the search to translation jobs.
+
+```bash
+aitraining-jobs experts --language pt --country BR --direct
+aitraining-jobs experts --track medicine-clinical --language ja --country JP --direct
+aitraining-jobs jobs --language de --country DE --direct --json
+```
+
+Try `de`, `fr`, `es`, `ja`, `ko`, `nl`, `pt`, `ar` or `zh`. Use `mandarin` if you need an explicit mention of Mandarin. The returned `language_match` quotes the title or requirement that mentions the language. Read the full requirements to check the language pair, credentials and hours. For a certified interpreter, also try a search without a language since some listings ask for a credential without naming a pair.
+
+With `--direct`, a result links to the specific opening and omits waitlists. A search can return zero jobs. Use `--platform` to check a single platform.
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 ## CLI Usage
 
@@ -32,7 +48,7 @@ aitraining-jobs jobs --track software-swe --country US --limit 10
 aitraining-jobs jobs --track ml-gpu --country GB --limit 10
 
 # Live non-coding specialist contracts (healthcare, legal, finance, stem, bilingual)
-aitraining-jobs experts --track healthcare --country US --limit 10
+aitraining-jobs experts --track medicine-clinical --country US --limit 10
 
 # Print ready-to-paste zero-auth MCP server configuration
 aitraining-jobs mcp
@@ -54,6 +70,9 @@ for row in benchmarks["professions"][:5]:
 
 rubrics = get_rubrics(track="coding")
 roles = get_developer_roles(track="software-swe", country="US")
+matches = get_domain_expert_roles(language="pt", country="BR", direct=True)
+for job in matches["roles"]:
+    print(job["title"], job["language_match"], job["eligibility"], job["url"])
 ```
 
 ## Screen Preparation & Employer Access

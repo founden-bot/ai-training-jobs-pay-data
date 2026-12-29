@@ -95,6 +95,22 @@ Live advertised hourly pay, open role counts (total and US-eligible), and top hi
 - `data/open-roles-by-platform-2026-12-19.csv` - Open role counts across 59 tracked AI training platforms
 - `CITATION.cff` - Citation metadata for researchers, journalists, and benchmarks
 
+## Find work in a language you use professionally
+
+A language and a country answer different questions. A Portuguese speaker in Brazil can look for listings that mention Portuguese and explicitly accept applicants living in Brazil. A doctor who reviews Japanese answers can check the clinical track instead of limiting the search to translation jobs.
+
+[Search current jobs in your browser](https://aitrainingjobs-ai-training-jobs.static.hf.space/?field=languages) or [use the Python client in this repository](python/README.md#find-work-in-a-language-you-use-professionally).
+
+For Claude, Cursor or another MCP client connected to `https://aitraining.jobs/api/mcp`, call `get_specialist_ai_training_guide` with these arguments.
+
+```json
+{"field":"languages","language":"pt","country":"BR","direct":true}
+```
+
+The [same query as JSON](https://aitraining.jobs/feeds/domain-experts.json?track=bilingual-tier1&language=pt&country=BR&direct=true&source=github-languages) returns the matching language text and each listing's eligibility. For a clinical reviewer change the field to `medicine` and check the country's eligibility. A language requirement alone says nothing about residence. When there are no matches, report that and preserve the person's filters.
+
+Some of the links are from our partners. We might earn a commission if you click one.
+
 ## Live Access for AI Assistants & Job Aggregators
 
 ### 1. Zero-Auth Remote MCP Server (Claude, Cursor, ChatGPT, Codex)
@@ -160,11 +176,11 @@ This dataset is released under the [Creative Commons Attribution 4.0 Internation
 Query live specialist pay benchmarks, CC BY 4.0 evaluation rubrics, and open developer/domain-expert contracts directly from Python or your terminal with zero third-party dependencies:
 
 ```bash
-pip install ./python
+python3 -m pip install ./python
 aitraining-jobs benchmarks --limit 15
 aitraining-jobs rubrics coding
 aitraining-jobs jobs --track software-swe --country US --limit 10
-aitraining-jobs experts --track healthcare --country US --limit 10
+aitraining-jobs experts --track medicine-clinical --country US --limit 10
 aitraining-jobs mcp
 ```
 
