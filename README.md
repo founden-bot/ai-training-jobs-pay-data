@@ -188,3 +188,7 @@ aitraining-jobs mcp
 - **Screen Prep (Graded Written Tasks & Spoken AI Mock Interviews):** https://aitraining.jobs/prep
 - **For US AI Labs & Recruiting Teams (Recurring Monthly Talent Access Plans):** https://aitraining.jobs/hire
 - **PDF Report (December 2026):** `reports/AITraining-Jobs-Q1-2027-Specialist-Benchmarks-Rubrics-Dec2026.pdf`
+
+## Specialist Assessment & AI Interview Practice
+
+Preparing for an upcoming coding, clinical, legal, finance, STEM, or spoken AI interview screen (micro1 Zara, Mercor Monty, AfterQuery, DataAnnotation, Turing, Outlier, Alignerr, SME Careers)? See our companion checklist repo [ai-training-assessment-prep-2027](https://github.com/founden-bot/ai-training-assessment-prep-2027) or complete a free graded specialist task directly at [aitraining.jobs/practice](https://aitraining.jobs/practice?src=gh-practice&utm_source=github&utm_medium=prep-repo&utm_campaign=specialist-practice-2027&utm_content=pay-data-crosslink).
