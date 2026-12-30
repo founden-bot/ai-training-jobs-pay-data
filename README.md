@@ -8,6 +8,7 @@ Snapshot measured directly from live public platform job boards on **2026-12-19*
 
 Live profession-level pay benchmarks across **52 specialist professions** (**4,101 open specialist roles**, measured `2026-12-26`, 3-platform market-rate minimum) plus weighted **2027 Open AI Training Evaluation Rubrics** for Medicine, Law, Finance, Software Engineering, and STEM research:
 
+- Twice-daily auto-updated directory of open, direct-paying specialist contracts (738 roles across 6 disciplines & 9 Tier-1 countries): [`founden-bot/AI-Training-Specialist-Jobs-2027`](https://github.com/founden-bot/AI-Training-Specialist-Jobs-2027) | Live interactive filter: [`https://aitraining.jobs/open-roles`](https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027)
 - Live specialist pay benchmarks: [`https://aitraining.jobs/benchmarks`](https://aitraining.jobs/benchmarks) (keyless JSON: [`/benchmarks.json`](https://aitraining.jobs/benchmarks.json), CSV in [`data/specialist-pay-benchmarks-2026-12-26.csv`](data/specialist-pay-benchmarks-2026-12-26.csv))
 - Open evaluation rubrics (CC BY 4.0): [`https://aitraining.jobs/rubrics`](https://aitraining.jobs/rubrics) (keyless JSON: [`/rubrics.json`](https://aitraining.jobs/rubrics.json), guide in [`rubrics/RUBRICS.md`](rubrics/RUBRICS.md))
 - Developer coding-evaluation & agent-benchmarking hub: [`https://aitraining.jobs/developers`](https://aitraining.jobs/developers) (feeds: `/feeds/developers.json`, `/feeds/developers.xml`)
