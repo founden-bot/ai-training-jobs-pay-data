@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aitraining-jobs": {
+      "type": "http",
+      "url": "https://aitraining.jobs/api/mcp?src=cursor"
+    }
+  }
+}
