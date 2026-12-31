@@ -192,3 +192,36 @@ aitraining-jobs mcp
 ## Specialist Assessment & AI Interview Practice
 
 Preparing for an upcoming coding, clinical, legal, finance, STEM, or spoken AI interview screen (micro1 Zara, Mercor Monty, AfterQuery, DataAnnotation, Turing, Outlier, Alignerr, SME Careers)? See our companion checklist repo [ai-training-assessment-prep-2027](https://github.com/founden-bot/ai-training-assessment-prep-2027) or complete a free graded specialist task directly at [aitraining.jobs/practice](https://aitraining.jobs/practice?src=gh-practice&utm_source=github&utm_medium=prep-repo&utm_campaign=specialist-practice-2027&utm_content=pay-data-crosslink).
+
+## Keyless Remote MCP Server v1.12.0: Structured Role Briefs (`get_role_brief`)
+
+Connect any MCP-compatible AI assistant (Claude, ChatGPT, Grok, Cursor, Windsurf, or custom agents) to the free, zero-auth Streamable HTTP MCP server at [`https://aitraining.jobs/api/mcp`](https://aitraining.jobs/api/mcp) (discovery card: [`https://aitraining.jobs/.well-known/mcp.json`](https://aitraining.jobs/.well-known/mcp.json), Official MCP Registry ID: `jobs.aitraining/ai-training-jobs`).
+
+**New in v1.12.0 (31 December 2026):**
+- **`get_role_brief`**: Fetch complete, citation-ready structured role briefs by `role_id` (12-char key, UUID, or `/jobs/` URL) OR by `field` (`coding`, `stem`, `medicine`, `law`, `finance`, `languages`, plus natural synonyms like `software`, `legal`, `medical`, `clinical`), `platform` (`turing`, `afterquery`, `terac`, `fleet-ai`, `superannotate`, etc.), and `country`. Returns verified advertised pay, country eligibility, stated requirements, role summary excerpt, screening format, post-apply completion checklist, payout cadence, and canonical `aitraining.jobs` apply links.
+- **`get_specialist_ai_training_guide`**: Compare live specialist pay, open role counts, and direct-apply listings across 6 specialist domains and 52 professions (`direct=true`, optional `platform`, `country`, `language`, `limit`).
+
+```bash
+curl -sS https://aitraining.jobs/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "get_role_brief",
+      "arguments": { "field": "coding", "platform": "turing", "country": "US", "limit": 3 }
+    }
+  }'
+```
+
+```json
+{
+  "mcpServers": {
+    "aitraining-jobs": {
+      "type": "streamable-http",
+      "url": "https://aitraining.jobs/api/mcp"
+    }
+  }
+}
+```
