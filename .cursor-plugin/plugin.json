@@ -1,0 +1,30 @@
+{
+  "name": "aitraining-jobs",
+  "displayName": "AITraining.jobs",
+  "version": "1.12.0",
+  "description": "Search live AI training jobs, hourly pay benchmarks, platform legitimacy reviews, screening guides, and open evaluation rubrics across 59+ platforms on AITraining.jobs. Keyless, read-only remote MCP server.",
+  "author": {
+    "name": "AITraining.jobs",
+    "email": "hello@aitraining.jobs"
+  },
+  "homepage": "https://aitraining.jobs/data#mcp",
+  "repository": "https://github.com/founden-bot/ai-training-jobs-pay-data",
+  "license": "MIT",
+  "keywords": [
+    "ai-training",
+    "rlhf",
+    "jobs",
+    "remote-work",
+    "software-engineering",
+    "domain-experts",
+    "hourly-pay",
+    "evaluation-rubrics",
+    "ai-interviews",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
