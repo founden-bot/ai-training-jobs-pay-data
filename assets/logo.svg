@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">AITraining.jobs icon</title>
+  <desc id="desc">An equilateral triangle with a parallel diagonal stripe following its right edge.</desc>
+  <rect width="128" height="128" rx="28" fill="#E8EFEA"/>
+  <g fill="#14503C">
+    <path d="M54 30 L93 98 L15 98 Z"/>
+    <path d="M61 30 L74 30 L113 98 L100 98 Z"/>
+  </g>
+</svg>
