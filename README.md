@@ -9,31 +9,31 @@ Snapshot measured directly from live public platform job boards on **2026-12-19*
 Live profession-level pay benchmarks across **52 specialist professions** (**4,101 open specialist roles**, measured `2026-12-26`, 3-platform market-rate minimum) plus weighted **2027 Open AI Training Evaluation Rubrics** for Medicine, Law, Finance, Software Engineering, and STEM research:
 
 - Twice-daily auto-updated directory of open, direct-paying specialist contracts (738 roles across 6 disciplines & 9 Tier-1 countries): [`founden-bot/AI-Training-Specialist-Jobs-2027`](https://github.com/founden-bot/AI-Training-Specialist-Jobs-2027) | Live interactive filter: [`https://aitraining.jobs/open-roles`](https://aitraining.jobs/open-roles?src=gh-specialists-2027&utm_source=gh-specialists-2027&utm_medium=github-repo&utm_campaign=specialist-openings-2027)
-- Live specialist pay benchmarks: [`https://aitraining.jobs/benchmarks`](https://aitraining.jobs/benchmarks) (keyless JSON: [`/benchmarks.json`](https://aitraining.jobs/benchmarks.json), CSV in [`data/specialist-pay-benchmarks-2026-12-26.csv`](data/specialist-pay-benchmarks-2026-12-26.csv))
-- Open evaluation rubrics (CC BY 4.0): [`https://aitraining.jobs/rubrics`](https://aitraining.jobs/rubrics) (keyless JSON: [`/rubrics.json`](https://aitraining.jobs/rubrics.json), guide in [`rubrics/RUBRICS.md`](rubrics/RUBRICS.md))
-- Developer coding-evaluation & agent-benchmarking hub: [`https://aitraining.jobs/developers`](https://aitraining.jobs/developers) (feeds: `/feeds/developers.json`, `/feeds/developers.xml`)
-- Non-coding domain experts hub: [`https://aitraining.jobs/ai-training-jobs-by-profession`](https://aitraining.jobs/ai-training-jobs-by-profession) (feeds: `/feeds/domain-experts.json`, `/feeds/domain-experts.xml`)
-- Recurring monthly/annual US expert sourcing for AI labs: [`https://aitraining.jobs/hire`](https://aitraining.jobs/hire)
+- Live specialist pay benchmarks: [`https://aitraining.jobs/benchmarks`](https://aitraining.jobs/benchmarks?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) (keyless JSON: [`/benchmarks.json`](https://aitraining.jobs/benchmarks.json), CSV in [`data/specialist-pay-benchmarks-2026-12-26.csv`](data/specialist-pay-benchmarks-2026-12-26.csv))
+- Open evaluation rubrics (CC BY 4.0): [`https://aitraining.jobs/rubrics`](https://aitraining.jobs/rubrics?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) (keyless JSON: [`/rubrics.json`](https://aitraining.jobs/rubrics.json), guide in [`rubrics/RUBRICS.md`](rubrics/RUBRICS.md))
+- Developer coding-evaluation & agent-benchmarking hub: [`https://aitraining.jobs/developers`](https://aitraining.jobs/developers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) (feeds: `/feeds/developers.json`, `/feeds/developers.xml`)
+- Non-coding domain experts hub: [`https://aitraining.jobs/ai-training-jobs-by-profession`](https://aitraining.jobs/ai-training-jobs-by-profession?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) (feeds: `/feeds/domain-experts.json`, `/feeds/domain-experts.xml`)
+- Recurring monthly/annual US expert sourcing for AI labs: [`https://aitraining.jobs/hire`](https://aitraining.jobs/hire?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
 
 ### Top 15 Highest-Paying Specialist Professions (2026-12-26)
 
 | Profession | Median / hr | Typical Band (p25-p90) | Open Roles | Platforms Stating Rates |
 | --- | ---: | ---: | ---: | ---: |
-| [Surgeons](https://aitraining.jobs/ai-training-jobs-for-surgeons) | $160/hr | $115-$305/hr | 9 | 3 |
-| [Nuclear and CBRN experts](https://aitraining.jobs/ai-training-jobs-for-cbrn-experts) | $125/hr | $115-$170/hr | 75 | 8 |
-| [Veterans](https://aitraining.jobs/ai-training-jobs-for-veterans) | $125/hr | $125-$170/hr | 70 | 3 |
-| [Cardiologists](https://aitraining.jobs/ai-training-jobs-for-cardiologists) | $125/hr | $80-$260/hr | 9 | 5 |
-| [Lawyers](https://aitraining.jobs/ai-training-jobs-for-lawyers) | $120/hr | $80-$200/hr | 213 | 20 |
-| [Public health experts and epidemiologists](https://aitraining.jobs/ai-training-jobs-for-public-health-experts) | $115/hr | $60-$150/hr | 11 | 6 |
-| [Physicians](https://aitraining.jobs/ai-training-jobs-for-physicians) | $110/hr | $80-$200/hr | 231 | 14 |
-| [IT professionals](https://aitraining.jobs/ai-training-jobs-for-it-professionals) | $100/hr | $80-$150/hr | 17 | 7 |
-| [Statisticians](https://aitraining.jobs/ai-training-jobs-for-statisticians) | $100/hr | $85-$155/hr | 16 | 6 |
-| [Nurse practitioners and physician assistants](https://aitraining.jobs/ai-training-jobs-for-nurse-practitioners) | $100/hr | $70-$130/hr | 11 | 4 |
-| [Accountants](https://aitraining.jobs/ai-training-jobs-for-accountants) | $95/hr | $80-$150/hr | 133 | 16 |
-| [Data scientists](https://aitraining.jobs/ai-training-jobs-for-data-scientists) | $95/hr | $80-$160/hr | 86 | 14 |
-| [Finance professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals) | $90/hr | $80-$150/hr | 367 | 22 |
-| [Students and recent graduates](https://aitraining.jobs/ai-training-jobs-for-students) | $90/hr | $75-$140/hr | 211 | 18 |
-| [Electrical engineers](https://aitraining.jobs/ai-training-jobs-for-electrical-engineers) | $90/hr | $80-$150/hr | 67 | 15 |
+| [Surgeons](https://aitraining.jobs/ai-training-jobs-for-surgeons?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $160/hr | $115-$305/hr | 9 | 3 |
+| [Nuclear and CBRN experts](https://aitraining.jobs/ai-training-jobs-for-cbrn-experts?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $125/hr | $115-$170/hr | 75 | 8 |
+| [Veterans](https://aitraining.jobs/ai-training-jobs-for-veterans?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $125/hr | $125-$170/hr | 70 | 3 |
+| [Cardiologists](https://aitraining.jobs/ai-training-jobs-for-cardiologists?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $125/hr | $80-$260/hr | 9 | 5 |
+| [Lawyers](https://aitraining.jobs/ai-training-jobs-for-lawyers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $120/hr | $80-$200/hr | 213 | 20 |
+| [Public health experts and epidemiologists](https://aitraining.jobs/ai-training-jobs-for-public-health-experts?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $115/hr | $60-$150/hr | 11 | 6 |
+| [Physicians](https://aitraining.jobs/ai-training-jobs-for-physicians?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $110/hr | $80-$200/hr | 231 | 14 |
+| [IT professionals](https://aitraining.jobs/ai-training-jobs-for-it-professionals?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $100/hr | $80-$150/hr | 17 | 7 |
+| [Statisticians](https://aitraining.jobs/ai-training-jobs-for-statisticians?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $100/hr | $85-$155/hr | 16 | 6 |
+| [Nurse practitioners and physician assistants](https://aitraining.jobs/ai-training-jobs-for-nurse-practitioners?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $100/hr | $70-$130/hr | 11 | 4 |
+| [Accountants](https://aitraining.jobs/ai-training-jobs-for-accountants?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $95/hr | $80-$150/hr | 133 | 16 |
+| [Data scientists](https://aitraining.jobs/ai-training-jobs-for-data-scientists?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $95/hr | $80-$160/hr | 86 | 14 |
+| [Finance professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $90/hr | $80-$150/hr | 367 | 22 |
+| [Students and recent graduates](https://aitraining.jobs/ai-training-jobs-for-students?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $90/hr | $75-$140/hr | 211 | 18 |
+| [Electrical engineers](https://aitraining.jobs/ai-training-jobs-for-electrical-engineers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $90/hr | $80-$150/hr | 67 | 15 |
 
 ---
 
@@ -54,39 +54,39 @@ Live profession-level pay benchmarks across **52 specialist professions** (**4,1
 | Transcription, Audio & Speech | $30/hr | $20-$150/hr | 781 | 403 (23 platforms) |
 | Robotics & Physical-AI Data | $18/hr | $11-$45/hr | 73 | 21 (9 platforms) |
 
-Full interactive breakdowns and methodology: [AITraining.jobs Pay Data](https://aitraining.jobs/pay) | [Methodology](https://aitraining.jobs/methodology)
+Full interactive breakdowns and methodology: [AITraining.jobs Pay Data](https://aitraining.jobs/pay?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | [Methodology](https://aitraining.jobs/methodology?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
 
 ## Domain Specialist Pay & Hiring Platforms (USD, 2026-12-19)
 
-Live advertised hourly pay, open role counts (total and US-eligible), and top hiring platforms across the 10 core credentialed specialist tracks ([all 50+ professions](https://aitraining.jobs/ai-training-jobs-by-profession)):
+Live advertised hourly pay, open role counts (total and US-eligible), and top hiring platforms across the 10 core credentialed specialist tracks ([all 50+ professions](https://aitraining.jobs/ai-training-jobs-by-profession?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)):
 
 | Specialist Profession | Median Pay | Typical Band | Open Roles (US) | Leading Hiring Platforms |
 | --- | ---: | ---: | ---: | --- |
-| [Physicians (MD/DO)](https://aitraining.jobs/ai-training-jobs-for-physicians) | $125/hr | $90-$200/hr | 238 (220 US) | Prolific, Weekday, micro1 |
-| [Lawyers & Attorneys (JD)](https://aitraining.jobs/ai-training-jobs-for-lawyers) | $110/hr | $80-$200/hr | 201 (166 US) | micro1, Weekday, IXO |
-| [Software Engineers](https://aitraining.jobs/ai-training-jobs-for-software-engineers) | $75/hr | $50-$150/hr | 443 (379 US) | Weekday, Alignerr, AfterQuery |
-| [Finance Professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals) | $85/hr | $70-$150/hr | 373 (324 US) | Weekday, Alignerr, IXO |
-| [Accountants & CPAs](https://aitraining.jobs/ai-training-jobs-for-accountants) | $85/hr | $60-$125/hr | 105 (77 US) | AfterQuery, Weekday, IXO |
-| [Registered Nurses (RN/NP)](https://aitraining.jobs/ai-training-jobs-for-nurses) | $75/hr | $65-$130/hr | 27 (22 US) | Weekday, micro1, IXO |
-| [Data Scientists & ML](https://aitraining.jobs/ai-training-jobs-for-data-scientists) | $90/hr | $75-$155/hr | 82 (74 US) | IXO, Weekday, AfterQuery |
-| [Chemists (PhD/MS)](https://aitraining.jobs/ai-training-jobs-for-chemists) | $40/hr | $40-$125/hr | 85 (53 US) | Alignerr, AfterQuery, Handshake AI |
-| [Mathematicians](https://aitraining.jobs/ai-training-jobs-for-mathematicians) | $50/hr | $35-$150/hr | 128 (82 US) | Alignerr, Weekday, SuperAnnotate (SME) |
-| [Biologists & Life Sciences](https://aitraining.jobs/ai-training-jobs-for-biologists) | $45/hr | $40-$125/hr | 92 (65 US) | AfterQuery, Alignerr, Turing |
+| [Physicians (MD/DO)](https://aitraining.jobs/ai-training-jobs-for-physicians?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $125/hr | $90-$200/hr | 238 (220 US) | Prolific, Weekday, micro1 |
+| [Lawyers & Attorneys (JD)](https://aitraining.jobs/ai-training-jobs-for-lawyers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $110/hr | $80-$200/hr | 201 (166 US) | micro1, Weekday, IXO |
+| [Software Engineers](https://aitraining.jobs/ai-training-jobs-for-software-engineers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $75/hr | $50-$150/hr | 443 (379 US) | Weekday, Alignerr, AfterQuery |
+| [Finance Professionals](https://aitraining.jobs/ai-training-jobs-for-finance-professionals?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $85/hr | $70-$150/hr | 373 (324 US) | Weekday, Alignerr, IXO |
+| [Accountants & CPAs](https://aitraining.jobs/ai-training-jobs-for-accountants?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $85/hr | $60-$125/hr | 105 (77 US) | AfterQuery, Weekday, IXO |
+| [Registered Nurses (RN/NP)](https://aitraining.jobs/ai-training-jobs-for-nurses?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $75/hr | $65-$130/hr | 27 (22 US) | Weekday, micro1, IXO |
+| [Data Scientists & ML](https://aitraining.jobs/ai-training-jobs-for-data-scientists?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $90/hr | $75-$155/hr | 82 (74 US) | IXO, Weekday, AfterQuery |
+| [Chemists (PhD/MS)](https://aitraining.jobs/ai-training-jobs-for-chemists?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $40/hr | $40-$125/hr | 85 (53 US) | Alignerr, AfterQuery, Handshake AI |
+| [Mathematicians](https://aitraining.jobs/ai-training-jobs-for-mathematicians?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $50/hr | $35-$150/hr | 128 (82 US) | Alignerr, Weekday, SuperAnnotate (SME) |
+| [Biologists & Life Sciences](https://aitraining.jobs/ai-training-jobs-for-biologists?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | $45/hr | $40-$125/hr | 92 (65 US) | AfterQuery, Alignerr, Turing |
 
 ## Open Remote AI Training Roles by Country (US, UK, Canada & Europe)
 
 | Code | Country Hub | Open Roles | Platforms Hiring | New in Last 7 Days |
 | --- | --- | ---: | ---: | ---: |
-| US | [United States](https://aitraining.jobs/countries/united-states) | 3,980 | 56 | 410 |
-| CA | [Canada](https://aitraining.jobs/countries/canada) | 2,495 | 47 | 209 |
-| GB | [United Kingdom](https://aitraining.jobs/countries/united-kingdom) | 2,432 | 46 | 205 |
-| DE | [Germany](https://aitraining.jobs/de) | 2,252 | 43 | 190 |
-| FR | [France](https://aitraining.jobs/fr) | 2,197 | 44 | 188 |
-| ES | [Spain](https://aitraining.jobs/es) | 2,194 | 43 | 190 |
-| IT | [Italy](https://aitraining.jobs/it) | 2,148 | 42 | 182 |
-| PL | [Poland](https://aitraining.jobs/pl) | 2,143 | 42 | 184 |
-| NL | [Netherlands](https://aitraining.jobs/nl) | 2,127 | 39 | 175 |
-| AU | [Australia](https://aitraining.jobs/countries/australia) | 2,099 | 41 | 175 |
+| US | [United States](https://aitraining.jobs/countries/united-states?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 3,980 | 56 | 410 |
+| CA | [Canada](https://aitraining.jobs/countries/canada?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,495 | 47 | 209 |
+| GB | [United Kingdom](https://aitraining.jobs/countries/united-kingdom?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,432 | 46 | 205 |
+| DE | [Germany](https://aitraining.jobs/de?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,252 | 43 | 190 |
+| FR | [France](https://aitraining.jobs/fr?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,197 | 44 | 188 |
+| ES | [Spain](https://aitraining.jobs/es?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,194 | 43 | 190 |
+| IT | [Italy](https://aitraining.jobs/it?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,148 | 42 | 182 |
+| PL | [Poland](https://aitraining.jobs/pl?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,143 | 42 | 184 |
+| NL | [Netherlands](https://aitraining.jobs/nl?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,127 | 39 | 175 |
+| AU | [Australia](https://aitraining.jobs/countries/australia?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | 2,099 | 41 | 175 |
 
 ## Files in This Repository
 
@@ -138,7 +138,7 @@ Available read tools:
 
 ### 2. Free Hourly XML Job Feeds for Job Boards & Aggregators
 
-Public, hourly-updated XML feeds with structured hourly pay and country filters are documented at [https://aitraining.jobs/job-feed](https://aitraining.jobs/job-feed):
+Public, hourly-updated XML feeds with structured hourly pay and country filters are documented at [https://aitraining.jobs/job-feed](https://aitraining.jobs/job-feed?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027):
 
 - US expert roles: `https://aitraining.jobs/feeds/jobs.xml?country=us&roles=experts`
 - Germany roles: `https://aitraining.jobs/feeds/jobs.xml?country=de&roles=experts`
@@ -147,11 +147,11 @@ Public, hourly-updated XML feeds with structured hourly pay and country filters 
 
 ## Specialist Guides & Platform Comparisons
 
-- [AI Training Jobs for Software Engineers](https://aitraining.jobs/ai-training-jobs-for-software-engineers)
-- [Remote Healthcare & Physician AI Jobs](https://aitraining.jobs/remote-healthcare-jobs)
-- [Remote Attorney & Legal AI Jobs](https://aitraining.jobs/remote-attorney-jobs)
-- [Remote Finance & CPA AI Jobs](https://aitraining.jobs/remote-finance-jobs)
-- [Platform Alternatives & Side-by-Side Comparisons](https://aitraining.jobs/alternatives)
+- [AI Training Jobs for Software Engineers](https://aitraining.jobs/ai-training-jobs-for-software-engineers?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
+- [Remote Healthcare & Physician AI Jobs](https://aitraining.jobs/remote-healthcare-jobs?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
+- [Remote Attorney & Legal AI Jobs](https://aitraining.jobs/remote-attorney-jobs?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
+- [Remote Finance & CPA AI Jobs](https://aitraining.jobs/remote-finance-jobs?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
+- [Platform Alternatives & Side-by-Side Comparisons](https://aitraining.jobs/alternatives?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
 
 ## License
 
