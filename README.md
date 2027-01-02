@@ -4,6 +4,12 @@ Open, machine-readable pay benchmarks and country-level hiring demand for remote
 
 Snapshot measured directly from live public platform job boards on **2026-12-19** (`5,480` open roles across `59` platforms; `565` new roles added in the last 7 days). Live hourly updates are served at [`https://aitraining.jobs/pay.json`](https://aitraining.jobs/pay.json) and through the zero-auth remote MCP server at [`https://aitraining.jobs/api/mcp`](https://aitraining.jobs/api/mcp).
 
+## New: January 2027 Direct-Paying Specialist Coverage & 18-Language Hubs
+
+- **Alpheva AI ($150-$300+/hr specialist network)** added across live role feeds, AI Screen-Pass Simulator, MCP/A2A tools, and side-by-side platform comparisons alongside AfterQuery ($50-$300/hr) and Terac ($12.50-$300 paid studies): [Alpheva AI live roles & review](https://aitraining.jobs/platforms/alpheva-ai?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | [Alpheva AI vs Terac](https://aitraining.jobs/compare/alpheva-ai-vs-terac?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) | [AI Screen-Pass Simulator](https://aitraining.jobs/tools/ai-screen-simulator?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027)
+- **18 native-language AI training hubs** indexed in [`/llms.txt`](https://aitraining.jobs/llms.txt) (including new Chinese [`/zh`](https://aitraining.jobs/zh?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) and Turkish [`/tr`](https://aitraining.jobs/tr?utm_source=gh-pay-data&utm_medium=github-repo&utm_campaign=pay-data-2027) hubs alongside German, French, Italian, Dutch, Polish, Japanese, Korean, Spanish, and Portuguese).
+- **Direct specialist JSON feeds** (zero auth, hourly updates): [Developers (`/feeds/developers.json?direct=true`)](https://aitraining.jobs/feeds/developers.json?direct=true) and [Domain Experts (`/feeds/domain-experts.json?direct=true`)](https://aitraining.jobs/feeds/domain-experts.json?direct=true).
+
 ## New: December 26, 2026 Specialist Pay Benchmarks & Open Evaluation Rubrics (CC BY 4.0)
 
 Live profession-level pay benchmarks across **52 specialist professions** (**4,101 open specialist roles**, measured `2026-12-26`, 3-platform market-rate minimum) plus weighted **2027 Open AI Training Evaluation Rubrics** for Medicine, Law, Finance, Software Engineering, and STEM research:
